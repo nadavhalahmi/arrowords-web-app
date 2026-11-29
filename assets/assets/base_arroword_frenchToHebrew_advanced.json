@@ -4,157 +4,157 @@
   "mask_id": "mask_7_7_5",
   "starter_band": "advanced",
   "roadmap_level": 3,
-  "avg_hardness": -5000.28,
+  "avg_hardness": -4990.22,
   "comments": [
     "Generated advanced starter base arroword for frenchToHebrew",
     "Total clues: 18",
     "Mask: mask_7_7_5; band=advanced; target_hardness=-5000. Hand-curate before shipping.",
-    "Avg hardness: -5000.28"
+    "Avg hardness: -4990.22"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "פסל",
-      "definition": "sculpture",
-      "exampleSentence": "L'artiste expose une belle sculpture en marbre."
+      "solution": "סמן",
+      "definition": "marqueur",
+      "exampleSentence": "Ce test médical utilise un marqueur très précis."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "לחוד",
-      "definition": "séparément",
-      "exampleSentence": "Ils préfèrent payer leur repas séparément."
+      "solution": "נמהר",
+      "definition": "précipité",
+      "exampleSentence": "Son départ précipité a surpris tous ses amis."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "נאמנות",
-      "definition": "fidélité",
-      "exampleSentence": "Le chien est connu pour sa grande fidélité."
+      "solution": "יציבות",
+      "definition": "stabilité",
+      "exampleSentence": "La stabilité de cette chaise est très douteuse."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "מחט",
-      "definition": "aiguille",
-      "exampleSentence": "Elle utilise une aiguille pour coudre son pantalon."
+      "solution": "נגר",
+      "definition": "charpentier",
+      "exampleSentence": "Le charpentier travaille sur la structure du nouveau toit."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 6,
-      "solution": "צו",
-      "definition": "décret",
-      "exampleSentence": "Le président a signé un nouveau décret hier."
+      "solution": "זן",
+      "definition": "variété",
+      "exampleSentence": "Il existe une variété rare de cette fleur sauvage."
     },
     {
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "סלחנות",
-      "definition": "clémence",
-      "exampleSentence": "La clémence est une qualité très humaine."
+      "solution": "מנגינה",
+      "definition": "mélodie",
+      "exampleSentence": "Cette belle mélodie me reste toujours dans la tête."
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "לחטא",
-      "definition": "désinfecter",
-      "exampleSentence": "Il faut désinfecter la plaie avec un produit propre."
+      "solution": "נמרץ",
+      "definition": "énergique",
+      "exampleSentence": "Il montre un comportement très énergique au travail."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 5,
-      "solution": "גברי",
-      "definition": "viril",
-      "exampleSentence": "Il montre un courage viril face au danger."
+      "solution": "עצמו",
+      "definition": "soi",
+      "exampleSentence": "Il faut penser un peu à soi parfois."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 6,
-      "solution": "שליש",
-      "definition": "trimestre",
-      "exampleSentence": "Le premier trimestre de l'école se termine en décembre."
+      "solution": "דלעת",
+      "definition": "citrouille",
+      "exampleSentence": "Nous avons acheté une grosse citrouille orange."
     },
     {
       "direction": "down",
       "clue_row": 3,
+      "clue_col": 0,
+      "solution": "צב",
+      "definition": "tortue",
+      "exampleSentence": "La petite tortue marche lentement sur le sentier vert."
+    },
+    {
+      "direction": "down-right",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "ציר",
+      "definition": "axe",
+      "exampleSentence": "La Terre tourne lentement sur son axe imaginaire."
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 1,
+      "solution": "יזם",
+      "definition": "entrepreneur",
+      "exampleSentence": "Cet entrepreneur travaille beaucoup pour développer son projet."
+    },
+    {
+      "direction": "right",
+      "clue_row": 3,
+      "clue_col": 3,
+      "solution": "יעד",
+      "definition": "destination",
+      "exampleSentence": "Paris est une destination très populaire en été."
+    },
+    {
+      "direction": "right",
+      "clue_row": 4,
+      "clue_col": 3,
+      "solution": "בצל",
+      "definition": "oignon",
+      "exampleSentence": "Il faut couper un oignon pour la soupe."
+    },
+    {
+      "direction": "right",
+      "clue_row": 5,
+      "clue_col": 2,
+      "solution": "שומע",
+      "definition": "auditeur",
+      "exampleSentence": "Chaque auditeur écoute attentivement le cours."
+    },
+    {
+      "direction": "right",
+      "clue_row": 6,
       "clue_col": 0,
       "solution": "מר",
       "definition": "amer",
       "exampleSentence": "Ce chocolat noir est un peu trop amer à mon goût."
     },
     {
-      "direction": "down-right",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "מרד",
-      "definition": "rébellion",
-      "exampleSentence": "La rébellion a commencé dans le petit village."
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 1,
-      "solution": "רכס",
-      "definition": "crête",
-      "exampleSentence": "Nous marchons sur la crête de la montagne."
-    },
-    {
-      "direction": "right",
-      "clue_row": 3,
-      "clue_col": 3,
-      "solution": "מגש",
-      "definition": "plateau",
-      "exampleSentence": "Le serveur porte un grand plateau rempli de verres."
-    },
-    {
-      "direction": "right",
-      "clue_row": 4,
-      "clue_col": 3,
-      "solution": "נבל",
-      "definition": "crapule",
-      "exampleSentence": "Cette crapule a volé le sac de la dame."
-    },
-    {
-      "direction": "right",
-      "clue_row": 5,
-      "clue_col": 2,
-      "solution": "בורי",
-      "definition": "mulet",
-      "exampleSentence": "Le mulet est un poisson très apprécié en cuisine."
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
-      "clue_col": 0,
-      "solution": "סל",
-      "definition": "corbeille",
-      "exampleSentence": "J'ai jeté les vieux papiers dans la corbeille."
-    },
-    {
       "direction": "up-right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "רך",
-      "definition": "mou",
-      "exampleSentence": "Le canapé est très mou et confortable."
+      "solution": "בז",
+      "definition": "faucon",
+      "exampleSentence": "Le faucon vole très haut dans le ciel bleu."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "תיש",
-      "definition": "bouc",
-      "exampleSentence": "Le bouc broute de l'herbe fraîche au milieu des rochers."
+      "solution": "תות",
+      "definition": "fraise",
+      "exampleSentence": "J'aime manger une fraise bien rouge et sucrée."
     }
   ]
 }

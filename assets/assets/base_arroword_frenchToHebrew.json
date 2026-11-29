@@ -4,133 +4,133 @@
   "mask_id": "mask_7_7_5",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -9609.78,
+  "avg_hardness": -9656.83,
   "comments": [
     "Generated beginner starter base arroword for frenchToHebrew",
     "Total clues: 18",
     "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -9609.78"
+    "Avg hardness: -9656.83"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "גמר",
-      "definition": "final",
-      "exampleSentence": "Le sifflet annonce le coup de sifflet final du match."
+      "solution": "צלע",
+      "definition": "côte",
+      "exampleSentence": "Il s'est cassé une côte en tombant de vélo."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "לאחר",
-      "definition": "après",
-      "exampleSentence": "Il est rentré chez lui après une longue journée."
+      "solution": "הצעה",
+      "definition": "offre",
+      "exampleSentence": "Cette entreprise fait une belle offre d'emploi."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "כישרון",
-      "definition": "don",
-      "exampleSentence": "Elle a un don naturel pour le dessin."
+      "solution": "שימושי",
+      "definition": "utile",
+      "exampleSentence": "Ce dictionnaire est très utile pour apprendre."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "חוש",
-      "definition": "sens",
-      "exampleSentence": "Le chien a un bon sens pour trouver."
+      "solution": "מים",
+      "definition": "eau",
+      "exampleSentence": "Je bois un grand verre d'eau fraîche tous les jours."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 6,
-      "solution": "כל",
-      "definition": "tout",
-      "exampleSentence": "Il mange tout le gâteau au chocolat."
+      "solution": "לא",
+      "definition": "pas",
+      "exampleSentence": "Je ne veux pas manger de viande."
     },
     {
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "מלוכלך",
-      "definition": "sale",
-      "exampleSentence": "Ses chaussures sont très sale après la pluie."
+      "solution": "להישאר",
+      "definition": "rester",
+      "exampleSentence": "Je préfère rester à la maison ce soir."
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "ראשי",
-      "definition": "principal",
-      "exampleSentence": "La rue principale du village est très animée."
+      "solution": "עצמי",
+      "definition": "moi-même",
+      "exampleSentence": "Je peux faire ce travail difficile moi-même."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 5,
-      "solution": "נאלץ",
-      "definition": "obligé",
-      "exampleSentence": "Il est obligé de changer ses plans maintenant."
+      "solution": "זרוע",
+      "definition": "bras",
+      "exampleSentence": "Il porte son petit sac lourd dans les bras."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 6,
-      "solution": "ישיר",
-      "definition": "direct",
-      "exampleSentence": "Le train direct met seulement deux heures pour aller à Paris."
+      "solution": "לדבר",
+      "definition": "parler",
+      "exampleSentence": "Les enfants apprennent à parler français à l'école."
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "עם",
-      "definition": "avec",
-      "exampleSentence": "Je bois du thé avec un peu de sucre."
+      "solution": "הר",
+      "definition": "montagne",
+      "exampleSentence": "Il y a de la neige sur la montagne."
     },
     {
       "direction": "down-right",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "עבר",
-      "definition": "passé",
-      "exampleSentence": "Il ne faut pas vivre seulement dans le passé."
+      "solution": "הזה",
+      "definition": "cet",
+      "exampleSentence": "Cet éléphant est immense et magnifique."
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 1,
-      "solution": "בין",
-      "definition": "entre",
-      "exampleSentence": "Le chat est couché entre les deux fauteuils du salon."
+      "solution": "זקן",
+      "definition": "vieux",
+      "exampleSentence": "Ce vieux monsieur se promène tous les jours au parc."
     },
     {
       "direction": "right",
       "clue_row": 3,
       "clue_col": 3,
-      "solution": "שני",
-      "definition": "deuxième",
-      "exampleSentence": "C'est la deuxième fois que je visite cette belle ville."
+      "solution": "מזל",
+      "definition": "chance",
+      "exampleSentence": "J'ai eu beaucoup de chance de gagner ce beau lot."
     },
     {
       "direction": "right",
       "clue_row": 4,
       "clue_col": 3,
-      "solution": "ראש",
-      "definition": "tête",
-      "exampleSentence": "Il porte un chapeau noir sur sa tête."
+      "solution": "ורד",
+      "definition": "rose",
+      "exampleSentence": "Elle a reçu une belle rose rouge."
     },
     {
       "direction": "right",
       "clue_row": 5,
       "clue_col": 2,
-      "solution": "אולי",
-      "definition": "peut-être",
-      "exampleSentence": "Peut-être irons-nous au cinéma ce samedi."
+      "solution": "לשוב",
+      "definition": "revenir",
+      "exampleSentence": "Ils vont revenir de vacances la semaine prochaine."
     },
     {
       "direction": "right",
@@ -144,17 +144,17 @@
       "direction": "up-right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "מי",
-      "definition": "qui",
-      "exampleSentence": "Qui a sonné à la porte ?"
+      "solution": "רק",
+      "definition": "juste",
+      "exampleSentence": "J'ai juste besoin d'un verre d'eau fraîche."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "נצר",
-      "definition": "pousse",
-      "exampleSentence": "Une petite pousse verte sort de la terre."
+      "solution": "יער",
+      "definition": "bois",
+      "exampleSentence": "Nous aimons faire une promenade dans les bois."
     }
   ]
 }

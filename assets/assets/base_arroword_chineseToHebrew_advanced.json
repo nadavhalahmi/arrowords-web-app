@@ -16,33 +16,33 @@
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "יחס",
-      "definition": "态度",
-      "exampleSentence": "他对待工作的态度非常认真。"
+      "solution": "שלם",
+      "definition": "完整",
+      "exampleSentence": "这是完整的一本书。"
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "שיטה",
-      "definition": "做法",
-      "exampleSentence": "这道菜的做法非常简单好学。"
+      "solution": "הורה",
+      "definition": "家长",
+      "exampleSentence": "老师明天要开全体家长会。"
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "להירשם",
-      "definition": "报到",
-      "exampleSentence": "请到前台报到。"
+      "solution": "להפעיל",
+      "definition": "发动",
+      "exampleSentence": "他发动了机器来完成工作。"
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "זמר",
-      "definition": "歌手",
-      "exampleSentence": "那位歌手唱歌很好听。"
+      "solution": "חצר",
+      "definition": "院",
+      "exampleSentence": "他家的院子非常大。"
     },
     {
       "direction": "left-down",
@@ -56,33 +56,33 @@
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "חשמלית",
-      "definition": "电车",
-      "exampleSentence": "我每天坐电车去学校。"
+      "solution": "להצליח",
+      "definition": "成功",
+      "exampleSentence": "他终于成功了。"
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "סירה",
-      "definition": "船",
-      "exampleSentence": "我们在湖面上划了一只小船。"
+      "solution": "מורה",
+      "definition": "教师",
+      "exampleSentence": "这位教师在学校教中文。"
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 5,
-      "solution": "רופא",
-      "definition": "大夫",
-      "exampleSentence": "我需要看大夫。"
+      "solution": "רבים",
+      "definition": "众多",
+      "exampleSentence": "这里有众多的名胜古迹。"
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 6,
-      "solution": "חברה",
-      "definition": "公司",
-      "exampleSentence": "这家公司的业务做得很大。"
+      "solution": "הרבה",
+      "definition": "不少",
+      "exampleSentence": "公园里有不少美丽的花。"
     },
     {
       "direction": "down",
@@ -112,25 +112,25 @@
       "direction": "right",
       "clue_row": 3,
       "clue_col": 3,
-      "solution": "ירח",
-      "definition": "月亮",
-      "exampleSentence": "晚上天空中挂着明亮的月亮。"
+      "solution": "פרה",
+      "definition": "牛",
+      "exampleSentence": "田里有几头牛。"
     },
     {
       "direction": "right",
       "clue_row": 4,
       "clue_col": 3,
-      "solution": "רוב",
-      "definition": "多数",
-      "exampleSentence": "班里多数同学都喜欢运动。"
+      "solution": "עבר",
+      "definition": "过去",
+      "exampleSentence": "我们要向前看，不要总想着过去。"
     },
     {
       "direction": "right",
       "clue_row": 5,
       "clue_col": 2,
-      "solution": "לשפר",
-      "definition": "提高",
-      "exampleSentence": "多听磁带可以提高听力水平。"
+      "solution": "חייב",
+      "definition": "必须",
+      "exampleSentence": "我们过马路必须看红绿灯。"
     },
     {
       "direction": "right",
@@ -152,9 +152,9 @@
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "מאה",
-      "definition": "世纪",
-      "exampleSentence": "我们生活在21世纪。"
+      "solution": "למה",
+      "definition": "干吗",
+      "exampleSentence": "你干吗这么着急出门？"
     }
   ]
 }

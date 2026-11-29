@@ -4,21 +4,21 @@
   "mask_id": "mask_7_7_5",
   "starter_band": "intermediate",
   "roadmap_level": 2,
-  "avg_hardness": -7103.33,
+  "avg_hardness": -7058.67,
   "comments": [
     "Generated intermediate starter base arroword for dutchToHebrew",
     "Total clues: 18",
     "Mask: mask_7_7_5; band=intermediate; target_hardness=-7500. Hand-curate before shipping.",
-    "Avg hardness: -7103.33"
+    "Avg hardness: -7058.67"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "נאה",
-      "definition": "knap",
-      "exampleSentence": "Dat is een heel knap jongetje."
+      "solution": "מאה",
+      "definition": "honderd",
+      "exampleSentence": "Er zitten honderd mensen in de zaal."
     },
     {
       "direction": "down",

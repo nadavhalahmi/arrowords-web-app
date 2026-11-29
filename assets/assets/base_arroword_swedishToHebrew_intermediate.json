@@ -4,113 +4,121 @@
   "mask_id": "mask_7_7_5",
   "starter_band": "intermediate",
   "roadmap_level": 2,
-  "avg_hardness": -7501.28,
+  "avg_hardness": -7493.89,
   "comments": [
     "Generated intermediate starter base arroword for swedishToHebrew",
     "Total clues: 18",
     "Mask: mask_7_7_5; band=intermediate; target_hardness=-7500. Hand-curate before shipping.",
-    "Avg hardness: -7501.28"
+    "Avg hardness: -7493.89"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "צמח",
-      "definition": "växt",
-      "exampleSentence": "Denna gröna växt behöver mycket vatten."
+      "solution": "שלם",
+      "definition": "komplett",
+      "exampleSentence": "Det är komplett när allt är klart."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "פורה",
-      "definition": "produktiv",
-      "exampleSentence": "Jorden är mycket produktiv och ger en produktiv skörd."
+      "solution": "דוחה",
+      "definition": "äcklig",
+      "exampleSentence": "Maten smakade konstigt och var ganska äcklig."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "רכילות",
-      "definition": "skvaller",
-      "exampleSentence": "Hon gillar inte alls onödigt skvaller på kontoret."
+      "solution": "גרביים",
+      "definition": "strumpor",
+      "exampleSentence": "Jag måste köpa nya varma strumpor till vintern."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "חוש",
-      "definition": "sinne",
-      "exampleSentence": "Människan har fem vanliga sinnen."
+      "solution": "סוס",
+      "definition": "häst",
+      "exampleSentence": "Den vita hästen springer på ängen."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 6,
-      "solution": "גס",
-      "definition": "rå",
-      "exampleSentence": "Han var mycket rå och otrevlig mot sin granne."
+      "solution": "ים",
+      "definition": "hav",
+      "exampleSentence": "Vi simmar i det blå havet på sommaren."
     },
     {
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "מפורסם",
-      "definition": "berömd",
-      "exampleSentence": "Stockholm är en mycket berömd svensk stad."
+      "solution": "לדוגמה",
+      "definition": "exempelvis",
+      "exampleSentence": "Vi kan träffas imorgon, exempelvis klockan tre."
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "חושך",
-      "definition": "mörker",
-      "exampleSentence": "Barnen är rädda för mörker på natten."
+      "solution": "מוסר",
+      "definition": "moral",
+      "exampleSentence": "Det är viktigt att ha en stark moral."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 5,
-      "solution": "עותק",
-      "definition": "kopia",
-      "exampleSentence": "Jag behöver ta en kopia av det här pappret."
+      "solution": "ועוד",
+      "definition": "plus",
+      "exampleSentence": "Tre plus fyra är lika med sju."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 6,
-      "solution": "רחפן",
-      "definition": "drönare",
-      "exampleSentence": "Han filmade allt med en liten drönare."
+      "solution": "מרתף",
+      "definition": "källare",
+      "exampleSentence": "Vi förvarar gamla möbler i källaren."
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "רק",
-      "definition": "enbart",
-      "exampleSentence": "Kursen är enbart till för nybörjare."
+      "solution": "דג",
+      "definition": "fisk",
+      "exampleSentence": "Vi åt stekt fisk till middag i går."
     },
     {
       "direction": "down-right",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "רזה",
-      "definition": "smal",
-      "exampleSentence": "Katten är så smal att den kan springa igenom staketet."
+      "solution": "דעה",
+      "definition": "uppfattning",
+      "exampleSentence": "Min uppfattning är att vi måste börja tidigt."
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 1,
-      "solution": "זרם",
-      "definition": "ström",
-      "exampleSentence": "Det är en stark ström i den kalla floden."
+      "solution": "עלה",
+      "definition": "blad",
+      "exampleSentence": "Ett grönt blad faller från trädet."
     },
     {
       "direction": "right",
       "clue_row": 3,
+      "clue_col": 3,
+      "solution": "בום",
+      "definition": "pang",
+      "exampleSentence": "Det hördes ett högt pang från gatan."
+    },
+    {
+      "direction": "right",
+      "clue_row": 4,
       "clue_col": 3,
       "solution": "יער",
       "definition": "skog",
@@ -118,43 +126,35 @@
     },
     {
       "direction": "right",
-      "clue_row": 4,
-      "clue_col": 3,
-      "solution": "לוח",
-      "definition": "tavla",
-      "exampleSentence": "Läraren skriver nya ord på svarta tavlan."
-    },
-    {
-      "direction": "right",
       "clue_row": 5,
       "clue_col": 2,
-      "solution": "שותף",
-      "definition": "kompanjon",
-      "exampleSentence": "Han startade ett företag med sin gamla kompanjon."
+      "solution": "ציות",
+      "definition": "lydnad",
+      "exampleSentence": "Läraren förväntar sig god lydnad i klassrummet."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "מר",
-      "definition": "bitter",
-      "exampleSentence": "Han var bitter efter att ha förlorat matchen."
+      "solution": "הר",
+      "definition": "berg",
+      "exampleSentence": "Att gå uppför det höga berget var svårt."
     },
     {
       "direction": "up-right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "קר",
-      "definition": "kall",
-      "exampleSentence": "Det är väldigt kallt ute idag, ta på mössan."
+      "solution": "גל",
+      "definition": "våg",
+      "exampleSentence": "En stor våg slår mot stranden."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "תקן",
-      "definition": "standard",
-      "exampleSentence": "Den här produkten håller en hög standard."
+      "solution": "מדף",
+      "definition": "hylla",
+      "exampleSentence": "Boken står på översta hyllan."
     }
   ]
 }

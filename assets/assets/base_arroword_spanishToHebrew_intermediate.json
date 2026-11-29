@@ -4,45 +4,45 @@
   "mask_id": "mask_7_7_5",
   "starter_band": "intermediate",
   "roadmap_level": 2,
-  "avg_hardness": -7475.0,
+  "avg_hardness": -7517.94,
   "comments": [
     "Generated intermediate starter base arroword for spanishToHebrew",
     "Total clues: 18",
     "Mask: mask_7_7_5; band=intermediate; target_hardness=-7500. Hand-curate before shipping.",
-    "Avg hardness: -7475.00"
+    "Avg hardness: -7517.94"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "לאן",
-      "definition": "adónde",
-      "exampleSentence": "¿Adónde vas con tanta prisa hoy?"
+      "solution": "ישן",
+      "definition": "dormido",
+      "exampleSentence": "El perro está dormido en la alfombra de la sala."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "משמר",
-      "definition": "guardia",
-      "exampleSentence": "El equipo de guardia vigila la entrada del museo."
+      "solution": "להקה",
+      "definition": "banda",
+      "exampleSentence": "Escuchamos a nuestra banda favorita en el concierto."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "תעשייה",
-      "definition": "industria",
-      "exampleSentence": "La industria da trabajo a mucha gente."
+      "solution": "שרידים",
+      "definition": "restos",
+      "exampleSentence": "Encontramos antiguos restos romanos en la ciudad."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "מים",
-      "definition": "agua",
-      "exampleSentence": "Bebo un vaso de agua fresca cada mañana."
+      "solution": "מיד",
+      "definition": "inmediatamente",
+      "exampleSentence": "El doctor atendió al paciente inmediatamente."
     },
     {
       "direction": "left-down",
@@ -56,105 +56,105 @@
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "אמיתית",
-      "definition": "verdadera",
-      "exampleSentence": "Esta es una historia verdadera."
+      "solution": "שלישית",
+      "definition": "tercera",
+      "exampleSentence": "Vivo en la tercera planta de este edificio."
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "נשמע",
-      "definition": "suena",
-      "exampleSentence": "Esa canción suena muy bien en la radio."
+      "solution": "נהדר",
+      "definition": "fantástico",
+      "exampleSentence": "El viaje a la playa fue un día fantástico."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 5,
-      "solution": "נעשה",
-      "definition": "hagamos",
-      "exampleSentence": "Es mejor que hagamos la tarea ahora."
+      "solution": "רופא",
+      "definition": "médico",
+      "exampleSentence": "El médico me dio una medicina buena."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 6,
-      "solution": "הרים",
-      "definition": "montañas",
-      "exampleSentence": "Las altas montañas están cubiertas de nieve blanca."
+      "solution": "חדשה",
+      "definition": "nueva",
+      "exampleSentence": "Compré una camisa nueva para la fiesta."
     },
     {
       "direction": "down",
       "clue_row": 3,
+      "clue_col": 0,
+      "solution": "רק",
+      "definition": "solamente",
+      "exampleSentence": "Compré solamente una botella de agua."
+    },
+    {
+      "direction": "down-right",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "רמה",
+      "definition": "nivel",
+      "exampleSentence": "Este libro es para un nivel básico."
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 1,
+      "solution": "מלא",
+      "definition": "lleno",
+      "exampleSentence": "El vaso está lleno de agua fresca."
+    },
+    {
+      "direction": "right",
+      "clue_row": 3,
+      "clue_col": 3,
+      "solution": "ירח",
+      "definition": "luna",
+      "exampleSentence": "La luna brilla mucho en el cielo nocturno."
+    },
+    {
+      "direction": "right",
+      "clue_row": 4,
+      "clue_col": 3,
+      "solution": "דוד",
+      "definition": "tío",
+      "exampleSentence": "Mi tío vive en una casa muy bonita."
+    },
+    {
+      "direction": "right",
+      "clue_row": 5,
+      "clue_col": 2,
+      "solution": "טיפש",
+      "definition": "tonto",
+      "exampleSentence": "El niño tonto perdió su juguete favorito."
+    },
+    {
+      "direction": "right",
+      "clue_row": 6,
       "clue_col": 0,
       "solution": "אי",
       "definition": "isla",
       "exampleSentence": "Esa pequeña isla tiene playas muy hermosas."
     },
     {
-      "direction": "down-right",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "אשר",
-      "definition": "cual",
-      "exampleSentence": "Este es el libro del cual hablamos."
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 1,
-      "solution": "שמש",
-      "definition": "sol",
-      "exampleSentence": "El sol brilla con fuerza en el cielo azul."
-    },
-    {
-      "direction": "right",
-      "clue_row": 3,
-      "clue_col": 3,
-      "solution": "שנה",
-      "definition": "año",
-      "exampleSentence": "Mi hermano cumple años el próximo mes."
-    },
-    {
-      "direction": "right",
-      "clue_row": 4,
-      "clue_col": 3,
-      "solution": "יער",
-      "definition": "bosque",
-      "exampleSentence": "Hay muchos árboles altos en este bosque."
-    },
-    {
-      "direction": "right",
-      "clue_row": 5,
-      "clue_col": 2,
-      "solution": "שישי",
-      "definition": "viernes",
-      "exampleSentence": "El próximo viernes salimos de vacaciones con amigos."
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
-      "clue_col": 0,
-      "solution": "שש",
-      "definition": "seis",
-      "exampleSentence": "Tengo seis años estudiando este idioma."
-    },
-    {
       "direction": "up-right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "ים",
-      "definition": "mar",
-      "exampleSentence": "El agua del mar está muy fría hoy."
+      "solution": "קל",
+      "definition": "fácil",
+      "exampleSentence": "Este ejercicio de gramática es muy fácil de hacer."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "ההם",
-      "definition": "aquellos",
-      "exampleSentence": "Aquellos edificios altos son nuevos."
+      "solution": "מאה",
+      "definition": "cien",
+      "exampleSentence": "Tengo cien pesos en mi cartera."
     }
   ]
 }

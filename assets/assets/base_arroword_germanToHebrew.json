@@ -4,141 +4,141 @@
   "mask_id": "mask_7_7_5",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -8118.17,
+  "avg_hardness": -8159.44,
   "comments": [
     "Generated beginner starter base arroword for germanToHebrew",
     "Total clues: 18",
     "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -8118.17"
+    "Avg hardness: -8159.44"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "מלא",
-      "definition": "voll",
-      "exampleSentence": "Das Glas ist heute komplett voll mit frischer Milch."
+      "solution": "אחד",
+      "definition": "ein",
+      "exampleSentence": "Ich habe nur ein Buch in der Tasche."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "הרבה",
-      "definition": "viel",
-      "exampleSentence": "Ich habe heute noch sehr viel Arbeit zu erledigen."
+      "solution": "יותר",
+      "definition": "mehr",
+      "exampleSentence": "Ich möchte heute Abend gerne mehr lernen."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "נעליים",
-      "definition": "Schuhe",
-      "exampleSentence": "Diese neuen Schuhe sind sehr bequem zum Laufen."
+      "solution": "להיפגש",
+      "definition": "treffen",
+      "exampleSentence": "Ich möchte mich am Nachmittag mit Freunden im Café treffen."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "רכב",
-      "definition": "Auto",
-      "exampleSentence": "Ich fahre jeden Tag mit dem Auto zur Arbeit."
+      "solution": "מיד",
+      "definition": "sofort",
+      "exampleSentence": "Bitte räume dein Zimmer sofort auf."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 6,
-      "solution": "אי",
-      "definition": "Insel",
-      "exampleSentence": "Das ist eine schöne Insel."
+      "solution": "די",
+      "definition": "ziemlich",
+      "exampleSentence": "Das Wetter ist heute draußen ziemlich kalt."
     },
     {
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "להכניס",
-      "definition": "stecken",
-      "exampleSentence": "Du kannst den Brief in diesen Umschlag stecken."
+      "solution": "חיילים",
+      "definition": "Soldaten",
+      "exampleSentence": "Die Soldaten marschierten gemeinsam durch das große Tor."
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "ארבע",
-      "definition": "vier",
-      "exampleSentence": "Eine Katze hat genau vier gesunde Beine und einen Schwanz."
+      "solution": "דודה",
+      "definition": "Tante",
+      "exampleSentence": "Meine nette Tante macht den besten Kuchen."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 5,
-      "solution": "מעשי",
-      "definition": "praktisch",
-      "exampleSentence": "Dieser Kurs bietet viele nützliche und praktische Tipps für den Alltag."
+      "solution": "ורוד",
+      "definition": "Rosa",
+      "exampleSentence": "Das kleine Mädchen liebt ein Kleid in hellem Rosa."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 6,
-      "solution": "ידיד",
-      "definition": "Freund",
-      "exampleSentence": "Er ist ein guter Freund, mit dem ich gerne rede."
+      "solution": "מקרה",
+      "definition": "Fall",
+      "exampleSentence": "In diesem speziellen Fall müssen wir die Polizei rufen."
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "אם",
-      "definition": "wenn",
-      "exampleSentence": "Wenn es morgen regnet, bleiben wir zu Hause."
+      "solution": "שם",
+      "definition": "dort",
+      "exampleSentence": "Dort drüben steht ein sehr altes Haus."
     },
     {
       "direction": "down-right",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "אלה",
-      "definition": "diese",
-      "exampleSentence": "Diese blumen blühen im Garten besonders schön."
+      "solution": "שאר",
+      "definition": "Rest",
+      "exampleSentence": "Ich habe den Rest vom Kuchen gegessen."
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 1,
-      "solution": "ליד",
-      "definition": "neben",
-      "exampleSentence": "Die Lampe steht direkt neben dem großen braunen Sofa."
+      "solution": "איך",
+      "definition": "wie",
+      "exampleSentence": "Wie geht es dir heute?"
     },
     {
       "direction": "right",
       "clue_row": 3,
       "clue_col": 3,
-      "solution": "למי",
-      "definition": "wem",
-      "exampleSentence": "Wem gehört dieses blaue Fahrrad im Hof?"
+      "solution": "יום",
+      "definition": "Tag",
+      "exampleSentence": "Dieses Ticket ist für den heutigen Tag."
     },
     {
       "direction": "right",
       "clue_row": 4,
       "clue_col": 3,
-      "solution": "יעד",
-      "definition": "Ziel",
-      "exampleSentence": "Unser Ziel ist der Berg im Land."
+      "solution": "פרק",
+      "definition": "Folge",
+      "exampleSentence": "Ich habe gestern die spannende nächste Folge der Serie gesehen."
     },
     {
       "direction": "right",
       "clue_row": 5,
       "clue_col": 2,
-      "solution": "שישי",
-      "definition": "Freitag",
-      "exampleSentence": "Am Freitag freue ich mich auf das Wochenende."
+      "solution": "לגור",
+      "definition": "wohnen",
+      "exampleSentence": "Meine Familie und ich wohnen in einer großen Stadt."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "די",
-      "definition": "ziemlich",
-      "exampleSentence": "Das Wetter ist heute draußen ziemlich kalt."
+      "solution": "כן",
+      "definition": "ja",
+      "exampleSentence": "Ja, ich komme heute Abend gerne mit ins Kino."
     },
     {
       "direction": "up-right",
@@ -152,9 +152,9 @@
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "מיד",
-      "definition": "sofort",
-      "exampleSentence": "Bitte räume dein Zimmer sofort auf."
+      "solution": "שדה",
+      "definition": "Feld",
+      "exampleSentence": "Auf dem grünen Feld wachsen im Sommer schöne rote Blumen."
     }
   ]
 }

@@ -4,157 +4,157 @@
   "mask_id": "mask_7_7_5",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -9551.11,
+  "avg_hardness": -9629.72,
   "comments": [
     "Generated beginner starter base arroword for englishToHebrew",
     "Total clues: 18",
     "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -9551.11"
+    "Avg hardness: -9629.72"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "אחר",
-      "definition": "another",
-      "exampleSentence": "If you do not like this shirt, try another one."
+      "solution": "חמש",
+      "definition": "five",
+      "exampleSentence": "The news is on channel five."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "מוכן",
-      "definition": "ready",
-      "exampleSentence": "Dinner is hot and ready to eat."
+      "solution": "ביחד",
+      "definition": "together",
+      "exampleSentence": "Let us sing a happy song together."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "שאריות",
-      "definition": "remains",
-      "exampleSentence": "I threw away the remains of my dinner."
+      "solution": "להחזיק",
+      "definition": "to hold",
+      "exampleSentence": "Please use two hands to hold this."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "כיף",
-      "definition": "fun",
-      "exampleSentence": "It is fun to mix blue paint."
+      "solution": "מוח",
+      "definition": "brain",
+      "exampleSentence": "Your human brain helps you think deeply."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 6,
-      "solution": "די",
-      "definition": "enough",
-      "exampleSentence": "There is enough food for all."
+      "solution": "גב",
+      "definition": "back",
+      "exampleSentence": "My lower back hurts from lifting heavy boxes."
     },
     {
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "חמישים",
-      "definition": "fifty",
-      "exampleSentence": "Fifty percent is exactly one half."
+      "solution": "מבולבל",
+      "definition": "confused",
+      "exampleSentence": "I am confused by wrong directions."
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "רופא",
-      "definition": "doctor",
-      "exampleSentence": "The doctor gave me a pill."
+      "solution": "שיחה",
+      "definition": "conversation",
+      "exampleSentence": "They had a long phone conversation."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 5,
-      "solution": "עשוי",
-      "definition": "made",
-      "exampleSentence": "This table is made of hard wood."
+      "solution": "בושה",
+      "definition": "shame",
+      "exampleSentence": "He felt deep shame for his mistake."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 6,
-      "solution": "מרחק",
-      "definition": "distance",
-      "exampleSentence": "The distance between the two cities is huge."
+      "solution": "רגיל",
+      "definition": "usual",
+      "exampleSentence": "We met at the usual place."
     },
     {
       "direction": "down",
       "clue_row": 3,
+      "clue_col": 0,
+      "solution": "דק",
+      "definition": "thin",
+      "exampleSentence": "The paper is very white and thin."
+    },
+    {
+      "direction": "down-right",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "דוד",
+      "definition": "uncle",
+      "exampleSentence": "My kind uncle is my dad's brother."
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 1,
+      "solution": "ורד",
+      "definition": "rose",
+      "exampleSentence": "He gave her a beautiful red rose flower."
+    },
+    {
+      "direction": "right",
+      "clue_row": 3,
+      "clue_col": 3,
+      "solution": "חבר",
+      "definition": "friend",
+      "exampleSentence": "My best friend is very nice."
+    },
+    {
+      "direction": "right",
+      "clue_row": 4,
+      "clue_col": 3,
+      "solution": "זוג",
+      "definition": "couple",
+      "exampleSentence": "The married couple walked together."
+    },
+    {
+      "direction": "right",
+      "clue_row": 5,
+      "clue_col": 2,
+      "solution": "אישי",
+      "definition": "personal",
+      "exampleSentence": "This is my private and personal letter."
+    },
+    {
+      "direction": "right",
+      "clue_row": 6,
+      "clue_col": 0,
+      "solution": "די",
+      "definition": "enough",
+      "exampleSentence": "There is enough food for all."
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 6,
       "clue_col": 0,
       "solution": "קר",
       "definition": "cold",
       "exampleSentence": "Winter weather is very freezing and cold."
     },
     {
-      "direction": "down-right",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "קרן",
-      "definition": "horn",
-      "exampleSentence": "The angry bull has a sharp, pointed horn."
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 1,
-      "solution": "רכב",
-      "definition": "car",
-      "exampleSentence": "He drives a fast red sports car."
-    },
-    {
-      "direction": "right",
-      "clue_row": 3,
-      "clue_col": 3,
-      "solution": "רעם",
-      "definition": "thunder",
-      "exampleSentence": "Loud thunder scared the sleeping baby."
-    },
-    {
-      "direction": "right",
-      "clue_row": 4,
-      "clue_col": 3,
-      "solution": "ישר",
-      "definition": "straight",
-      "exampleSentence": "Draw a long, straight line on paper."
-    },
-    {
-      "direction": "right",
-      "clue_row": 5,
-      "clue_col": 2,
-      "solution": "רווח",
-      "definition": "space",
-      "exampleSentence": "Leave a blank space between the written words."
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
-      "clue_col": 0,
-      "solution": "בר",
-      "definition": "wild",
-      "exampleSentence": "This wild plant grows in the field."
-    },
-    {
-      "direction": "up-right",
-      "clue_row": 6,
-      "clue_col": 0,
-      "solution": "רך",
-      "definition": "soft",
-      "exampleSentence": "The small cat has soft fur."
-    },
-    {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "תיק",
-      "definition": "bag",
-      "exampleSentence": "Put your books inside the school bag."
+      "solution": "קהל",
+      "definition": "public",
+      "exampleSentence": "The park is open to the public."
     }
   ]
 }
