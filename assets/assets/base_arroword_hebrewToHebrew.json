@@ -1,169 +1,161 @@
 {
   "num_rows": 7,
   "num_cols": 7,
-  "mask_id": "mask_7_7_20_1",
-  "starter_band": "beginner",
-  "roadmap_level": 1,
-  "avg_hardness": -8000.0,
+  "mask_id": "mask_7_7_5",
+  "starter_band": "advanced",
+  "roadmap_level": 3,
+  "avg_hardness": -2711.56,
   "comments": [
     "Psychometric Hebrew verbal starter. Synonym, definition, secondary sense, or idiom. Not a vocabulary lesson.",
-    "Generated beginner starter base arroword for hebrewToHebrew",
-    "Total clues: 19",
-    "Mask: mask_7_7_20_1; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -8000.00"
+    "Generated advanced starter base arroword for hebrewToHebrew",
+    "Total clues: 18",
+    "Mask: mask_7_7_5; band=advanced; target_hardness=-5000. Hand-curate before shipping.",
+    "Avg hardness: -2711.56"
   ],
   "clues": [
     {
-      "direction": "down-right",
+      "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "אבא",
-      "definition": "כינוי לאב",
-      "exampleSentence": "הילד קרא בקול רם לאבא שלו."
+      "solution": "ועד",
+      "definition": "קבוצת נבחרים",
+      "exampleSentence": "ועד העובדים הכריז על שביתה כללית במשק."
     },
     {
       "direction": "down",
       "clue_row": 0,
-      "clue_col": 1,
-      "solution": "בן",
-      "definition": "צאצא זכר",
-      "exampleSentence": "הוא גאה מאוד בבנו שסיים את לימודיו."
-    },
-    {
-      "direction": "right-down",
-      "clue_row": 0,
-      "clue_col": 1,
-      "solution": "נאיביות",
-      "definition": "תמימות",
-      "exampleSentence": "יש מידה רבה של נאיביות בגישתו אל העולם."
-    },
-    {
-      "direction": "right",
-      "clue_row": 0,
-      "clue_col": 3,
-      "solution": "בא",
-      "definition": "הגיע",
-      "exampleSentence": "האורח בא לביקור קצר בביתנו בשעות הערב."
-    },
-    {
-      "direction": "right-down",
-      "clue_row": 0,
-      "clue_col": 3,
-      "solution": "במישרין",
-      "definition": "ללא תיווך",
-      "exampleSentence": "הוא פנה אל המנהל במישרין כדי להציע רעיון."
+      "clue_col": 2,
+      "solution": "לאות",
+      "definition": "עייפות",
+      "exampleSentence": "העבודה הקשה גרמה להם תחושת לאות רבה."
     },
     {
       "direction": "down",
       "clue_row": 0,
-      "clue_col": 6,
-      "solution": "אנרכיה",
-      "definition": "העדר שלטון",
-      "exampleSentence": "לאחר נפילת הממשלה שררה אנרכיה מוחלטת במדינה."
+      "clue_col": 4,
+      "solution": "מהדרין",
+      "definition": "מקפידים ביותר",
+      "exampleSentence": "המהדרין במצווה זו מקפידים על כל פרט קטן."
+    },
+    {
+      "direction": "left-down",
+      "clue_row": 0,
+      "clue_col": 4,
+      "solution": "אוב",
+      "definition": "כישוף",
+      "exampleSentence": "המכשפה הואשמה בעריכת טקסי אוב אסורים."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 6,
-      "solution": "אלו",
-      "definition": "מילת רמז",
-      "exampleSentence": "אלו הם האנשים שתרמו להצלחת הפרויקט."
-    },
-    {
-      "direction": "down",
-      "clue_row": 1,
-      "clue_col": 3,
-      "solution": "קל",
-      "definition": "שאינו כבד",
-      "exampleSentence": "התיק הזה קל מאוד ונוח לנשיאה."
+      "solution": "עי",
+      "definition": "תל חרבות",
+      "exampleSentence": "העיר העתיקה הפכה לעי חרבות לאחר המלחמה."
     },
     {
       "direction": "right",
       "clue_row": 1,
-      "clue_col": 3,
-      "solution": "מלא",
-      "definition": "גדוש",
-      "exampleSentence": "הכוס הייתה מלאה עד שפתה במים."
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
       "clue_col": 0,
-      "solution": "בשל",
-      "definition": "מוכן לאכילה",
-      "exampleSentence": "הפרי בשל ומתוק מאוד לאחר ימי השמש."
+      "solution": "עלומים",
+      "definition": "נעורים",
+      "exampleSentence": "ימי עלומים שבים אליו מדי פעם בזיכרונותיו המתוקים."
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "ניקיון",
-      "definition": "היעדר לכלוך",
-      "exampleSentence": "בעלת הבית הקפידה על ניקיון יסודי בכל החדרים."
-    },
-    {
-      "direction": "right",
-      "clue_row": 3,
-      "clue_col": 1,
-      "solution": "בלש",
-      "definition": "חוקר משטרתי או פרטי",
-      "exampleSentence": "הבלש חיפש רמזים בזירת הפשע המסתורית."
+      "solution": "דאבה",
+      "definition": "צער",
+      "exampleSentence": "דאבה רבה אופפה את הקהילה עם הישמע הבשורה המרה על האסון."
     },
     {
       "direction": "down",
-      "clue_row": 3,
+      "clue_row": 2,
       "clue_col": 5,
-      "solution": "תרד",
-      "definition": "ירק עליים",
-      "exampleSentence": "הכנתי פשטידת תרד ירוקה ובריאה לארוחת הערב."
+      "solution": "יהרה",
+      "definition": "גאווה",
+      "exampleSentence": "הצלחתה סיחררה אותה והיא התמלאה יהרה."
     },
     {
       "direction": "down",
-      "clue_row": 4,
+      "clue_row": 2,
+      "clue_col": 6,
+      "solution": "שטנה",
+      "definition": "שנאה עזה",
+      "exampleSentence": "המלחמה הארוכה הותירה אחריה שטנה עמוקה בין העמים."
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "עג",
+      "definition": "יצר מעגל",
+      "exampleSentence": "החברים עגו מעגל גדול סביב המדורה הבוערת בלילה."
+    },
+    {
+      "direction": "down-right",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "עשת",
+      "definition": "גוש מתכת",
+      "exampleSentence": "הצורף המיס עשת ברזל כדי ליצור כלי עבודה."
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
       "clue_col": 1,
-      "solution": "גב",
-      "definition": "חלק אחורי בגוף",
-      "exampleSentence": "כאב לי הגב אחרי יום עבודה ארוך."
+      "solution": "שלח",
+      "definition": "חרב קצרה",
+      "exampleSentence": "הלוחם העתיק שלף את השלח שלו מן התער."
+    },
+    {
+      "direction": "right",
+      "clue_row": 3,
+      "clue_col": 3,
+      "solution": "דיש",
+      "definition": "דריכת שיבולים",
+      "exampleSentence": "החקלאים השתמשו במקלות לצורך דיש התבואה בשדה."
     },
     {
       "direction": "right",
       "clue_row": 4,
       "clue_col": 3,
-      "solution": "רתך",
-      "definition": "אומן מתכת",
-      "exampleSentence": "הרתך חיבר יחד את צינורות הברזל הגדולים בסדנה."
+      "solution": "רהט",
+      "definition": "שוקת בהמות",
+      "exampleSentence": "הפרות מיהרו לשתות מים מתוך הרהט החדש ברפת."
     },
     {
       "direction": "right",
       "clue_row": 5,
-      "clue_col": 3,
-      "solution": "ירי",
-      "definition": "הפעלת נשק חם",
-      "exampleSentence": "קולות ירי נשמעו מרחוק במהלך התרגיל הצבאי."
+      "clue_col": 2,
+      "solution": "טירן",
+      "definition": "שליט אכזר",
+      "exampleSentence": "העם התקומם כנגד הטירן שדיכא אותם."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "בת",
-      "definition": "צאצאית",
-      "exampleSentence": "נולדה להם בת יפהפייה ביום חמישי האחרון."
+      "solution": "חת",
+      "definition": "פחד",
+      "exampleSentence": "היא התמודדה עם האתגר ללא שום חת בליבה."
     },
     {
       "direction": "up-right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "לגו",
-      "definition": "משחק הרכבה",
-      "exampleSentence": "הילד שיחק במשחק לגו ובנה מגדל גבוה."
+      "solution": "גל",
+      "definition": "ערימה",
+      "exampleSentence": "הפועלים ערמו את האבנים לגל גדול בשולי הדרך."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "נדה",
-      "definition": "התרחקה",
-      "exampleSentence": "היא נדה הצידה כדי לא להפריע לעוברים."
+      "solution": "נהה",
+      "definition": "נמשך אחרי",
+      "exampleSentence": "הציבור נהה אחרי המנהיג הכריזמטי."
     }
   ]
 }
