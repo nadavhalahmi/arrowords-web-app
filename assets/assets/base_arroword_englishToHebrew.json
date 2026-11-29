@@ -26,7 +26,8 @@
       "clue_col": 2,
       "solution": "ביחד",
       "definition": "together",
-      "exampleSentence": "Let us sing a happy song together."
+      "exampleSentence": "Let us sing a happy song together.",
+      "hardness": -6000.0
     },
     {
       "direction": "down",
@@ -34,7 +35,8 @@
       "clue_col": 4,
       "solution": "להחזיק",
       "definition": "to hold",
-      "exampleSentence": "Please use two hands to hold this."
+      "exampleSentence": "Please use two hands to hold this.",
+      "hardness": 0.0
     },
     {
       "direction": "left-down",
@@ -42,7 +44,8 @@
       "clue_col": 4,
       "solution": "מוח",
       "definition": "brain",
-      "exampleSentence": "Your human brain helps you think deeply."
+      "exampleSentence": "Your human brain helps you think deeply.",
+      "hardness": -7778.0
     },
     {
       "direction": "left-down",
@@ -50,7 +53,8 @@
       "clue_col": 6,
       "solution": "גב",
       "definition": "back",
-      "exampleSentence": "My lower back hurts from lifting heavy boxes."
+      "exampleSentence": "My lower back hurts from lifting heavy boxes.",
+      "hardness": -8667.0
     },
     {
       "direction": "right",
@@ -58,7 +62,8 @@
       "clue_col": 0,
       "solution": "מבולבל",
       "definition": "confused",
-      "exampleSentence": "I am confused by wrong directions."
+      "exampleSentence": "I am confused by wrong directions.",
+      "hardness": -5000.0
     },
     {
       "direction": "right",
@@ -66,7 +71,8 @@
       "clue_col": 0,
       "solution": "שיחה",
       "definition": "conversation",
-      "exampleSentence": "They had a long phone conversation."
+      "exampleSentence": "They had a long phone conversation.",
+      "hardness": -7143.0
     },
     {
       "direction": "down",
@@ -74,7 +80,8 @@
       "clue_col": 5,
       "solution": "בושה",
       "definition": "shame",
-      "exampleSentence": "He felt deep shame for his mistake."
+      "exampleSentence": "He felt deep shame for his mistake.",
+      "hardness": 0.0
     },
     {
       "direction": "down",
@@ -82,7 +89,8 @@
       "clue_col": 6,
       "solution": "רגיל",
       "definition": "usual",
-      "exampleSentence": "We met at the usual place."
+      "exampleSentence": "We met at the usual place.",
+      "hardness": -3333.0
     },
     {
       "direction": "down",
@@ -90,7 +98,8 @@
       "clue_col": 0,
       "solution": "דק",
       "definition": "thin",
-      "exampleSentence": "The paper is very white and thin."
+      "exampleSentence": "The paper is very white and thin.",
+      "hardness": 0.0
     },
     {
       "direction": "down-right",
@@ -98,7 +107,8 @@
       "clue_col": 0,
       "solution": "דוד",
       "definition": "uncle",
-      "exampleSentence": "My kind uncle is my dad's brother."
+      "exampleSentence": "My kind uncle is my dad's brother.",
+      "hardness": -8947.0
     },
     {
       "direction": "down",
@@ -106,7 +116,8 @@
       "clue_col": 1,
       "solution": "ורד",
       "definition": "rose",
-      "exampleSentence": "He gave her a beautiful red rose flower."
+      "exampleSentence": "He gave her a beautiful red rose flower.",
+      "hardness": -9545.0
     },
     {
       "direction": "right",
@@ -114,7 +125,8 @@
       "clue_col": 3,
       "solution": "חבר",
       "definition": "friend",
-      "exampleSentence": "My best friend is very nice."
+      "exampleSentence": "My best friend is very nice.",
+      "hardness": 0.0
     },
     {
       "direction": "right",
@@ -122,7 +134,8 @@
       "clue_col": 3,
       "solution": "זוג",
       "definition": "couple",
-      "exampleSentence": "The married couple walked together."
+      "exampleSentence": "The married couple walked together.",
+      "hardness": 0.0
     },
     {
       "direction": "right",
@@ -130,7 +143,8 @@
       "clue_col": 2,
       "solution": "אישי",
       "definition": "personal",
-      "exampleSentence": "This is my private and personal letter."
+      "exampleSentence": "This is my private and personal letter.",
+      "hardness": -3333.0
     },
     {
       "direction": "right",
@@ -138,7 +152,8 @@
       "clue_col": 0,
       "solution": "די",
       "definition": "enough",
-      "exampleSentence": "There is enough food for all."
+      "exampleSentence": "There is enough food for all.",
+      "hardness": -8750.0
     },
     {
       "direction": "up-right",
@@ -146,7 +161,8 @@
       "clue_col": 0,
       "solution": "קר",
       "definition": "cold",
-      "exampleSentence": "Winter weather is very freezing and cold."
+      "exampleSentence": "Winter weather is very freezing and cold.",
+      "hardness": -9200.0
     },
     {
       "direction": "right",
@@ -154,7 +170,8 @@
       "clue_col": 3,
       "solution": "קהל",
       "definition": "public",
-      "exampleSentence": "The park is open to the public."
+      "exampleSentence": "The park is open to the public.",
+      "hardness": 0.0
     }
   ]
 }

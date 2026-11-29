@@ -18,7 +18,8 @@
       "clue_col": 0,
       "solution": "ההם",
       "definition": "أُولَئِكْ",
-      "exampleSentence": "أُولَئِكَ هُمُ الرِّجَالُ الطَّيِّبُونَ فِي الْقَرْيَةِ"
+      "exampleSentence": "أُولَئِكَ هُمُ الرِّجَالُ الطَّيِّبُونَ فِي الْقَرْيَةِ",
+      "hardness": -9355.0
     },
     {
       "direction": "down",
@@ -26,7 +27,8 @@
       "clue_col": 2,
       "solution": "בלבד",
       "definition": "فَحَسْبْ",
-      "exampleSentence": "هَذَا هُوَ السَّبَبُ فَحَسْبْ"
+      "exampleSentence": "هَذَا هُوَ السَّبَبُ فَحَسْبْ",
+      "hardness": -3333.0
     },
     {
       "direction": "down",
@@ -42,7 +44,8 @@
       "clue_col": 4,
       "solution": "איך",
       "definition": "كَيْفْ",
-      "exampleSentence": "كَيْفَ حَالُكَ فِي هَذَا الْيَوْمِ الْجَمِيلْ"
+      "exampleSentence": "كَيْفَ حَالُكَ فِي هَذَا الْيَوْمِ الْجَمِيلْ",
+      "hardness": -7143.0
     },
     {
       "direction": "left-down",
@@ -50,7 +53,8 @@
       "clue_col": 6,
       "solution": "די",
       "definition": "كَفَى",
-      "exampleSentence": "كَفَى كَلَامًا، حَانَ وَقْتُ الْعَمَلِ الْآنْ"
+      "exampleSentence": "كَفَى كَلَامًا، حَانَ وَقْتُ الْعَمَلِ الْآنْ",
+      "hardness": -9811.0
     },
     {
       "direction": "right",
@@ -66,7 +70,8 @@
       "clue_col": 0,
       "solution": "מלכה",
       "definition": "مَلِكَة",
-      "exampleSentence": "كَانَتِ الْمَلِكَةُ تَعِيشُ فِي قَصْرٍ كَبِيرٍ وَجَمِيلْ"
+      "exampleSentence": "كَانَتِ الْمَلِكَةُ تَعِيشُ فِي قَصْرٍ كَبِيرٍ وَجَمِيلْ",
+      "hardness": 0.0
     },
     {
       "direction": "down",
@@ -74,7 +79,8 @@
       "clue_col": 5,
       "solution": "משרה",
       "definition": "وَظِيفَة",
-      "exampleSentence": "حَصَلْتُ عَلَى وَظِيفَةٍ جَدِيدَةٍ فِي مَكْتَبٍ كَبِيرْ"
+      "exampleSentence": "حَصَلْتُ عَلَى وَظِيفَةٍ جَدِيدَةٍ فِي مَكْتَبٍ كَبِيرْ",
+      "hardness": 0.0
     },
     {
       "direction": "down",
@@ -90,7 +96,8 @@
       "clue_col": 0,
       "solution": "לא",
       "definition": "لَا",
-      "exampleSentence": "لَا أُرِيدُ الذَّهَابَ إِلَى الْمَدْرَسَةِ الْيَوْمْ"
+      "exampleSentence": "لَا أُرِيدُ الذَّهَابَ إِلَى الْمَدْرَسَةِ الْيَوْمْ",
+      "hardness": -9677.0
     },
     {
       "direction": "down-right",
@@ -98,7 +105,8 @@
       "clue_col": 0,
       "solution": "ליד",
       "definition": "بِجَانِبْ",
-      "exampleSentence": "يَجْلِسُ الطَّالِبُ بِجَانِبِ صَدِيقِهِ فِي الْفَصْلْ"
+      "exampleSentence": "يَجْلِسُ الطَّالِبُ بِجَانِبِ صَدِيقِهِ فِي الْفَصْلْ",
+      "hardness": -9355.0
     },
     {
       "direction": "down",
@@ -106,7 +114,8 @@
       "clue_col": 1,
       "solution": "יום",
       "definition": "يَوْمْ",
-      "exampleSentence": "هَذَا يَوْمٌ سَعِيدٌ جِدًّا بِالنِّسْبَةِ لِي"
+      "exampleSentence": "هَذَا يَوْمٌ سَعِيدٌ جِدًّا بِالنِّسْبَةِ لِي",
+      "hardness": -9753.0
     },
     {
       "direction": "right",
@@ -114,7 +123,8 @@
       "clue_col": 3,
       "solution": "רמה",
       "definition": "مُسْتَوَى",
-      "exampleSentence": "وَصَلَ الطَّالِبُ إِلَى مُسْتَوَى عَالٍ فِي الدِّرَاسَة"
+      "exampleSentence": "وَصَلَ الطَّالِبُ إِلَى مُسْتَوَى عَالٍ فِي الدِّرَاسَة",
+      "hardness": -8261.0
     },
     {
       "direction": "right",
@@ -122,7 +132,8 @@
       "clue_col": 3,
       "solution": "ישן",
       "definition": "الْقَدِيمْ",
-      "exampleSentence": "هَذَا هُوَ الْكِتَابُ الْقَدِيمُ الَّذِي قَرَأْتُهُ سَابِقًا"
+      "exampleSentence": "هَذَا هُوَ الْكِتَابُ الْقَدِيمُ الَّذِي قَرَأْتُهُ سَابِقًا",
+      "hardness": -6667.0
     },
     {
       "direction": "right",
@@ -130,7 +141,8 @@
       "clue_col": 2,
       "solution": "דירה",
       "definition": "شَقَّة",
-      "exampleSentence": "سكنت في شَقَّة صغيرة وسط المدينة."
+      "exampleSentence": "سكنت في شَقَّة صغيرة وسط المدينة.",
+      "hardness": -6667.0
     },
     {
       "direction": "right",
@@ -138,7 +150,8 @@
       "clue_col": 0,
       "solution": "מי",
       "definition": "مَنْ",
-      "exampleSentence": "مَنْ هُوَ الشَّخْصُ الَّذِي يَتَحَدَّثُ هُنَاكْ"
+      "exampleSentence": "مَنْ هُوَ الشَّخْصُ الَّذِي يَتَحَدَّثُ هُنَاكْ",
+      "hardness": -9375.0
     },
     {
       "direction": "up-right",
@@ -146,7 +159,8 @@
       "clue_col": 0,
       "solution": "או",
       "definition": "أَوْ",
-      "exampleSentence": "تُرِيدُ شُرْبَ الشَّايِ أَوْ الْقَهْوَة؟"
+      "exampleSentence": "تُرِيدُ شُرْبَ الشَّايِ أَوْ الْقَهْوَة؟",
+      "hardness": -9733.0
     },
     {
       "direction": "right",
@@ -154,7 +168,8 @@
       "clue_col": 3,
       "solution": "מהר",
       "definition": "بِسُرْعَة",
-      "exampleSentence": "يَجِبُ أَنْ نَذْهَبَ بِسُرْعَةٍ إِلَى المَدْرَسَة"
+      "exampleSentence": "يَجِبُ أَنْ نَذْهَبَ بِسُرْعَةٍ إِلَى المَدْرَسَة",
+      "hardness": -8947.0
     }
   ]
 }

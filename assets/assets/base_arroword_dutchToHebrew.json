@@ -18,7 +18,8 @@
       "clue_col": 0,
       "solution": "חלק",
       "definition": "deel",
-      "exampleSentence": "Dit is een belangrijk deel van het boek."
+      "exampleSentence": "Dit is een belangrijk deel van het boek.",
+      "hardness": -6000.0
     },
     {
       "direction": "down",
@@ -26,7 +27,8 @@
       "clue_col": 2,
       "solution": "הנאה",
       "definition": "plezier",
-      "exampleSentence": "Ik wens je veel plezier vandaag."
+      "exampleSentence": "Ik wens je veel plezier vandaag.",
+      "hardness": 0.0
     },
     {
       "direction": "down",
@@ -34,7 +36,8 @@
       "clue_col": 4,
       "solution": "כישרון",
       "definition": "talent",
-      "exampleSentence": "Zij heeft veel talent voor het spelen van piano."
+      "exampleSentence": "Zij heeft veel talent voor het spelen van piano.",
+      "hardness": 0.0
     },
     {
       "direction": "left-down",
@@ -42,7 +45,8 @@
       "clue_col": 4,
       "solution": "היא",
       "definition": "ze",
-      "exampleSentence": "Ze spreekt heel goed Nederlands."
+      "exampleSentence": "Ze spreekt heel goed Nederlands.",
+      "hardness": -8462.0
     },
     {
       "direction": "left-down",
@@ -50,7 +54,8 @@
       "clue_col": 6,
       "solution": "כן",
       "definition": "ja",
-      "exampleSentence": "Ja, ik ga graag mee wandelen."
+      "exampleSentence": "Ja, ik ga graag mee wandelen.",
+      "hardness": -9630.0
     },
     {
       "direction": "right",
@@ -58,7 +63,8 @@
       "clue_col": 0,
       "solution": "להיכנס",
       "definition": "binnenkomen",
-      "exampleSentence": "Mag ik nu eindelijk bij u binnenkomen?"
+      "exampleSentence": "Mag ik nu eindelijk bij u binnenkomen?",
+      "hardness": -3333.0
     },
     {
       "direction": "right",
@@ -66,7 +72,8 @@
       "clue_col": 0,
       "solution": "קנאי",
       "definition": "jaloers",
-      "exampleSentence": "Hij is jaloers op mijn nieuwe fiets."
+      "exampleSentence": "Hij is jaloers op mijn nieuwe fiets.",
+      "hardness": -5000.0
     },
     {
       "direction": "down",
@@ -74,7 +81,8 @@
       "clue_col": 5,
       "solution": "כאלה",
       "definition": "zulke",
-      "exampleSentence": "Ik heb nog nooit zulke mooie bloemen gezien."
+      "exampleSentence": "Ik heb nog nooit zulke mooie bloemen gezien.",
+      "hardness": 0.0
     },
     {
       "direction": "down",
@@ -82,7 +90,8 @@
       "clue_col": 6,
       "solution": "לשיר",
       "definition": "zingen",
-      "exampleSentence": "Wij gaan samen een liedje zingen."
+      "exampleSentence": "Wij gaan samen een liedje zingen.",
+      "hardness": -5000.0
     },
     {
       "direction": "down",
@@ -90,7 +99,8 @@
       "clue_col": 0,
       "solution": "אם",
       "definition": "als",
-      "exampleSentence": "Als je wilt, gaan we samen."
+      "exampleSentence": "Als je wilt, gaan we samen.",
+      "hardness": -9672.0
     },
     {
       "direction": "down-right",
@@ -98,7 +108,8 @@
       "clue_col": 0,
       "solution": "אתה",
       "definition": "je",
-      "exampleSentence": "Hoe gaat het met je?"
+      "exampleSentence": "Hoe gaat het met je?",
+      "hardness": -8000.0
     },
     {
       "direction": "down",
@@ -106,7 +117,8 @@
       "clue_col": 1,
       "solution": "תיק",
       "definition": "tas",
-      "exampleSentence": "Ik draag mijn boeken in een zware tas."
+      "exampleSentence": "Ik draag mijn boeken in een zware tas.",
+      "hardness": -8947.0
     },
     {
       "direction": "right",
@@ -114,7 +126,8 @@
       "clue_col": 3,
       "solution": "שכל",
       "definition": "verstand",
-      "exampleSentence": "Gebruik je verstand en doe voorzichtig op straat."
+      "exampleSentence": "Gebruik je verstand en doe voorzichtig op straat.",
+      "hardness": -8182.0
     },
     {
       "direction": "right",
@@ -122,7 +135,8 @@
       "clue_col": 3,
       "solution": "ראש",
       "definition": "hoofd",
-      "exampleSentence": "Ik heb vandaag pijn aan mijn hoofd."
+      "exampleSentence": "Ik heb vandaag pijn aan mijn hoofd.",
+      "hardness": -7143.0
     },
     {
       "direction": "right",
@@ -130,7 +144,8 @@
       "clue_col": 2,
       "solution": "אולי",
       "definition": "misschien",
-      "exampleSentence": "Misschien ga ik morgen naar het strand."
+      "exampleSentence": "Misschien ga ik morgen naar het strand.",
+      "hardness": -3333.0
     },
     {
       "direction": "right",
@@ -138,7 +153,8 @@
       "clue_col": 0,
       "solution": "קל",
       "definition": "licht",
-      "exampleSentence": "Deze tas is erg licht van gewicht."
+      "exampleSentence": "Deze tas is erg licht van gewicht.",
+      "hardness": -8776.0
     },
     {
       "direction": "up-right",
@@ -146,7 +162,8 @@
       "clue_col": 0,
       "solution": "מי",
       "definition": "wie",
-      "exampleSentence": "Wie is die man bij de deur?"
+      "exampleSentence": "Wie is die man bij de deur?",
+      "hardness": -9375.0
     },
     {
       "direction": "right",
@@ -154,7 +171,8 @@
       "clue_col": 3,
       "solution": "נהר",
       "definition": "rivier",
-      "exampleSentence": "Er stroomt een brede rivier door de stad."
+      "exampleSentence": "Er stroomt een brede rivier door de stad.",
+      "hardness": -8750.0
     }
   ]
 }

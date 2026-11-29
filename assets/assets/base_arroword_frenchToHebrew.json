@@ -26,7 +26,8 @@
       "clue_col": 2,
       "solution": "הצעה",
       "definition": "offre",
-      "exampleSentence": "Cette entreprise fait une belle offre d'emploi."
+      "exampleSentence": "Cette entreprise fait une belle offre d'emploi.",
+      "hardness": 0.0
     },
     {
       "direction": "down",
@@ -34,7 +35,8 @@
       "clue_col": 4,
       "solution": "שימושי",
       "definition": "utile",
-      "exampleSentence": "Ce dictionnaire est très utile pour apprendre."
+      "exampleSentence": "Ce dictionnaire est très utile pour apprendre.",
+      "hardness": -6000.0
     },
     {
       "direction": "left-down",
@@ -42,7 +44,8 @@
       "clue_col": 4,
       "solution": "מים",
       "definition": "eau",
-      "exampleSentence": "Je bois un grand verre d'eau fraîche tous les jours."
+      "exampleSentence": "Je bois un grand verre d'eau fraîche tous les jours.",
+      "hardness": -9333.0
     },
     {
       "direction": "left-down",
@@ -50,7 +53,8 @@
       "clue_col": 6,
       "solution": "לא",
       "definition": "pas",
-      "exampleSentence": "Je ne veux pas manger de viande."
+      "exampleSentence": "Je ne veux pas manger de viande.",
+      "hardness": -9677.0
     },
     {
       "direction": "right",
@@ -58,7 +62,8 @@
       "clue_col": 0,
       "solution": "להישאר",
       "definition": "rester",
-      "exampleSentence": "Je préfère rester à la maison ce soir."
+      "exampleSentence": "Je préfère rester à la maison ce soir.",
+      "hardness": -5000.0
     },
     {
       "direction": "right",
@@ -66,7 +71,8 @@
       "clue_col": 0,
       "solution": "עצמי",
       "definition": "moi-même",
-      "exampleSentence": "Je peux faire ce travail difficile moi-même."
+      "exampleSentence": "Je peux faire ce travail difficile moi-même.",
+      "hardness": -3333.0
     },
     {
       "direction": "down",
@@ -74,7 +80,8 @@
       "clue_col": 5,
       "solution": "זרוע",
       "definition": "bras",
-      "exampleSentence": "Il porte son petit sac lourd dans les bras."
+      "exampleSentence": "Il porte son petit sac lourd dans les bras.",
+      "hardness": -3333.0
     },
     {
       "direction": "down",
@@ -82,7 +89,8 @@
       "clue_col": 6,
       "solution": "לדבר",
       "definition": "parler",
-      "exampleSentence": "Les enfants apprennent à parler français à l'école."
+      "exampleSentence": "Les enfants apprennent à parler français à l'école.",
+      "hardness": -6000.0
     },
     {
       "direction": "down",
@@ -90,7 +98,8 @@
       "clue_col": 0,
       "solution": "הר",
       "definition": "montagne",
-      "exampleSentence": "Il y a de la neige sur la montagne."
+      "exampleSentence": "Il y a de la neige sur la montagne.",
+      "hardness": -9615.0
     },
     {
       "direction": "down-right",
@@ -98,7 +107,8 @@
       "clue_col": 0,
       "solution": "הזה",
       "definition": "cet",
-      "exampleSentence": "Cet éléphant est immense et magnifique."
+      "exampleSentence": "Cet éléphant est immense et magnifique.",
+      "hardness": -6923.0
     },
     {
       "direction": "down",
@@ -106,7 +116,8 @@
       "clue_col": 1,
       "solution": "זקן",
       "definition": "vieux",
-      "exampleSentence": "Ce vieux monsieur se promène tous les jours au parc."
+      "exampleSentence": "Ce vieux monsieur se promène tous les jours au parc.",
+      "hardness": -7143.0
     },
     {
       "direction": "right",
@@ -114,7 +125,8 @@
       "clue_col": 3,
       "solution": "מזל",
       "definition": "chance",
-      "exampleSentence": "J'ai eu beaucoup de chance de gagner ce beau lot."
+      "exampleSentence": "J'ai eu beaucoup de chance de gagner ce beau lot.",
+      "hardness": -8182.0
     },
     {
       "direction": "right",
@@ -122,7 +134,8 @@
       "clue_col": 3,
       "solution": "ורד",
       "definition": "rose",
-      "exampleSentence": "Elle a reçu une belle rose rouge."
+      "exampleSentence": "Elle a reçu une belle rose rouge.",
+      "hardness": -9545.0
     },
     {
       "direction": "right",
@@ -130,7 +143,8 @@
       "clue_col": 2,
       "solution": "לשוב",
       "definition": "revenir",
-      "exampleSentence": "Ils vont revenir de vacances la semaine prochaine."
+      "exampleSentence": "Ils vont revenir de vacances la semaine prochaine.",
+      "hardness": 0.0
     },
     {
       "direction": "right",
@@ -138,7 +152,8 @@
       "clue_col": 0,
       "solution": "נס",
       "definition": "miracle",
-      "exampleSentence": "C'est un miracle qu'il soit encore vivant."
+      "exampleSentence": "C'est un miracle qu'il soit encore vivant.",
+      "hardness": -9574.0
     },
     {
       "direction": "up-right",
@@ -146,7 +161,8 @@
       "clue_col": 0,
       "solution": "רק",
       "definition": "juste",
-      "exampleSentence": "J'ai juste besoin d'un verre d'eau fraîche."
+      "exampleSentence": "J'ai juste besoin d'un verre d'eau fraîche.",
+      "hardness": -9783.0
     },
     {
       "direction": "right",
@@ -154,7 +170,8 @@
       "clue_col": 3,
       "solution": "יער",
       "definition": "bois",
-      "exampleSentence": "Nous aimons faire une promenade dans les bois."
+      "exampleSentence": "Nous aimons faire une promenade dans les bois.",
+      "hardness": -7143.0
     }
   ]
 }

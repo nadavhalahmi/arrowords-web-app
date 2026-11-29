@@ -26,7 +26,8 @@
       "clue_col": 2,
       "solution": "יחיד",
       "definition": "único",
-      "exampleSentence": "Tengo un único boleto para el concierto."
+      "exampleSentence": "Tengo un único boleto para el concierto.",
+      "hardness": -5000.0
     },
     {
       "direction": "down",
@@ -34,7 +35,8 @@
       "clue_col": 4,
       "solution": "להמשיך",
       "definition": "seguir",
-      "exampleSentence": "Debes seguir con tu trabajo mañana."
+      "exampleSentence": "Debes seguir con tu trabajo mañana.",
+      "hardness": -5000.0
     },
     {
       "direction": "left-down",
@@ -42,7 +44,8 @@
       "clue_col": 4,
       "solution": "בין",
       "definition": "entre",
-      "exampleSentence": "El gato duerme entre la silla y la mesa."
+      "exampleSentence": "El gato duerme entre la silla y la mesa.",
+      "hardness": -7500.0
     },
     {
       "direction": "left-down",
@@ -50,7 +53,8 @@
       "clue_col": 6,
       "solution": "מי",
       "definition": "quién",
-      "exampleSentence": "¿Quién ha venido a la puerta?"
+      "exampleSentence": "¿Quién ha venido a la puerta?",
+      "hardness": -9375.0
     },
     {
       "direction": "right",
@@ -58,7 +62,8 @@
       "clue_col": 0,
       "solution": "חיילים",
       "definition": "soldados",
-      "exampleSentence": "Los soldados defienden el país con valor."
+      "exampleSentence": "Los soldados defienden el país con valor.",
+      "hardness": 0.0
     },
     {
       "direction": "right",
@@ -66,7 +71,8 @@
       "clue_col": 0,
       "solution": "תחנה",
       "definition": "estación",
-      "exampleSentence": "Esperamos el tren en la estación central."
+      "exampleSentence": "Esperamos el tren en la estación central.",
+      "hardness": -7500.0
     },
     {
       "direction": "down",
@@ -74,7 +80,8 @@
       "clue_col": 5,
       "solution": "מלכה",
       "definition": "reina",
-      "exampleSentence": "La reina vive en un palacio muy grande."
+      "exampleSentence": "La reina vive en un palacio muy grande.",
+      "hardness": 0.0
     },
     {
       "direction": "down",
@@ -82,7 +89,8 @@
       "clue_col": 6,
       "solution": "שינה",
       "definition": "sueño",
-      "exampleSentence": "El sueño repara el cuerpo por la noche."
+      "exampleSentence": "El sueño repara el cuerpo por la noche.",
+      "hardness": 0.0
     },
     {
       "direction": "down",
@@ -90,7 +98,8 @@
       "clue_col": 0,
       "solution": "יש",
       "definition": "hay",
-      "exampleSentence": "Hay muchas flores rojas en el jardín."
+      "exampleSentence": "Hay muchas flores rojas en el jardín.",
+      "hardness": -9732.0
     },
     {
       "direction": "down-right",
@@ -98,7 +107,8 @@
       "clue_col": 0,
       "solution": "יחד",
       "definition": "juntos",
-      "exampleSentence": "Vivimos juntos en una casa muy bonita."
+      "exampleSentence": "Vivimos juntos en una casa muy bonita.",
+      "hardness": -7500.0
     },
     {
       "direction": "down",
@@ -114,7 +124,8 @@
       "clue_col": 3,
       "solution": "ממש",
       "definition": "realmente",
-      "exampleSentence": "La comida estaba realmente muy buena."
+      "exampleSentence": "La comida estaba realmente muy buena.",
+      "hardness": -8182.0
     },
     {
       "direction": "right",
@@ -122,7 +133,8 @@
       "clue_col": 3,
       "solution": "שלי",
       "definition": "mi",
-      "exampleSentence": "Este es mi libro de español favorito."
+      "exampleSentence": "Este es mi libro de español favorito.",
+      "hardness": -8333.0
     },
     {
       "direction": "right",
@@ -130,7 +142,8 @@
       "clue_col": 2,
       "solution": "היכן",
       "definition": "dónde",
-      "exampleSentence": "¿Dónde viven tus abuelos?"
+      "exampleSentence": "¿Dónde viven tus abuelos?",
+      "hardness": -3333.0
     },
     {
       "direction": "right",
@@ -138,7 +151,8 @@
       "clue_col": 0,
       "solution": "שש",
       "definition": "seis",
-      "exampleSentence": "Tengo seis años estudiando este idioma."
+      "exampleSentence": "Tengo seis años estudiando este idioma.",
+      "hardness": -8889.0
     },
     {
       "direction": "up-right",
@@ -146,7 +160,8 @@
       "clue_col": 0,
       "solution": "שם",
       "definition": "ahí",
-      "exampleSentence": "Deja las llaves ahí por favor."
+      "exampleSentence": "Deja las llaves ahí por favor.",
+      "hardness": -8824.0
     },
     {
       "direction": "right",
@@ -154,7 +169,8 @@
       "clue_col": 3,
       "solution": "כהה",
       "definition": "oscuro",
-      "exampleSentence": "Lleva un abrigo de color oscuro."
+      "exampleSentence": "Lleva un abrigo de color oscuro.",
+      "hardness": -7143.0
     }
   ]
 }

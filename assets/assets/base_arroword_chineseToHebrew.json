@@ -26,7 +26,8 @@
       "clue_col": 2,
       "solution": "עיקר",
       "definition": "重点",
-      "exampleSentence": "老师说的生词是今天的重点。"
+      "exampleSentence": "老师说的生词是今天的重点。",
+      "hardness": -4286.0
     },
     {
       "direction": "down",
@@ -34,7 +35,8 @@
       "clue_col": 4,
       "solution": "להירשם",
       "definition": "报名",
-      "exampleSentence": "我想去参加游泳班报名。"
+      "exampleSentence": "我想去参加游泳班报名。",
+      "hardness": -3333.0
     },
     {
       "direction": "left-down",
@@ -42,7 +44,8 @@
       "clue_col": 4,
       "solution": "שיר",
       "definition": "歌",
-      "exampleSentence": "姐姐正在唱一首好听的歌。"
+      "exampleSentence": "姐姐正在唱一首好听的歌。",
+      "hardness": -8947.0
     },
     {
       "direction": "left-down",
@@ -50,7 +53,8 @@
       "clue_col": 6,
       "solution": "או",
       "definition": "或",
-      "exampleSentence": "你可以喝茶或喝咖啡。"
+      "exampleSentence": "你可以喝茶或喝咖啡。",
+      "hardness": -9733.0
     },
     {
       "direction": "right",
@@ -58,7 +62,8 @@
       "clue_col": 0,
       "solution": "פעילות",
       "definition": "活动",
-      "exampleSentence": "学校明天有一场体育活动。"
+      "exampleSentence": "学校明天有一场体育活动。",
+      "hardness": 0.0
     },
     {
       "direction": "right",
@@ -66,7 +71,8 @@
       "clue_col": 0,
       "solution": "סירה",
       "definition": "船",
-      "exampleSentence": "我们在湖面上划了一只小船。"
+      "exampleSentence": "我们在湖面上划了一只小船。",
+      "hardness": -7143.0
     },
     {
       "direction": "down",
@@ -74,7 +80,8 @@
       "clue_col": 5,
       "solution": "רופא",
       "definition": "医生",
-      "exampleSentence": "医生正在医院里看病人。"
+      "exampleSentence": "医生正在医院里看病人。",
+      "hardness": -7500.0
     },
     {
       "direction": "down",
@@ -82,7 +89,8 @@
       "clue_col": 6,
       "solution": "חברה",
       "definition": "公司",
-      "exampleSentence": "这家公司的业务做得很大。"
+      "exampleSentence": "这家公司的业务做得很大。",
+      "hardness": -3333.0
     },
     {
       "direction": "down",
@@ -90,7 +98,8 @@
       "clue_col": 0,
       "solution": "יש",
       "definition": "有",
-      "exampleSentence": "我有一个非常幸福的家庭。"
+      "exampleSentence": "我有一个非常幸福的家庭。",
+      "hardness": -9732.0
     },
     {
       "direction": "down-right",
@@ -98,7 +107,8 @@
       "clue_col": 0,
       "solution": "יקר",
       "definition": "贵",
-      "exampleSentence": "这件冬天的衣服太贵了。"
+      "exampleSentence": "这件冬天的衣服太贵了。",
+      "hardness": -9200.0
     },
     {
       "direction": "down",
@@ -106,7 +116,8 @@
       "clue_col": 1,
       "solution": "קשה",
       "definition": "难",
-      "exampleSentence": "这道数学题对我来说有点难。"
+      "exampleSentence": "这道数学题对我来说有点难。",
+      "hardness": -7333.0
     },
     {
       "direction": "right",
@@ -114,7 +125,8 @@
       "clue_col": 3,
       "solution": "ירח",
       "definition": "月",
-      "exampleSentence": "中秋节的月亮又大又圆。"
+      "exampleSentence": "中秋节的月亮又大又圆。",
+      "hardness": -8462.0
     },
     {
       "direction": "right",
@@ -122,7 +134,8 @@
       "clue_col": 3,
       "solution": "רוב",
       "definition": "多数",
-      "exampleSentence": "班里多数同学都喜欢运动。"
+      "exampleSentence": "班里多数同学都喜欢运动。",
+      "hardness": -7500.0
     },
     {
       "direction": "right",
@@ -130,7 +143,8 @@
       "clue_col": 2,
       "solution": "לשפר",
       "definition": "提高",
-      "exampleSentence": "多听磁带可以提高听力水平。"
+      "exampleSentence": "多听磁带可以提高听力水平。",
+      "hardness": -3333.0
     },
     {
       "direction": "right",
@@ -138,7 +152,8 @@
       "clue_col": 0,
       "solution": "הר",
       "definition": "山",
-      "exampleSentence": "周末我们一起去爬山吧。"
+      "exampleSentence": "周末我们一起去爬山吧。",
+      "hardness": -9615.0
     },
     {
       "direction": "up-right",
@@ -146,7 +161,8 @@
       "clue_col": 0,
       "solution": "שש",
       "definition": "六",
-      "exampleSentence": "我的桌子上面有六本书。"
+      "exampleSentence": "我的桌子上面有六本书。",
+      "hardness": -8889.0
     },
     {
       "direction": "right",
@@ -154,7 +170,8 @@
       "clue_col": 3,
       "solution": "מאה",
       "definition": "百",
-      "exampleSentence": "这家商店有几百种商品。"
+      "exampleSentence": "这家商店有几百种商品。",
+      "hardness": -8571.0
     }
   ]
 }

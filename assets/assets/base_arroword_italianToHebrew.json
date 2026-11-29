@@ -17,7 +17,8 @@
       "clue_col": 0,
       "solution": "דשא",
       "definition": "erba",
-      "exampleSentence": "L'erba del giardino è verde e fresca."
+      "exampleSentence": "L'erba del giardino è verde e fresca.",
+      "hardness": -7778.0
     },
     {
       "direction": "down",
@@ -25,7 +26,8 @@
       "clue_col": 2,
       "solution": "לילה",
       "definition": "notte",
-      "exampleSentence": "La notte scorsa ho dormito molto bene."
+      "exampleSentence": "La notte scorsa ho dormito molto bene.",
+      "hardness": -6000.0
     },
     {
       "direction": "down",
@@ -33,7 +35,8 @@
       "clue_col": 4,
       "solution": "שימושי",
       "definition": "utile",
-      "exampleSentence": "Internet è uno strumento molto utile."
+      "exampleSentence": "Internet è uno strumento molto utile.",
+      "hardness": -6000.0
     },
     {
       "direction": "left-down",
@@ -41,7 +44,8 @@
       "clue_col": 4,
       "solution": "איש",
       "definition": "uomo",
-      "exampleSentence": "quell'uomo cammina velocemente per la strada."
+      "exampleSentence": "quell'uomo cammina velocemente per la strada.",
+      "hardness": -7143.0
     },
     {
       "direction": "left-down",
@@ -49,7 +53,8 @@
       "clue_col": 6,
       "solution": "חי",
       "definition": "vivo",
-      "exampleSentence": "Quel vecchio cane è ancora molto vivo."
+      "exampleSentence": "Quel vecchio cane è ancora molto vivo.",
+      "hardness": -9348.0
     },
     {
       "direction": "right",
@@ -65,7 +70,8 @@
       "clue_col": 0,
       "solution": "אישי",
       "definition": "personale",
-      "exampleSentence": "Questa è una questione molto personale."
+      "exampleSentence": "Questa è una questione molto personale.",
+      "hardness": -3333.0
     },
     {
       "direction": "down",
@@ -73,7 +79,8 @@
       "clue_col": 5,
       "solution": "ירוק",
       "definition": "verde",
-      "exampleSentence": "L'erba del giardino è molto verde."
+      "exampleSentence": "L'erba del giardino è molto verde.",
+      "hardness": -7778.0
     },
     {
       "direction": "down",
@@ -81,7 +88,8 @@
       "clue_col": 6,
       "solution": "מדבר",
       "definition": "parla",
-      "exampleSentence": "Il professore parla troppo velocemente per me."
+      "exampleSentence": "Il professore parla troppo velocemente per me.",
+      "hardness": -5000.0
     },
     {
       "direction": "down",
@@ -89,7 +97,8 @@
       "clue_col": 0,
       "solution": "הר",
       "definition": "montagna",
-      "exampleSentence": "Sali su questa montagna con me."
+      "exampleSentence": "Sali su questa montagna con me.",
+      "hardness": -9615.0
     },
     {
       "direction": "down-right",
@@ -97,7 +106,8 @@
       "clue_col": 0,
       "solution": "הנה",
       "definition": "ecco",
-      "exampleSentence": "Ecco la chiave per aprire la porta."
+      "exampleSentence": "Ecco la chiave per aprire la porta.",
+      "hardness": -9412.0
     },
     {
       "direction": "down",
@@ -105,7 +115,8 @@
       "clue_col": 1,
       "solution": "נקי",
       "definition": "pulito",
-      "exampleSentence": "Questo parco è sempre molto pulito e ordinato."
+      "exampleSentence": "Questo parco è sempre molto pulito e ordinato.",
+      "hardness": -7143.0
     },
     {
       "direction": "right",
@@ -113,7 +124,8 @@
       "clue_col": 3,
       "solution": "מים",
       "definition": "acqua",
-      "exampleSentence": "Bevo un bicchiere d'acqua fresca."
+      "exampleSentence": "Bevo un bicchiere d'acqua fresca.",
+      "hardness": -9333.0
     },
     {
       "direction": "right",
@@ -121,7 +133,8 @@
       "clue_col": 3,
       "solution": "ורד",
       "definition": "rosa",
-      "exampleSentence": "Ho comprato una rosa rossa per te."
+      "exampleSentence": "Ho comprato una rosa rossa per te.",
+      "hardness": -9545.0
     },
     {
       "direction": "right",
@@ -129,7 +142,8 @@
       "clue_col": 2,
       "solution": "חשוב",
       "definition": "importante",
-      "exampleSentence": "Questo documento è molto importante per il lavoro."
+      "exampleSentence": "Questo documento è molto importante per il lavoro.",
+      "hardness": -6667.0
     },
     {
       "direction": "right",
@@ -137,7 +151,8 @@
       "clue_col": 0,
       "solution": "יד",
       "definition": "mano",
-      "exampleSentence": "Prendi la mia mano mentre attraversiamo la strada."
+      "exampleSentence": "Prendi la mia mano mentre attraversiamo la strada.",
+      "hardness": -9875.0
     },
     {
       "direction": "up-right",
@@ -145,7 +160,8 @@
       "clue_col": 0,
       "solution": "רק",
       "definition": "solo",
-      "exampleSentence": "Ho solo dieci euro nel portafoglio."
+      "exampleSentence": "Ho solo dieci euro nel portafoglio.",
+      "hardness": -9783.0
     },
     {
       "direction": "right",
@@ -153,7 +169,8 @@
       "clue_col": 3,
       "solution": "יקר",
       "definition": "caro",
-      "exampleSentence": "Questo vestito rosso è molto caro."
+      "exampleSentence": "Questo vestito rosso è molto caro.",
+      "hardness": -9200.0
     }
   ],
   "avg_hardness": -7940.5

@@ -26,7 +26,8 @@
       "clue_col": 2,
       "solution": "למטה",
       "definition": "ner",
-      "exampleSentence": "Katten sprang ner för trappan till köket."
+      "exampleSentence": "Katten sprang ner för trappan till köket.",
+      "hardness": -3333.0
     },
     {
       "direction": "down",
@@ -42,7 +43,8 @@
       "clue_col": 4,
       "solution": "יום",
       "definition": "dag",
-      "exampleSentence": "Idag är en vacker och solig dag."
+      "exampleSentence": "Idag är en vacker och solig dag.",
+      "hardness": -9753.0
     },
     {
       "direction": "left-down",
@@ -50,7 +52,8 @@
       "clue_col": 6,
       "solution": "או",
       "definition": "eller",
-      "exampleSentence": "Vill du ha kaffe eller te till frukost?"
+      "exampleSentence": "Vill du ha kaffe eller te till frukost?",
+      "hardness": -9733.0
     },
     {
       "direction": "right",
@@ -74,7 +77,8 @@
       "clue_col": 5,
       "solution": "שגוי",
       "definition": "fel",
-      "exampleSentence": "Det här svaret är helt fel."
+      "exampleSentence": "Det här svaret är helt fel.",
+      "hardness": -5000.0
     },
     {
       "direction": "down",
@@ -82,7 +86,8 @@
       "clue_col": 6,
       "solution": "רענן",
       "definition": "frisk",
-      "exampleSentence": "Luften på morgonen är så härligt frisk."
+      "exampleSentence": "Luften på morgonen är så härligt frisk.",
+      "hardness": -6667.0
     },
     {
       "direction": "down",
@@ -90,7 +95,8 @@
       "clue_col": 0,
       "solution": "בן",
       "definition": "son",
-      "exampleSentence": "Deras äldsta son studerar på universitetet."
+      "exampleSentence": "Deras äldsta son studerar på universitetet.",
+      "hardness": -9697.0
     },
     {
       "direction": "down-right",
@@ -98,7 +104,8 @@
       "clue_col": 0,
       "solution": "במה",
       "definition": "scen",
-      "exampleSentence": "Skådespelarna gick ut på scen inför publiken."
+      "exampleSentence": "Skådespelarna gick ut på scen inför publiken.",
+      "hardness": -8182.0
     },
     {
       "direction": "down",
@@ -106,7 +113,8 @@
       "clue_col": 1,
       "solution": "מסע",
       "definition": "resa",
-      "exampleSentence": "Vi planerar en lång resa till Asien."
+      "exampleSentence": "Vi planerar en lång resa till Asien.",
+      "hardness": -8333.0
     },
     {
       "direction": "right",
@@ -114,7 +122,8 @@
       "clue_col": 3,
       "solution": "ישר",
       "definition": "ärlig",
-      "exampleSentence": "Han är en mycket ärlig och snäll person."
+      "exampleSentence": "Han är en mycket ärlig och snäll person.",
+      "hardness": -8750.0
     },
     {
       "direction": "right",
@@ -122,7 +131,8 @@
       "clue_col": 3,
       "solution": "רגע",
       "definition": "ögonblick",
-      "exampleSentence": "Kan du vänta ett litet ögonblick tack?"
+      "exampleSentence": "Kan du vänta ett litet ögonblick tack?",
+      "hardness": -6667.0
     },
     {
       "direction": "right",
@@ -130,7 +140,8 @@
       "clue_col": 2,
       "solution": "ציון",
       "definition": "betyg",
-      "exampleSentence": "Hon fick ett bra betyg i matte."
+      "exampleSentence": "Hon fick ett bra betyg i matte.",
+      "hardness": -3333.0
     },
     {
       "direction": "right",
@@ -138,7 +149,8 @@
       "clue_col": 0,
       "solution": "עם",
       "definition": "med",
-      "exampleSentence": "Jag dricker kaffe med mjölk."
+      "exampleSentence": "Jag dricker kaffe med mjölk.",
+      "hardness": -8182.0
     },
     {
       "direction": "up-right",
@@ -146,7 +158,8 @@
       "clue_col": 0,
       "solution": "נס",
       "definition": "mirakel",
-      "exampleSentence": "Att överleva olyckan var ett verkligt mirakel."
+      "exampleSentence": "Att överleva olyckan var ett verkligt mirakel.",
+      "hardness": -9574.0
     },
     {
       "direction": "right",
@@ -154,7 +167,8 @@
       "clue_col": 3,
       "solution": "מין",
       "definition": "sort",
-      "exampleSentence": "Denna sort av djur lever bara i Afrika."
+      "exampleSentence": "Denna sort av djur lever bara i Afrika.",
+      "hardness": -7778.0
     }
   ]
 }

@@ -27,7 +27,8 @@
       "clue_col": 2,
       "solution": "לאות",
       "definition": "עייפות",
-      "exampleSentence": "העבודה הקשה גרמה להם תחושת לאות רבה."
+      "exampleSentence": "העבודה הקשה גרמה להם תחושת לאות רבה.",
+      "hardness": 0.0
     },
     {
       "direction": "down",
@@ -107,7 +108,8 @@
       "clue_col": 1,
       "solution": "שלח",
       "definition": "חרב קצרה",
-      "exampleSentence": "הלוחם העתיק שלף את השלח שלו מן התער."
+      "exampleSentence": "הלוחם העתיק שלף את השלח שלו מן התער.",
+      "hardness": -6000.0
     },
     {
       "direction": "right",
@@ -147,7 +149,8 @@
       "clue_col": 0,
       "solution": "גל",
       "definition": "ערימה",
-      "exampleSentence": "הפועלים ערמו את האבנים לגל גדול בשולי הדרך."
+      "exampleSentence": "הפועלים ערמו את האבנים לגל גדול בשולי הדרך.",
+      "hardness": -9623.0
     },
     {
       "direction": "right",

@@ -26,7 +26,8 @@
       "clue_col": 2,
       "solution": "יותר",
       "definition": "mehr",
-      "exampleSentence": "Ich möchte heute Abend gerne mehr lernen."
+      "exampleSentence": "Ich möchte heute Abend gerne mehr lernen.",
+      "hardness": -8667.0
     },
     {
       "direction": "down",
@@ -34,7 +35,8 @@
       "clue_col": 4,
       "solution": "להיפגש",
       "definition": "treffen",
-      "exampleSentence": "Ich möchte mich am Nachmittag mit Freunden im Café treffen."
+      "exampleSentence": "Ich möchte mich am Nachmittag mit Freunden im Café treffen.",
+      "hardness": -3333.0
     },
     {
       "direction": "left-down",
@@ -42,7 +44,8 @@
       "clue_col": 4,
       "solution": "מיד",
       "definition": "sofort",
-      "exampleSentence": "Bitte räume dein Zimmer sofort auf."
+      "exampleSentence": "Bitte räume dein Zimmer sofort auf.",
+      "hardness": -9167.0
     },
     {
       "direction": "left-down",
@@ -50,7 +53,8 @@
       "clue_col": 6,
       "solution": "די",
       "definition": "ziemlich",
-      "exampleSentence": "Das Wetter ist heute draußen ziemlich kalt."
+      "exampleSentence": "Das Wetter ist heute draußen ziemlich kalt.",
+      "hardness": -9811.0
     },
     {
       "direction": "right",
@@ -58,7 +62,8 @@
       "clue_col": 0,
       "solution": "חיילים",
       "definition": "Soldaten",
-      "exampleSentence": "Die Soldaten marschierten gemeinsam durch das große Tor."
+      "exampleSentence": "Die Soldaten marschierten gemeinsam durch das große Tor.",
+      "hardness": 0.0
     },
     {
       "direction": "right",
@@ -66,7 +71,8 @@
       "clue_col": 0,
       "solution": "דודה",
       "definition": "Tante",
-      "exampleSentence": "Meine nette Tante macht den besten Kuchen."
+      "exampleSentence": "Meine nette Tante macht den besten Kuchen.",
+      "hardness": -6000.0
     },
     {
       "direction": "down",
@@ -74,7 +80,8 @@
       "clue_col": 5,
       "solution": "ורוד",
       "definition": "Rosa",
-      "exampleSentence": "Das kleine Mädchen liebt ein Kleid in hellem Rosa."
+      "exampleSentence": "Das kleine Mädchen liebt ein Kleid in hellem Rosa.",
+      "hardness": -9167.0
     },
     {
       "direction": "down",
@@ -82,7 +89,8 @@
       "clue_col": 6,
       "solution": "מקרה",
       "definition": "Fall",
-      "exampleSentence": "In diesem speziellen Fall müssen wir die Polizei rufen."
+      "exampleSentence": "In diesem speziellen Fall müssen wir die Polizei rufen.",
+      "hardness": -3333.0
     },
     {
       "direction": "down",
@@ -90,7 +98,8 @@
       "clue_col": 0,
       "solution": "שם",
       "definition": "dort",
-      "exampleSentence": "Dort drüben steht ein sehr altes Haus."
+      "exampleSentence": "Dort drüben steht ein sehr altes Haus.",
+      "hardness": -8824.0
     },
     {
       "direction": "down-right",
@@ -98,7 +107,8 @@
       "clue_col": 0,
       "solution": "שאר",
       "definition": "Rest",
-      "exampleSentence": "Ich habe den Rest vom Kuchen gegessen."
+      "exampleSentence": "Ich habe den Rest vom Kuchen gegessen.",
+      "hardness": -5000.0
     },
     {
       "direction": "down",
@@ -106,7 +116,8 @@
       "clue_col": 1,
       "solution": "איך",
       "definition": "wie",
-      "exampleSentence": "Wie geht es dir heute?"
+      "exampleSentence": "Wie geht es dir heute?",
+      "hardness": -7143.0
     },
     {
       "direction": "right",
@@ -114,7 +125,8 @@
       "clue_col": 3,
       "solution": "יום",
       "definition": "Tag",
-      "exampleSentence": "Dieses Ticket ist für den heutigen Tag."
+      "exampleSentence": "Dieses Ticket ist für den heutigen Tag.",
+      "hardness": -9753.0
     },
     {
       "direction": "right",
@@ -122,7 +134,8 @@
       "clue_col": 3,
       "solution": "פרק",
       "definition": "Folge",
-      "exampleSentence": "Ich habe gestern die spannende nächste Folge der Serie gesehen."
+      "exampleSentence": "Ich habe gestern die spannende nächste Folge der Serie gesehen.",
+      "hardness": -5000.0
     },
     {
       "direction": "right",
@@ -130,7 +143,8 @@
       "clue_col": 2,
       "solution": "לגור",
       "definition": "wohnen",
-      "exampleSentence": "Meine Familie und ich wohnen in einer großen Stadt."
+      "exampleSentence": "Meine Familie und ich wohnen in einer großen Stadt.",
+      "hardness": 0.0
     },
     {
       "direction": "right",
@@ -138,7 +152,8 @@
       "clue_col": 0,
       "solution": "כן",
       "definition": "ja",
-      "exampleSentence": "Ja, ich komme heute Abend gerne mit ins Kino."
+      "exampleSentence": "Ja, ich komme heute Abend gerne mit ins Kino.",
+      "hardness": -9630.0
     },
     {
       "direction": "up-right",
@@ -146,7 +161,8 @@
       "clue_col": 0,
       "solution": "מי",
       "definition": "wer",
-      "exampleSentence": "Wer hat heute Morgen an der Haustür geklingelt?"
+      "exampleSentence": "Wer hat heute Morgen an der Haustür geklingelt?",
+      "hardness": -9375.0
     },
     {
       "direction": "right",
@@ -154,7 +170,8 @@
       "clue_col": 3,
       "solution": "שדה",
       "definition": "Feld",
-      "exampleSentence": "Auf dem grünen Feld wachsen im Sommer schöne rote Blumen."
+      "exampleSentence": "Auf dem grünen Feld wachsen im Sommer schöne rote Blumen.",
+      "hardness": -8462.0
     }
   ]
 }

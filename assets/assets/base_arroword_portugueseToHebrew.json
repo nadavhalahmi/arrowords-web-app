@@ -18,7 +18,8 @@
       "clue_col": 0,
       "solution": "מלא",
       "definition": "cheio",
-      "exampleSentence": "O copo está cheio de água fresca."
+      "exampleSentence": "O copo está cheio de água fresca.",
+      "hardness": -8696.0
     },
     {
       "direction": "down",
@@ -26,7 +27,8 @@
       "clue_col": 2,
       "solution": "היטב",
       "definition": "bem",
-      "exampleSentence": "Ela fala português muito bem."
+      "exampleSentence": "Ela fala português muito bem.",
+      "hardness": 0.0
     },
     {
       "direction": "down",
@@ -34,7 +36,8 @@
       "clue_col": 4,
       "solution": "שימושי",
       "definition": "útil",
-      "exampleSentence": "Este dicionário é muito útil para estudar."
+      "exampleSentence": "Este dicionário é muito útil para estudar.",
+      "hardness": -6000.0
     },
     {
       "direction": "left-down",
@@ -42,7 +45,8 @@
       "clue_col": 4,
       "solution": "איש",
       "definition": "homem",
-      "exampleSentence": "O homem trabalha duro."
+      "exampleSentence": "O homem trabalha duro.",
+      "hardness": -7143.0
     },
     {
       "direction": "left-down",
@@ -50,7 +54,8 @@
       "clue_col": 6,
       "solution": "לא",
       "definition": "não",
-      "exampleSentence": "Eu não gosto de café frio."
+      "exampleSentence": "Eu não gosto de café frio.",
+      "hardness": -9677.0
     },
     {
       "direction": "right",
@@ -58,7 +63,8 @@
       "clue_col": 0,
       "solution": "להישאר",
       "definition": "ficar",
-      "exampleSentence": "Decidimos ficar em casa durante o fim de semana."
+      "exampleSentence": "Decidimos ficar em casa durante o fim de semana.",
+      "hardness": -5000.0
     },
     {
       "direction": "right",
@@ -66,7 +72,8 @@
       "clue_col": 0,
       "solution": "אישי",
       "definition": "pessoal",
-      "exampleSentence": "Este diário é de uso estritamente pessoal."
+      "exampleSentence": "Este diário é de uso estritamente pessoal.",
+      "hardness": -3333.0
     },
     {
       "direction": "down",
@@ -74,7 +81,8 @@
       "clue_col": 5,
       "solution": "זרוע",
       "definition": "braço",
-      "exampleSentence": "Ele machucou o braço direito enquanto jogava futebol ontem."
+      "exampleSentence": "Ele machucou o braço direito enquanto jogava futebol ontem.",
+      "hardness": -3333.0
     },
     {
       "direction": "down",
@@ -82,7 +90,8 @@
       "clue_col": 6,
       "solution": "לדבר",
       "definition": "falar",
-      "exampleSentence": "É importante falar português com confiança."
+      "exampleSentence": "É importante falar português com confiança.",
+      "hardness": -6000.0
     },
     {
       "direction": "down",
@@ -90,7 +99,8 @@
       "clue_col": 0,
       "solution": "כל",
       "definition": "todo",
-      "exampleSentence": "Eu leio todo dia."
+      "exampleSentence": "Eu leio todo dia.",
+      "hardness": -9412.0
     },
     {
       "direction": "down-right",
@@ -98,7 +108,8 @@
       "clue_col": 0,
       "solution": "כאב",
       "definition": "dor",
-      "exampleSentence": "Eu senti uma dor forte na cabeça ontem."
+      "exampleSentence": "Eu senti uma dor forte na cabeça ontem.",
+      "hardness": -8000.0
     },
     {
       "direction": "down",
@@ -106,7 +117,8 @@
       "clue_col": 1,
       "solution": "אבא",
       "definition": "pai",
-      "exampleSentence": "Meu pai é forte."
+      "exampleSentence": "Meu pai é forte.",
+      "hardness": -6000.0
     },
     {
       "direction": "right",
@@ -114,7 +126,8 @@
       "clue_col": 3,
       "solution": "מזל",
       "definition": "sorte",
-      "exampleSentence": "Desejo muita sorte para você no seu novo emprego."
+      "exampleSentence": "Desejo muita sorte para você no seu novo emprego.",
+      "hardness": -8182.0
     },
     {
       "direction": "right",
@@ -122,7 +135,8 @@
       "clue_col": 3,
       "solution": "ורד",
       "definition": "rosa",
-      "exampleSentence": "Ele me ofereceu uma rosa vermelha."
+      "exampleSentence": "Ele me ofereceu uma rosa vermelha.",
+      "hardness": -9545.0
     },
     {
       "direction": "right",
@@ -130,7 +144,8 @@
       "clue_col": 2,
       "solution": "לשוב",
       "definition": "voltar",
-      "exampleSentence": "Quero voltar para casa cedo."
+      "exampleSentence": "Quero voltar para casa cedo.",
+      "hardness": 0.0
     },
     {
       "direction": "right",
@@ -138,7 +153,8 @@
       "clue_col": 0,
       "solution": "אם",
       "definition": "se",
-      "exampleSentence": "Se chover amanhã, nós vamos ficar em casa."
+      "exampleSentence": "Se chover amanhã, nós vamos ficar em casa.",
+      "hardness": -9672.0
     },
     {
       "direction": "up-right",
@@ -146,7 +162,8 @@
       "clue_col": 0,
       "solution": "לב",
       "definition": "coração",
-      "exampleSentence": "O coração bate rápido."
+      "exampleSentence": "O coração bate rápido.",
+      "hardness": -9839.0
     },
     {
       "direction": "right",
@@ -154,7 +171,8 @@
       "clue_col": 3,
       "solution": "יער",
       "definition": "floresta",
-      "exampleSentence": "A floresta tem muitas árvores."
+      "exampleSentence": "A floresta tem muitas árvores.",
+      "hardness": -7143.0
     }
   ]
 }
