@@ -1,176 +1,124 @@
 {
-  "num_rows": 7,
-  "num_cols": 7,
-  "mask_id": "mask_7_7_5",
+  "num_rows": 6,
+  "num_cols": 5,
+  "mask_id": "beginner_mask_0",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -8989.33,
+  "avg_hardness": -9324.08,
   "comments": [
     "Generated beginner starter base arroword for spanishToHebrew",
-    "Total clues: 18",
-    "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -8989.33"
+    "Total clues: 12",
+    "Mask: beginner_mask_0; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
+    "Avg hardness: -9324.08"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "אחת",
-      "definition": "una",
-      "exampleSentence": "Tengo una manzana roja en la mesa."
+      "solution": "כל",
+      "definition": "todo",
+      "exampleSentence": "Todo niño merece ir a la escuela.",
+      "hardness": -9928.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "יחיד",
-      "definition": "único",
-      "exampleSentence": "Tengo un único boleto para el concierto.",
-      "hardness": -5000.0
+      "solution": "דברים",
+      "definition": "cosas",
+      "exampleSentence": "Compramos muchas cosas ricas en el mercado.",
+      "hardness": -9759.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "להמשיך",
-      "definition": "seguir",
-      "exampleSentence": "Debes seguir con tu trabajo mañana.",
-      "hardness": -5000.0
-    },
-    {
-      "direction": "left-down",
-      "clue_row": 0,
-      "clue_col": 4,
-      "solution": "בין",
-      "definition": "entre",
-      "exampleSentence": "El gato duerme entre la silla y la mesa.",
-      "hardness": -7500.0
-    },
-    {
-      "direction": "left-down",
-      "clue_row": 0,
-      "clue_col": 6,
       "solution": "מי",
       "definition": "quién",
       "exampleSentence": "¿Quién ha venido a la puerta?",
-      "hardness": -9375.0
+      "hardness": -9821.0
     },
     {
-      "direction": "right",
-      "clue_row": 1,
-      "clue_col": 0,
-      "solution": "חיילים",
-      "definition": "soldados",
-      "exampleSentence": "Los soldados defienden el país con valor.",
-      "hardness": 0.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 2,
-      "clue_col": 0,
-      "solution": "תחנה",
-      "definition": "estación",
-      "exampleSentence": "Esperamos el tren en la estación central.",
-      "hardness": -7500.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 5,
-      "solution": "מלכה",
-      "definition": "reina",
-      "exampleSentence": "La reina vive en un palacio muy grande.",
-      "hardness": 0.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 6,
-      "solution": "שינה",
-      "definition": "sueño",
-      "exampleSentence": "El sueño repara el cuerpo por la noche.",
-      "hardness": 0.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "יש",
-      "definition": "hay",
-      "exampleSentence": "Hay muchas flores rojas en el jardín.",
-      "hardness": -9732.0
+      "direction": "left-down",
+      "clue_row": 0,
+      "clue_col": 4,
+      "solution": "גיל",
+      "definition": "edad",
+      "exampleSentence": "No quiero decir mi edad exacta hoy.",
+      "hardness": -8542.0
     },
     {
       "direction": "down-right",
-      "clue_row": 3,
+      "clue_row": 2,
       "clue_col": 0,
+      "solution": "עיר",
+      "definition": "ciudad",
+      "exampleSentence": "Madrid es una ciudad grande.",
+      "hardness": -9335.0
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 2,
+      "clue_col": 0,
+      "solution": "ילדים",
+      "definition": "chicos",
+      "exampleSentence": "Los chicos juegan al fútbol en el parque.",
+      "hardness": -9486.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 1,
       "solution": "יחד",
       "definition": "juntos",
       "exampleSentence": "Vivimos juntos en una casa muy bonita.",
-      "hardness": -7500.0
+      "hardness": -9347.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "בלי",
+      "definition": "sin",
+      "exampleSentence": "Quiero tomar el café sin azúcar.",
+      "hardness": -9777.0
     },
     {
       "direction": "down",
       "clue_row": 3,
-      "clue_col": 1,
-      "solution": "חמש",
-      "definition": "cinco",
-      "exampleSentence": "Tengo cinco libros nuevos en mi estantería."
+      "clue_col": 3,
+      "solution": "ים",
+      "definition": "mar",
+      "exampleSentence": "El agua del mar está muy fría hoy.",
+      "hardness": -7943.0
     },
     {
-      "direction": "right",
+      "direction": "down",
       "clue_row": 3,
-      "clue_col": 3,
-      "solution": "ממש",
-      "definition": "realmente",
-      "exampleSentence": "La comida estaba realmente muy buena.",
-      "hardness": -8182.0
+      "clue_col": 4,
+      "solution": "מה",
+      "definition": "qué",
+      "exampleSentence": "¿Qué hora es en este momento?",
+      "hardness": -9980.0
     },
     {
       "direction": "right",
       "clue_row": 4,
-      "clue_col": 3,
-      "solution": "שלי",
-      "definition": "mi",
-      "exampleSentence": "Este es mi libro de español favorito.",
-      "hardness": -8333.0
+      "clue_col": 0,
+      "solution": "חיים",
+      "definition": "vida",
+      "exampleSentence": "La vida en el campo es muy tranquila.",
+      "hardness": -9763.0
     },
     {
       "direction": "right",
       "clue_row": 5,
-      "clue_col": 2,
-      "solution": "היכן",
-      "definition": "dónde",
-      "exampleSentence": "¿Dónde viven tus abuelos?",
-      "hardness": -3333.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
       "clue_col": 0,
-      "solution": "שש",
-      "definition": "seis",
-      "exampleSentence": "Tengo seis años estudiando este idioma.",
-      "hardness": -8889.0
-    },
-    {
-      "direction": "up-right",
-      "clue_row": 6,
-      "clue_col": 0,
-      "solution": "שם",
-      "definition": "ahí",
-      "exampleSentence": "Deja las llaves ahí por favor.",
-      "hardness": -8824.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
-      "clue_col": 3,
-      "solution": "כהה",
-      "definition": "oscuro",
-      "exampleSentence": "Lleva un abrigo de color oscuro.",
-      "hardness": -7143.0
+      "solution": "דממה",
+      "definition": "silencio",
+      "exampleSentence": "Hubo un silencio total en el bosque oscuro.",
+      "hardness": -8208.0
     }
   ]
 }

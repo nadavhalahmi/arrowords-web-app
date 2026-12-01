@@ -1,178 +1,124 @@
 {
-  "num_rows": 7,
-  "num_cols": 7,
-  "mask_id": "mask_7_7_5",
+  "num_rows": 6,
+  "num_cols": 5,
+  "mask_id": "beginner_mask_0",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -7826.22,
+  "avg_hardness": -8896.17,
   "comments": [
     "Generated beginner starter base arroword for portuguesePTToHebrew",
-    "Total clues: 18",
-    "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -7826.22"
+    "Total clues: 12",
+    "Mask: beginner_mask_0; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
+    "Avg hardness: -8896.17"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "צלף",
-      "definition": "atirador",
-      "exampleSentence": "O atirador estava escondido no telhado.",
-      "hardness": -6000.0
+      "solution": "או",
+      "definition": "ou",
+      "exampleSentence": "Queres beber café ou chá quente?",
+      "hardness": -9878.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "הרבה",
-      "definition": "muito",
-      "exampleSentence": "Comi muito pão ao pequeno-almoço.",
-      "hardness": -6000.0
+      "solution": "רשימה",
+      "definition": "lista",
+      "exampleSentence": "Fiz uma lista de compras para o jantar.",
+      "hardness": -8559.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "שימושי",
-      "definition": "útil",
-      "exampleSentence": "Este dicionário é muito útil para estudar.",
-      "hardness": -6000.0
+      "solution": "מי",
+      "definition": "quem",
+      "exampleSentence": "Quem bateu à porta da sala?",
+      "hardness": -9884.0
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "היא",
-      "definition": "ela",
-      "exampleSentence": "Ela trabalha num banco em Lisboa.",
-      "hardness": -8462.0
-    },
-    {
-      "direction": "left-down",
-      "clue_row": 0,
-      "clue_col": 6,
-      "solution": "לא",
-      "definition": "não",
-      "exampleSentence": "Eu não gosto de café frio.",
-      "hardness": -9677.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 1,
-      "clue_col": 0,
-      "solution": "להישאר",
-      "definition": "ficar",
-      "exampleSentence": "Decidi ficar em casa esta noite.",
-      "hardness": -5000.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 2,
-      "clue_col": 0,
-      "solution": "פראי",
-      "definition": "selvagem",
-      "exampleSentence": "O leão é um animal selvagem.",
-      "hardness": -2000.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 5,
-      "solution": "ירוק",
-      "definition": "verde",
-      "exampleSentence": "O semáforo ficou verde e nós avançámos.",
-      "hardness": -7778.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 6,
-      "solution": "מדבר",
-      "definition": "deserto",
-      "exampleSentence": "O sol brilha muito no deserto quente.",
-      "hardness": -5000.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "אם",
-      "definition": "se",
-      "exampleSentence": "Se chover, vamos ficar em casa.",
-      "hardness": -9672.0
+      "solution": "גיל",
+      "definition": "idade",
+      "exampleSentence": "Qual é a tua idade atual?",
+      "hardness": -8405.0
     },
     {
       "direction": "down-right",
-      "clue_row": 3,
+      "clue_row": 2,
       "clue_col": 0,
-      "solution": "אתה",
-      "definition": "tu",
-      "exampleSentence": "Tu és um excelente cozinheiro.",
-      "hardness": -8000.0
+      "solution": "נקי",
+      "definition": "limpo",
+      "exampleSentence": "O meu quarto está sempre limpo e arrumado.",
+      "hardness": -6961.0
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 2,
+      "clue_col": 0,
+      "solution": "הורים",
+      "definition": "pais",
+      "exampleSentence": "Os meus pais vivem numa casa muito bonita.",
+      "hardness": -9098.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "קשה",
+      "definition": "difícil",
+      "exampleSentence": "Este exercício de matemática é muito difícil.",
+      "hardness": -9275.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "שלי",
+      "definition": "meu",
+      "exampleSentence": "Este livro é meu.",
+      "hardness": -9950.0
     },
     {
       "direction": "down",
       "clue_row": 3,
-      "clue_col": 1,
-      "solution": "תיק",
-      "definition": "bolsa",
-      "exampleSentence": "Ela guarda as chaves na bolsa.",
-      "hardness": -8947.0
+      "clue_col": 3,
+      "solution": "אי",
+      "definition": "ilha",
+      "exampleSentence": "Fomos de barco visitar aquela ilha.",
+      "hardness": -7449.0
     },
     {
-      "direction": "right",
+      "direction": "down",
       "clue_row": 3,
-      "clue_col": 3,
-      "solution": "מים",
-      "definition": "água",
-      "exampleSentence": "Bebe bastante água durante os dias quentes.",
-      "hardness": -9333.0
+      "clue_col": 4,
+      "solution": "לא",
+      "definition": "não",
+      "exampleSentence": "Eu não gosto de café frio.",
+      "hardness": -9998.0
     },
     {
       "direction": "right",
       "clue_row": 4,
-      "clue_col": 3,
-      "solution": "ורד",
-      "definition": "rosa",
-      "exampleSentence": "Ele ofereceu-me uma rosa vermelha.",
-      "hardness": -9545.0
+      "clue_col": 0,
+      "solution": "שמאל",
+      "definition": "esquerda",
+      "exampleSentence": "Vira à esquerda na próxima rua.",
+      "hardness": -7942.0
     },
     {
       "direction": "right",
       "clue_row": 5,
-      "clue_col": 2,
-      "solution": "לשוב",
-      "definition": "voltar",
-      "exampleSentence": "Quero voltar para casa cedo.",
-      "hardness": 0.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
       "clue_col": 0,
-      "solution": "קל",
-      "definition": "fácil",
-      "exampleSentence": "Este exame de matemática foi muito fácil.",
-      "hardness": -8776.0
-    },
-    {
-      "direction": "up-right",
-      "clue_row": 6,
-      "clue_col": 0,
-      "solution": "מי",
-      "definition": "quem",
-      "exampleSentence": "Quem bateu à porta da sala?",
-      "hardness": -9375.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
-      "clue_col": 3,
-      "solution": "יקר",
-      "definition": "caro",
-      "exampleSentence": "Este relógio é demasiado caro para mim.",
-      "hardness": -9200.0
+      "solution": "ההיא",
+      "definition": "aquela",
+      "exampleSentence": "Aquela mulher é professora de português.",
+      "hardness": -9355.0
     }
   ]
 }

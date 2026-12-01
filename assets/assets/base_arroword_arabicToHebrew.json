@@ -1,175 +1,124 @@
 {
-  "num_rows": 7,
-  "num_cols": 7,
-  "mask_id": "mask_7_7_5",
+  "num_rows": 6,
+  "num_cols": 5,
+  "mask_id": "beginner_mask_0",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -7580.06,
+  "avg_hardness": -8206.17,
   "comments": [
     "Generated beginner starter base arroword for arabicToHebrew",
-    "Total clues: 18",
-    "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -7580.06"
+    "Total clues: 12",
+    "Mask: beginner_mask_0; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
+    "Avg hardness: -8206.17"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "ההם",
-      "definition": "أُولَئِكْ",
-      "exampleSentence": "أُولَئِكَ هُمُ الرِّجَالُ الطَّيِّبُونَ فِي الْقَرْيَةِ",
-      "hardness": -9355.0
+      "solution": "יש",
+      "definition": "يُوجَدْ",
+      "exampleSentence": "يُوجَدُ الْكَثِيرُ مِنَ الْمَاءِ فِي الْكُوبْ",
+      "hardness": -9706.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "בלבד",
-      "definition": "فَحَسْبْ",
-      "exampleSentence": "هَذَا هُوَ السَّبَبُ فَحَسْبْ",
-      "hardness": -3333.0
+      "solution": "ואילו",
+      "definition": "أَمَّا",
+      "exampleSentence": "أَمَّا أَنَا فَأُفَضِّلُ الْقَهْوَةَ أَمَّا هُوَ فَيُفَضِّلُ الشَّايْ",
+      "hardness": -7690.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "צהריים",
-      "definition": "الظُّهْرْ",
-      "exampleSentence": "نَحْنُ نَتَنَاوَلُ وَجْبَةَ الْغَدَاءِ عِنْدَ الظُّهْرْ"
+      "solution": "עם",
+      "definition": "مَعْ",
+      "exampleSentence": "أَنَا أَذْهَبُ إِلَى السُّوقِ مَعَ أُمِّي",
+      "hardness": -9940.0
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "איך",
-      "definition": "كَيْفْ",
-      "exampleSentence": "كَيْفَ حَالُكَ فِي هَذَا الْيَوْمِ الْجَمِيلْ",
-      "hardness": -7143.0
-    },
-    {
-      "direction": "left-down",
-      "clue_row": 0,
-      "clue_col": 6,
-      "solution": "די",
-      "definition": "كَفَى",
-      "exampleSentence": "كَفَى كَلَامًا، حَانَ وَقْتُ الْعَمَلِ الْآنْ",
-      "hardness": -9811.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 1,
-      "clue_col": 0,
-      "solution": "הביצים",
-      "definition": "الْبَيْضْ",
-      "exampleSentence": "نَأْكُلُ الْبَيْضَ فِي وَجْبَةِ الْإِفْطَارِ كُلَّ يَوْمْ"
-    },
-    {
-      "direction": "right",
-      "clue_row": 2,
-      "clue_col": 0,
-      "solution": "מלכה",
-      "definition": "مَلِكَة",
-      "exampleSentence": "كَانَتِ الْمَلِكَةُ تَعِيشُ فِي قَصْرٍ كَبِيرٍ وَجَمِيلْ",
-      "hardness": 0.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 5,
-      "solution": "משרה",
-      "definition": "وَظِيفَة",
-      "exampleSentence": "حَصَلْتُ عَلَى وَظِيفَةٍ جَدِيدَةٍ فِي مَكْتَبٍ كَبِيرْ",
-      "hardness": 0.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 6,
-      "solution": "הנהר",
-      "definition": "النَّهْرْ",
-      "exampleSentence": "يَجْرِي النَّهْرُ بِبُطْءٍ عَبْرَ وَسَطِ الْمَدِينَة"
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "לא",
-      "definition": "لَا",
-      "exampleSentence": "لَا أُرِيدُ الذَّهَابَ إِلَى الْمَدْرَسَةِ الْيَوْمْ",
-      "hardness": -9677.0
+      "solution": "נגד",
+      "definition": "ضِدْ",
+      "exampleSentence": "نَحْنُ ضِدَّ الْعُنْفِ وَنُحِبُّ السَّلَامَ دَائِمًا",
+      "hardness": -8672.0
     },
     {
       "direction": "down-right",
-      "clue_row": 3,
+      "clue_row": 2,
       "clue_col": 0,
-      "solution": "ליד",
-      "definition": "بِجَانِبْ",
-      "exampleSentence": "يَجْلِسُ الطَّالِبُ بِجَانِبِ صَدِيقِهِ فِي الْفَصْلْ",
-      "hardness": -9355.0
+      "solution": "בלי",
+      "definition": "بِدُونْ",
+      "exampleSentence": "لا أشرب القهوة بِدُون حليب",
+      "hardness": -9502.0
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 2,
+      "clue_col": 0,
+      "solution": "משוגע",
+      "definition": "مَجْنُونْ",
+      "exampleSentence": "لَا تُصَدِّقْ هَذَا كَلَامٌ مَجْنُونْ.",
+      "hardness": -8604.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "לחץ",
+      "definition": "ضَغْطْ",
+      "exampleSentence": "يُمْكِنُكَ ضَغْطْ الزِّرِّ لِفَتْحِ الْبَاب",
+      "hardness": -5596.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "אדם",
+      "definition": "شخص",
+      "exampleSentence": "أنت شخص طيب جداً.",
+      "hardness": -9430.0
     },
     {
       "direction": "down",
       "clue_row": 3,
-      "clue_col": 1,
-      "solution": "יום",
-      "definition": "يَوْمْ",
-      "exampleSentence": "هَذَا يَوْمٌ سَعِيدٌ جِدًّا بِالنِّسْبَةِ لِي",
-      "hardness": -9753.0
+      "clue_col": 3,
+      "solution": "קר",
+      "definition": "بَارِدْ",
+      "exampleSentence": "الْجَوُّ بَارِدٌ جِدًّا فِي فَصْلِ الشِّتَاءْ",
+      "hardness": -6040.0
     },
     {
-      "direction": "right",
+      "direction": "down",
       "clue_row": 3,
-      "clue_col": 3,
-      "solution": "רמה",
-      "definition": "مُسْتَوَى",
-      "exampleSentence": "وَصَلَ الطَّالِبُ إِلَى مُسْتَوَى عَالٍ فِي الدِّرَاسَة",
-      "hardness": -8261.0
+      "clue_col": 4,
+      "solution": "מה",
+      "definition": "مَا",
+      "exampleSentence": "مَا اسْمُكَ يَا أَخِي الصَّغِيرْ",
+      "hardness": -9988.0
     },
     {
       "direction": "right",
       "clue_row": 4,
-      "clue_col": 3,
-      "solution": "ישן",
-      "definition": "الْقَدِيمْ",
-      "exampleSentence": "هَذَا هُوَ الْكِتَابُ الْقَدِيمُ الَّذِي قَرَأْتُهُ سَابِقًا",
-      "hardness": -6667.0
+      "clue_col": 0,
+      "solution": "חלקם",
+      "definition": "بَعْضُهُمْ",
+      "exampleSentence": "بَعْضُهُمْ ذَهَبَ إِلَى الْمَدْرَسَةِ وَالْآخَرُ لِلْمَنْزِلْ",
+      "hardness": -6760.0
     },
     {
       "direction": "right",
       "clue_row": 5,
-      "clue_col": 2,
-      "solution": "דירה",
-      "definition": "شَقَّة",
-      "exampleSentence": "سكنت في شَقَّة صغيرة وسط المدينة.",
-      "hardness": -6667.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
       "clue_col": 0,
-      "solution": "מי",
-      "definition": "مَنْ",
-      "exampleSentence": "مَنْ هُوَ الشَّخْصُ الَّذِي يَتَحَدَّثُ هُنَاكْ",
-      "hardness": -9375.0
-    },
-    {
-      "direction": "up-right",
-      "clue_row": 6,
-      "clue_col": 0,
-      "solution": "או",
-      "definition": "أَوْ",
-      "exampleSentence": "تُرِيدُ شُرْبَ الشَّايِ أَوْ الْقَهْوَة؟",
-      "hardness": -9733.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
-      "clue_col": 3,
-      "solution": "מהר",
-      "definition": "بِسُرْعَة",
-      "exampleSentence": "يَجِبُ أَنْ نَذْهَبَ بِسُرْعَةٍ إِلَى المَدْرَسَة",
-      "hardness": -8947.0
+      "solution": "צורה",
+      "definition": "شَكْلْ",
+      "exampleSentence": "هَذَا الصُّنْدُوقُ لَهُ شَكْلٌ مُرَبَّعْ",
+      "hardness": -6546.0
     }
   ]
 }

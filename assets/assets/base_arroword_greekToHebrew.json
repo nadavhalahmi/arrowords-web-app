@@ -1,177 +1,124 @@
 {
-  "num_rows": 7,
-  "num_cols": 7,
-  "mask_id": "mask_7_7_5",
+  "num_rows": 6,
+  "num_cols": 5,
+  "mask_id": "beginner_mask_0",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -8849.78,
+  "avg_hardness": -8552.42,
   "comments": [
     "Generated beginner starter base arroword for greekToHebrew",
-    "Total clues: 18",
-    "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -8849.78"
+    "Total clues: 12",
+    "Mask: beginner_mask_0; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
+    "Avg hardness: -8552.42"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "אבא",
-      "definition": "πατέρας",
-      "exampleSentence": "Ο πατέρας μου δουλεύει σε ένα μεγάλο γραφείο.",
-      "hardness": -6000.0
+      "solution": "מה",
+      "definition": "τι",
+      "exampleSentence": "Τι ώρα είναι τώρα;",
+      "hardness": -9966.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "טובה",
-      "definition": "καλή",
-      "exampleSentence": "Έχεις μια πολύ καλή ιδέα για το έργο.",
-      "hardness": -6000.0
+      "solution": "בחירה",
+      "definition": "επιλογή",
+      "exampleSentence": "Αυτή είναι η καλύτερη επιλογή για εμάς.",
+      "hardness": -8830.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "חיילים",
-      "definition": "στρατιώτες",
-      "exampleSentence": "Οι στρατιώτες προστατεύουν τη χώρα τους με δύναμη.",
-      "hardness": 0.0
+      "solution": "אם",
+      "definition": "αν",
+      "exampleSentence": "Αν βρέξει, θα μείνω στο σπίτι.",
+      "hardness": -9948.0
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "קול",
-      "definition": "φωνή",
-      "exampleSentence": "Έχει μια πολύ γλυκιά φωνή.",
-      "hardness": -8182.0
-    },
-    {
-      "direction": "left-down",
-      "clue_row": 0,
-      "clue_col": 6,
-      "solution": "מי",
-      "definition": "ποιος",
-      "exampleSentence": "Ποιος είναι αυτός ο άντρας;",
-      "hardness": -9375.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 1,
-      "clue_col": 0,
-      "solution": "בטוחים",
-      "definition": "ασφαλείς",
-      "exampleSentence": "Είμαστε ασφαλείς μέσα στο σπίτι μας."
-    },
-    {
-      "direction": "right",
-      "clue_row": 2,
-      "clue_col": 0,
-      "solution": "אולי",
-      "definition": "ίσως",
-      "exampleSentence": "Ίσως πάμε σινεμά το Σάββατο.",
-      "hardness": -3333.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 5,
-      "solution": "שמחה",
-      "definition": "χαρά",
-      "exampleSentence": "Η γέννηση του παιδιού έφερε μεγάλη χαρά.",
-      "hardness": -6000.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 6,
-      "solution": "נהדר",
-      "definition": "υπέροχο",
-      "exampleSentence": "Το φαγητό που έφτιαξες είναι υπέροχο.",
-      "hardness": -8462.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "כל",
-      "definition": "κάθε",
-      "exampleSentence": "Κάθε μέρα πίνω νερό.",
-      "hardness": -9412.0
+      "solution": "איך",
+      "definition": "πώς",
+      "exampleSentence": "Πώς λες αυτή τη λέξη στα ελληνικά;",
+      "hardness": -9856.0
     },
     {
       "direction": "down-right",
-      "clue_row": 3,
+      "clue_row": 2,
       "clue_col": 0,
-      "solution": "ככה",
-      "definition": "ετσι",
-      "exampleSentence": "Μην το κάνεις έτσι, είναι λάθος.",
-      "hardness": -6667.0
+      "solution": "נקי",
+      "definition": "καθαρό",
+      "exampleSentence": "Το δωμάτιο είναι πολύ καθαρό και τακτοποιημένο.",
+      "hardness": -6277.0
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 2,
+      "clue_col": 0,
+      "solution": "להביא",
+      "definition": "φέρω",
+      "exampleSentence": "Μπορώ να φέρω λίγο νερό μαζί μου;",
+      "hardness": -8847.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "קטן",
+      "definition": "μικρό",
+      "exampleSentence": "Το σπίτι μου είναι πολύ μικρό.",
+      "hardness": -9159.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "חכם",
+      "definition": "έξυπνος",
+      "exampleSentence": "Ο αδελφός μου είναι πολύ έξυπνος μαθητής.",
+      "hardness": -7302.0
     },
     {
       "direction": "down",
       "clue_row": 3,
-      "clue_col": 1,
-      "solution": "כאן",
-      "definition": "εδώ",
-      "exampleSentence": "Εγώ μένω εδώ κοντά.",
-      "hardness": -8667.0
+      "clue_col": 3,
+      "solution": "יד",
+      "definition": "χέρι",
+      "exampleSentence": "Κράτησε το χέρι μου για να περάσουμε.",
+      "hardness": -9249.0
     },
     {
-      "direction": "right",
+      "direction": "down",
       "clue_row": 3,
-      "clue_col": 3,
-      "solution": "ישן",
-      "definition": "παλιό",
-      "exampleSentence": "Αυτό είναι ένα πολύ παλιό σπίτι.",
-      "hardness": -6667.0
+      "clue_col": 4,
+      "solution": "קר",
+      "definition": "κρύο",
+      "exampleSentence": "Πίνω ένα κρύο νερό τώρα.",
+      "hardness": -7230.0
     },
     {
       "direction": "right",
       "clue_row": 4,
-      "clue_col": 3,
-      "solution": "למה",
-      "definition": "γιατί",
-      "exampleSentence": "Γιατί δεν πίνεις το νερό σου;",
-      "hardness": -8571.0
+      "clue_col": 0,
+      "solution": "טריק",
+      "definition": "κόλπο",
+      "exampleSentence": "Ο μάγος έκανε ένα έξυπνο κόλπο.",
+      "hardness": -7321.0
     },
     {
       "direction": "right",
       "clue_row": 5,
-      "clue_col": 2,
-      "solution": "ביחד",
-      "definition": "μαζί",
-      "exampleSentence": "Παίζουμε ποδόσφαιρο μαζί κάθε μέρα.",
-      "hardness": -6000.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
       "clue_col": 0,
-      "solution": "נס",
-      "definition": "θαύμα",
-      "exampleSentence": "Είναι θαύμα που είμαστε όλοι καλά.",
-      "hardness": -9574.0
-    },
-    {
-      "direction": "up-right",
-      "clue_row": 6,
-      "clue_col": 0,
-      "solution": "לא",
-      "definition": "δεν",
-      "exampleSentence": "Δεν μιλάω αγγλικά καλά.",
-      "hardness": -9677.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
-      "clue_col": 3,
-      "solution": "מהר",
-      "definition": "γρήγορα",
-      "exampleSentence": "Πήγαινε γρήγορα στο σπίτι τώρα.",
-      "hardness": -8947.0
+      "solution": "נהדר",
+      "definition": "υπέροχο",
+      "exampleSentence": "Το φαγητό που έφτιαξες είναι υπέροχο.",
+      "hardness": -8644.0
     }
   ]
 }

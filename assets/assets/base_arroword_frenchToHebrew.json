@@ -1,177 +1,124 @@
 {
-  "num_rows": 7,
-  "num_cols": 7,
-  "mask_id": "mask_7_7_5",
+  "num_rows": 6,
+  "num_cols": 5,
+  "mask_id": "beginner_mask_0",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -9656.83,
+  "avg_hardness": -9868.08,
   "comments": [
     "Generated beginner starter base arroword for frenchToHebrew",
-    "Total clues: 18",
-    "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -9656.83"
+    "Total clues: 12",
+    "Mask: beginner_mask_0; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
+    "Avg hardness: -9868.08"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "צלע",
-      "definition": "côte",
-      "exampleSentence": "Il s'est cassé une côte en tombant de vélo."
+      "solution": "פה",
+      "definition": "ici",
+      "exampleSentence": "J'habite ici depuis trois ans déjà.",
+      "hardness": -9974.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "הצעה",
-      "definition": "offre",
-      "exampleSentence": "Cette entreprise fait une belle offre d'emploi.",
-      "hardness": 0.0
+      "solution": "שלושה",
+      "definition": "trois",
+      "exampleSentence": "Trois chats dorment sur le canapé du salon.",
+      "hardness": -9907.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "שימושי",
-      "definition": "utile",
-      "exampleSentence": "Ce dictionnaire est très utile pour apprendre.",
-      "hardness": -6000.0
+      "solution": "בן",
+      "definition": "fils",
+      "exampleSentence": "Son fils unique étudie la médecine à l'université.",
+      "hardness": -9909.0
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "מים",
-      "definition": "eau",
-      "exampleSentence": "Je bois un grand verre d'eau fraîche tous les jours.",
-      "hardness": -9333.0
-    },
-    {
-      "direction": "left-down",
-      "clue_row": 0,
-      "clue_col": 6,
-      "solution": "לא",
-      "definition": "pas",
-      "exampleSentence": "Je ne veux pas manger de viande.",
-      "hardness": -9677.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 1,
-      "clue_col": 0,
-      "solution": "להישאר",
-      "definition": "rester",
-      "exampleSentence": "Je préfère rester à la maison ce soir.",
-      "hardness": -5000.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 2,
-      "clue_col": 0,
-      "solution": "עצמי",
-      "definition": "moi-même",
-      "exampleSentence": "Je peux faire ce travail difficile moi-même.",
-      "hardness": -3333.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 5,
-      "solution": "זרוע",
-      "definition": "bras",
-      "exampleSentence": "Il porte son petit sac lourd dans les bras.",
-      "hardness": -3333.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 6,
-      "solution": "לדבר",
-      "definition": "parler",
-      "exampleSentence": "Les enfants apprennent à parler français à l'école.",
-      "hardness": -6000.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "הר",
-      "definition": "montagne",
-      "exampleSentence": "Il y a de la neige sur la montagne.",
-      "hardness": -9615.0
+      "solution": "איך",
+      "definition": "comment",
+      "exampleSentence": "Comment vas-tu ce matin ?",
+      "hardness": -9965.0
     },
     {
       "direction": "down-right",
-      "clue_row": 3,
+      "clue_row": 2,
       "clue_col": 0,
-      "solution": "הזה",
-      "definition": "cet",
-      "exampleSentence": "Cet éléphant est immense et magnifique.",
-      "hardness": -6923.0
+      "solution": "כמו",
+      "definition": "comme",
+      "exampleSentence": "Elle chante comme un petit oiseau.",
+      "hardness": -9975.0
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 2,
+      "clue_col": 0,
+      "solution": "להשיב",
+      "definition": "répondre",
+      "exampleSentence": "Je dois répondre à ce message important.",
+      "hardness": -9544.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "מלא",
+      "definition": "plein",
+      "exampleSentence": "Le verre d'eau est bien plein.",
+      "hardness": -9810.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "לכן",
+      "definition": "donc",
+      "exampleSentence": "Il est fatigué, donc il va se coucher.",
+      "hardness": -9947.0
     },
     {
       "direction": "down",
       "clue_row": 3,
-      "clue_col": 1,
-      "solution": "זקן",
-      "definition": "vieux",
-      "exampleSentence": "Ce vieux monsieur se promène tous les jours au parc.",
-      "hardness": -7143.0
+      "clue_col": 3,
+      "solution": "לב",
+      "definition": "coeur",
+      "exampleSentence": "Elle a un grand coeur et aide tout le monde.",
+      "hardness": -9764.0
     },
     {
-      "direction": "right",
+      "direction": "down",
       "clue_row": 3,
-      "clue_col": 3,
-      "solution": "מזל",
-      "definition": "chance",
-      "exampleSentence": "J'ai eu beaucoup de chance de gagner ce beau lot.",
-      "hardness": -8182.0
+      "clue_col": 4,
+      "solution": "מה",
+      "definition": "quoi",
+      "exampleSentence": "De quoi parlez-vous avec autant d'intérêt ?",
+      "hardness": -9976.0
     },
     {
       "direction": "right",
       "clue_row": 4,
-      "clue_col": 3,
-      "solution": "ורד",
-      "definition": "rose",
-      "exampleSentence": "Elle a reçu une belle rose rouge.",
-      "hardness": -9545.0
+      "clue_col": 0,
+      "solution": "לשלם",
+      "definition": "payer",
+      "exampleSentence": "Je dois payer le repas de ce soir.",
+      "hardness": -9765.0
     },
     {
       "direction": "right",
       "clue_row": 5,
-      "clue_col": 2,
-      "solution": "לשוב",
-      "definition": "revenir",
-      "exampleSentence": "Ils vont revenir de vacances la semaine prochaine.",
-      "hardness": 0.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
       "clue_col": 0,
-      "solution": "נס",
-      "definition": "miracle",
-      "exampleSentence": "C'est un miracle qu'il soit encore vivant.",
-      "hardness": -9574.0
-    },
-    {
-      "direction": "up-right",
-      "clue_row": 6,
-      "clue_col": 0,
-      "solution": "רק",
-      "definition": "juste",
-      "exampleSentence": "J'ai juste besoin d'un verre d'eau fraîche.",
-      "hardness": -9783.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
-      "clue_col": 3,
-      "solution": "יער",
-      "definition": "bois",
-      "exampleSentence": "Nous aimons faire une promenade dans les bois.",
-      "hardness": -7143.0
+      "solution": "אהבה",
+      "definition": "amour",
+      "exampleSentence": "L'amour est la chose la plus importante au monde.",
+      "hardness": -9881.0
     }
   ]
 }

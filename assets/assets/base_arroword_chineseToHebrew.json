@@ -1,177 +1,124 @@
 {
-  "num_rows": 7,
-  "num_cols": 7,
-  "mask_id": "mask_7_7_5",
+  "num_rows": 6,
+  "num_cols": 5,
+  "mask_id": "beginner_mask_0",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -8518.67,
+  "avg_hardness": -9444.5,
   "comments": [
     "Generated beginner starter base arroword for chineseToHebrew",
-    "Total clues: 18",
-    "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -8518.67"
+    "Total clues: 12",
+    "Mask: beginner_mask_0; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
+    "Avg hardness: -9444.50"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "אפס",
-      "definition": "零",
-      "exampleSentence": "外面气温是零度。"
+      "solution": "שש",
+      "definition": "六",
+      "exampleSentence": "我的桌子上面有六本书。",
+      "hardness": -10000.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "עיקר",
-      "definition": "重点",
-      "exampleSentence": "老师说的生词是今天的重点。",
-      "hardness": -4286.0
+      "solution": "להציע",
+      "definition": "提出",
+      "exampleSentence": "老师提出了一个很好的问题。",
+      "hardness": -6667.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "להירשם",
-      "definition": "报名",
-      "exampleSentence": "我想去参加游泳班报名。",
-      "hardness": -3333.0
+      "solution": "חם",
+      "definition": "热",
+      "exampleSentence": "夏天天气非常热多喝水。",
+      "hardness": -10000.0
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "שיר",
-      "definition": "歌",
-      "exampleSentence": "姐姐正在唱一首好听的歌。",
-      "hardness": -8947.0
-    },
-    {
-      "direction": "left-down",
-      "clue_row": 0,
-      "clue_col": 6,
-      "solution": "או",
-      "definition": "或",
-      "exampleSentence": "你可以喝茶或喝咖啡。",
-      "hardness": -9733.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 1,
-      "clue_col": 0,
-      "solution": "פעילות",
-      "definition": "活动",
-      "exampleSentence": "学校明天有一场体育活动。",
-      "hardness": 0.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 2,
-      "clue_col": 0,
-      "solution": "סירה",
-      "definition": "船",
-      "exampleSentence": "我们在湖面上划了一只小船。",
-      "hardness": -7143.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 5,
-      "solution": "רופא",
-      "definition": "医生",
-      "exampleSentence": "医生正在医院里看病人。",
-      "hardness": -7500.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 6,
-      "solution": "חברה",
-      "definition": "公司",
-      "exampleSentence": "这家公司的业务做得很大。",
-      "hardness": -3333.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "יש",
-      "definition": "有",
-      "exampleSentence": "我有一个非常幸福的家庭。",
-      "hardness": -9732.0
+      "solution": "הוא",
+      "definition": "他",
+      "exampleSentence": "他是我的中文老师。",
+      "hardness": -10000.0
     },
     {
       "direction": "down-right",
-      "clue_row": 3,
+      "clue_row": 2,
       "clue_col": 0,
-      "solution": "יקר",
-      "definition": "贵",
-      "exampleSentence": "这件冬天的衣服太贵了。",
-      "hardness": -9200.0
+      "solution": "חפץ",
+      "definition": "东西",
+      "exampleSentence": "他把自己的个人东西都带走了。",
+      "hardness": -10000.0
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 2,
+      "clue_col": 0,
+      "solution": "לשלוח",
+      "definition": "送",
+      "exampleSentence": "快递员今天会送包裹来。",
+      "hardness": -10000.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "פעם",
+      "definition": "次",
+      "exampleSentence": "这是我第一次来。",
+      "hardness": -10000.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "האם",
+      "definition": "是不是",
+      "exampleSentence": "你今天是不是要去看电影？",
+      "hardness": -10000.0
     },
     {
       "direction": "down",
       "clue_row": 3,
-      "clue_col": 1,
-      "solution": "קשה",
-      "definition": "难",
-      "exampleSentence": "这道数学题对我来说有点难。",
-      "hardness": -7333.0
+      "clue_col": 3,
+      "solution": "יש",
+      "definition": "有",
+      "exampleSentence": "我有一个非常幸福的家庭。",
+      "hardness": -10000.0
     },
     {
-      "direction": "right",
+      "direction": "down",
       "clue_row": 3,
-      "clue_col": 3,
-      "solution": "ירח",
-      "definition": "月",
-      "exampleSentence": "中秋节的月亮又大又圆。",
-      "hardness": -8462.0
+      "clue_col": 4,
+      "solution": "פה",
+      "definition": "口",
+      "exampleSentence": "孩子张大口吃了一块肉。",
+      "hardness": -10000.0
     },
     {
       "direction": "right",
       "clue_row": 4,
-      "clue_col": 3,
-      "solution": "רוב",
-      "definition": "多数",
-      "exampleSentence": "班里多数同学都喜欢运动。",
-      "hardness": -7500.0
+      "clue_col": 0,
+      "solution": "עייף",
+      "definition": "累",
+      "exampleSentence": "今天工作真的好累。",
+      "hardness": -10000.0
     },
     {
       "direction": "right",
       "clue_row": 5,
-      "clue_col": 2,
-      "solution": "לשפר",
-      "definition": "提高",
-      "exampleSentence": "多听磁带可以提高听力水平。",
-      "hardness": -3333.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
       "clue_col": 0,
-      "solution": "הר",
-      "definition": "山",
-      "exampleSentence": "周末我们一起去爬山吧。",
-      "hardness": -9615.0
-    },
-    {
-      "direction": "up-right",
-      "clue_row": 6,
-      "clue_col": 0,
-      "solution": "שש",
-      "definition": "六",
-      "exampleSentence": "我的桌子上面有六本书。",
-      "hardness": -8889.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
-      "clue_col": 3,
-      "solution": "מאה",
-      "definition": "百",
-      "exampleSentence": "这家商店有几百种商品。",
-      "hardness": -8571.0
+      "solution": "מעשה",
+      "definition": "行为",
+      "exampleSentence": "这是一种勇敢的正义行为与举动。",
+      "hardness": -6667.0
     }
   ]
 }

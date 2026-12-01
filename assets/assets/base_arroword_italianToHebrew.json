@@ -1,177 +1,124 @@
 {
-  "num_rows": 7,
-  "num_cols": 7,
-  "mask_id": "mask_7_7_5",
+  "num_rows": 6,
+  "num_cols": 5,
+  "mask_id": "beginner_mask_0",
   "starter_band": "beginner",
   "roadmap_level": 1,
+  "avg_hardness": -9252.5,
   "comments": [
     "Generated beginner starter base arroword for italianToHebrew",
-    "Total clues: 18",
-    "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -7940.50"
+    "Total clues: 12",
+    "Mask: beginner_mask_0; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
+    "Avg hardness: -9252.50"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "דשא",
-      "definition": "erba",
-      "exampleSentence": "L'erba del giardino è verde e fresca.",
-      "hardness": -7778.0
+      "solution": "או",
+      "definition": "oppure",
+      "exampleSentence": "Vuoi un caffè oppure un tè?",
+      "hardness": -8335.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "לילה",
-      "definition": "notte",
-      "exampleSentence": "La notte scorsa ho dormito molto bene.",
-      "hardness": -6000.0
+      "solution": "עכשיו",
+      "definition": "ora",
+      "exampleSentence": "Devo andare a lavorare ora.",
+      "hardness": -9904.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "שימושי",
-      "definition": "utile",
-      "exampleSentence": "Internet è uno strumento molto utile.",
-      "hardness": -6000.0
+      "solution": "פה",
+      "definition": "bocca",
+      "exampleSentence": "Ho una mela dolce nella mia bocca.",
+      "hardness": -8454.0
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "איש",
-      "definition": "uomo",
-      "exampleSentence": "quell'uomo cammina velocemente per la strada.",
-      "hardness": -7143.0
-    },
-    {
-      "direction": "left-down",
-      "clue_row": 0,
-      "clue_col": 6,
-      "solution": "חי",
-      "definition": "vivo",
-      "exampleSentence": "Quel vecchio cane è ancora molto vivo.",
-      "hardness": -9348.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 1,
-      "clue_col": 0,
-      "solution": "שלישית",
-      "definition": "terza",
-      "exampleSentence": "Questa è la terza volta che ti chiedo aiuto."
-    },
-    {
-      "direction": "right",
-      "clue_row": 2,
-      "clue_col": 0,
-      "solution": "אישי",
-      "definition": "personale",
-      "exampleSentence": "Questa è una questione molto personale.",
-      "hardness": -3333.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 5,
-      "solution": "ירוק",
-      "definition": "verde",
-      "exampleSentence": "L'erba del giardino è molto verde.",
-      "hardness": -7778.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 6,
-      "solution": "מדבר",
-      "definition": "parla",
-      "exampleSentence": "Il professore parla troppo velocemente per me.",
-      "hardness": -5000.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "הר",
-      "definition": "montagna",
-      "exampleSentence": "Sali su questa montagna con me.",
-      "hardness": -9615.0
+      "solution": "אדם",
+      "definition": "persona",
+      "exampleSentence": "Ogni persona ha il diritto di parlare liberamente.",
+      "hardness": -9392.0
     },
     {
       "direction": "down-right",
-      "clue_row": 3,
+      "clue_row": 2,
       "clue_col": 0,
-      "solution": "הנה",
-      "definition": "ecco",
-      "exampleSentence": "Ecco la chiave per aprire la porta.",
-      "hardness": -9412.0
+      "solution": "ראש",
+      "definition": "testa",
+      "exampleSentence": "Mi fa male la testa oggi.",
+      "hardness": -9444.0
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 2,
+      "clue_col": 0,
+      "solution": "מועדף",
+      "definition": "preferito",
+      "exampleSentence": "Questo è il mio libro preferito.",
+      "hardness": -6851.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "אחת",
+      "definition": "una",
+      "exampleSentence": "Ho comprato una mela rossa.",
+      "hardness": -9984.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "כמה",
+      "definition": "quanto",
+      "exampleSentence": "Quanto costa questo bellissimo cappotto nero?",
+      "hardness": -9739.0
     },
     {
       "direction": "down",
       "clue_row": 3,
-      "clue_col": 1,
-      "solution": "נקי",
-      "definition": "pulito",
-      "exampleSentence": "Questo parco è sempre molto pulito e ordinato.",
-      "hardness": -7143.0
+      "clue_col": 3,
+      "solution": "יד",
+      "definition": "mano",
+      "exampleSentence": "Prendi la mia mano mentre attraversiamo la strada.",
+      "hardness": -9316.0
     },
     {
-      "direction": "right",
+      "direction": "down",
       "clue_row": 3,
-      "clue_col": 3,
-      "solution": "מים",
-      "definition": "acqua",
-      "exampleSentence": "Bevo un bicchiere d'acqua fresca.",
-      "hardness": -9333.0
+      "clue_col": 4,
+      "solution": "מה",
+      "definition": "che",
+      "exampleSentence": "Che vuoi fare oggi?",
+      "hardness": -9998.0
     },
     {
       "direction": "right",
       "clue_row": 4,
-      "clue_col": 3,
-      "solution": "ורד",
-      "definition": "rosa",
-      "exampleSentence": "Ho comprato una rosa rossa per te.",
-      "hardness": -9545.0
+      "clue_col": 0,
+      "solution": "חיים",
+      "definition": "vita",
+      "exampleSentence": "La vita in campagna è tranquilla e rilassante.",
+      "hardness": -9745.0
     },
     {
       "direction": "right",
       "clue_row": 5,
-      "clue_col": 2,
-      "solution": "חשוב",
-      "definition": "importante",
-      "exampleSentence": "Questo documento è molto importante per il lavoro.",
-      "hardness": -6667.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
       "clue_col": 0,
-      "solution": "יד",
-      "definition": "mano",
-      "exampleSentence": "Prendi la mia mano mentre attraversiamo la strada.",
-      "hardness": -9875.0
-    },
-    {
-      "direction": "up-right",
-      "clue_row": 6,
-      "clue_col": 0,
-      "solution": "רק",
-      "definition": "solo",
-      "exampleSentence": "Ho solo dieci euro nel portafoglio.",
-      "hardness": -9783.0
-    },
-    {
-      "direction": "right",
-      "clue_row": 6,
-      "clue_col": 3,
-      "solution": "יקר",
-      "definition": "caro",
-      "exampleSentence": "Questo vestito rosso è molto caro.",
-      "hardness": -9200.0
+      "solution": "תודה",
+      "definition": "grazie",
+      "exampleSentence": "Grazie mille per il tuo grande aiuto.",
+      "hardness": -9868.0
     }
-  ],
-  "avg_hardness": -7940.5
+  ]
 }

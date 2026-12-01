@@ -4,157 +4,175 @@
   "mask_id": "mask_7_7_5",
   "starter_band": "intermediate",
   "roadmap_level": 2,
-  "avg_hardness": -7493.89,
+  "avg_hardness": -7499.78,
   "comments": [
     "Generated intermediate starter base arroword for swedishToHebrew",
     "Total clues: 18",
     "Mask: mask_7_7_5; band=intermediate; target_hardness=-7500. Hand-curate before shipping.",
-    "Avg hardness: -7493.89"
+    "Avg hardness: -7499.78"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "שלם",
-      "definition": "komplett",
-      "exampleSentence": "Det är komplett när allt är klart."
+      "solution": "נמל",
+      "definition": "hamn",
+      "exampleSentence": "Många båtar ligger i den stora hamnen.",
+      "hardness": -7408.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "דוחה",
-      "definition": "äcklig",
-      "exampleSentence": "Maten smakade konstigt och var ganska äcklig."
+      "solution": "תובע",
+      "definition": "åklagare",
+      "exampleSentence": "En åklagare vill ha fängelse för personen.",
+      "hardness": -7803.0
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "גרביים",
-      "definition": "strumpor",
-      "exampleSentence": "Jag måste köpa nya varma strumpor till vintern."
+      "solution": "חמישים",
+      "definition": "femtio",
+      "exampleSentence": "Min farfar fyller femtio år i helgen.",
+      "hardness": -7778.0
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "סוס",
-      "definition": "häst",
-      "exampleSentence": "Den vita hästen springer på ängen."
+      "solution": "לוח",
+      "definition": "tavla",
+      "exampleSentence": "Läraren skriver nya ord på svarta tavlan.",
+      "hardness": -7312.0
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 6,
-      "solution": "ים",
-      "definition": "hav",
-      "exampleSentence": "Vi simmar i det blå havet på sommaren."
+      "solution": "רך",
+      "definition": "mjuk",
+      "exampleSentence": "Sängen har en skön och mjuk madrass.",
+      "hardness": -7819.0
     },
     {
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "לדוגמה",
-      "definition": "exempelvis",
-      "exampleSentence": "Vi kan träffas imorgon, exempelvis klockan tre."
+      "solution": "מתוחכם",
+      "definition": "fiffig",
+      "exampleSentence": "Det var en fiffig lösning på det svåra problemet.",
+      "hardness": -3333.0
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "מוסר",
-      "definition": "moral",
-      "exampleSentence": "Det är viktigt att ha en stark moral."
+      "solution": "לוחם",
+      "definition": "krigare",
+      "exampleSentence": "Den gamla legenden handlar om en tapper krigare.",
+      "hardness": -8907.0
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 5,
-      "solution": "ועוד",
-      "definition": "plus",
-      "exampleSentence": "Tre plus fyra är lika med sju."
+      "solution": "שווי",
+      "definition": "värde",
+      "exampleSentence": "Bilen har ett högt ekonomiskt värde i dag.",
+      "hardness": -8702.0
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 6,
-      "solution": "מרתף",
-      "definition": "källare",
-      "exampleSentence": "Vi förvarar gamla möbler i källaren."
+      "solution": "רקדן",
+      "definition": "dansare",
+      "exampleSentence": "Den unga dansare tränar varje dag.",
+      "hardness": -7173.0
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "דג",
-      "definition": "fisk",
-      "exampleSentence": "Vi åt stekt fisk till middag i går."
+      "solution": "פה",
+      "definition": "mun",
+      "exampleSentence": "Öppna din mun och säg något.",
+      "hardness": -9322.0
     },
     {
       "direction": "down-right",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "דעה",
-      "definition": "uppfattning",
-      "exampleSentence": "Min uppfattning är att vi måste börja tidigt."
+      "solution": "פשע",
+      "definition": "brottslighet",
+      "exampleSentence": "De vill minska brottslighet i staden.",
+      "hardness": -6406.0
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 1,
-      "solution": "עלה",
-      "definition": "blad",
-      "exampleSentence": "Ett grönt blad faller från trädet."
+      "solution": "שרת",
+      "definition": "server",
+      "exampleSentence": "Företagets server slutade fungera mitt på dagen.",
+      "hardness": -4094.0
     },
     {
       "direction": "right",
       "clue_row": 3,
       "clue_col": 3,
-      "solution": "בום",
-      "definition": "pang",
-      "exampleSentence": "Det hördes ett högt pang från gatan."
+      "solution": "ישר",
+      "definition": "rak",
+      "exampleSentence": "Vägen härifrån och hem är helt rak.",
+      "hardness": -7543.0
     },
     {
       "direction": "right",
       "clue_row": 4,
       "clue_col": 3,
-      "solution": "יער",
-      "definition": "skog",
-      "exampleSentence": "Vi promenerade i den gröna skogen."
+      "solution": "שוק",
+      "definition": "marknad",
+      "exampleSentence": "Vi köper färska grönsaker på marknad.",
+      "hardness": -6439.0
     },
     {
       "direction": "right",
       "clue_row": 5,
       "clue_col": 2,
-      "solution": "ציות",
-      "definition": "lydnad",
-      "exampleSentence": "Läraren förväntar sig god lydnad i klassrummet."
+      "solution": "ציוד",
+      "definition": "utrustning",
+      "exampleSentence": "Vi behöver ny utrustning för vår resa.",
+      "hardness": -8951.0
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "הר",
-      "definition": "berg",
-      "exampleSentence": "Att gå uppför det höga berget var svårt."
+      "solution": "תא",
+      "definition": "cell",
+      "exampleSentence": "Fången sitter i en liten cell.",
+      "hardness": -8765.0
     },
     {
       "direction": "up-right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "גל",
-      "definition": "våg",
-      "exampleSentence": "En stor våg slår mot stranden."
+      "solution": "הר",
+      "definition": "berg",
+      "exampleSentence": "Att gå uppför det höga berget var svårt.",
+      "hardness": -8716.0
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "מדף",
-      "definition": "hylla",
-      "exampleSentence": "Boken står på översta hyllan."
+      "solution": "מין",
+      "definition": "sort",
+      "exampleSentence": "Denna sort av djur lever bara i Afrika.",
+      "hardness": -8525.0
     }
   ]
 }
