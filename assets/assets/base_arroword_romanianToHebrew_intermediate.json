@@ -1,0 +1,178 @@
+{
+  "num_rows": 7,
+  "num_cols": 7,
+  "mask_id": "mask_7_7_5",
+  "starter_band": "intermediate",
+  "roadmap_level": 12,
+  "avg_hardness": -7354.78,
+  "comments": [
+    "Generated intermediate starter base arroword for romanianToHebrew",
+    "Total clues: 18",
+    "Mask: mask_7_7_5; band=intermediate; target_hardness=-7500. Hand-curate before shipping.",
+    "Avg hardness: -7354.78"
+  ],
+  "clues": [
+    {
+      "direction": "right-down",
+      "clue_row": 0,
+      "clue_col": 0,
+      "solution": "ליד",
+      "definition": "lângă",
+      "exampleSentence": "Casa noastră este chiar lângă parcul mare.",
+      "hardness": -8160.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 0,
+      "clue_col": 2,
+      "solution": "כוכב",
+      "definition": "stea",
+      "exampleSentence": "Pe cer strălucește o stea foarte luminoasă.",
+      "hardness": -6235.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 0,
+      "clue_col": 4,
+      "solution": "להשאיר",
+      "definition": "lăsa",
+      "exampleSentence": "Poți lăsa geanta grea chiar lângă ușă.",
+      "hardness": -7912.0
+    },
+    {
+      "direction": "left-down",
+      "clue_row": 0,
+      "clue_col": 4,
+      "solution": "שומ",
+      "definition": "niciun",
+      "exampleSentence": "Nu am niciun plan pentru acest sfârșit de săptămână.",
+      "hardness": -7900.0
+    },
+    {
+      "direction": "left-down",
+      "clue_row": 0,
+      "clue_col": 6,
+      "solution": "די",
+      "definition": "gata",
+      "exampleSentence": "Gata, acum trebuie să tăcem toți.",
+      "hardness": -9092.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 1,
+      "clue_col": 0,
+      "solution": "יכולימ",
+      "definition": "putem",
+      "exampleSentence": "Putem merge împreună la concert sâmbătă seara.",
+      "hardness": -9440.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 2,
+      "clue_col": 0,
+      "solution": "דומה",
+      "definition": "asemenea",
+      "exampleSentence": "Cele două tablouri sunt foarte asemenea.",
+      "hardness": -8248.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 5,
+      "solution": "לבוא",
+      "definition": "vină",
+      "exampleSentence": "Sper să vină și Maria la noi.",
+      "hardness": -7632.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 6,
+      "solution": "האלה",
+      "definition": "aceste",
+      "exampleSentence": "Citesc aceste cărți noi în fiecare seară.",
+      "hardness": -8820.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "על",
+      "definition": "asupra",
+      "exampleSentence": "Am discutat mult asupra acestui subiect important.",
+      "hardness": -7528.0
+    },
+    {
+      "direction": "down-right",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "עזב",
+      "definition": "plecat",
+      "exampleSentence": "El a plecat din oraș acum două zile.",
+      "hardness": -8856.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 1,
+      "solution": "זאת",
+      "definition": "asta-i",
+      "exampleSentence": "Asta-i cartea pe care o caut mereu.",
+      "hardness": -8192.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 3,
+      "clue_col": 3,
+      "solution": "שלה",
+      "definition": "sale",
+      "exampleSentence": "Maria își iubește foarte mult surorile sale.",
+      "hardness": -7279.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 4,
+      "clue_col": 3,
+      "solution": "אבא",
+      "definition": "tată",
+      "exampleSentence": "Fiecare tată este mândru de copilul său.",
+      "hardness": -8732.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 5,
+      "clue_col": 2,
+      "solution": "טיול",
+      "definition": "plimbare",
+      "exampleSentence": "Facem o plimbare scurtă prin parc diseară.",
+      "hardness": -4163.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 6,
+      "clue_col": 0,
+      "solution": "תא",
+      "definition": "celulă",
+      "exampleSentence": "Prizonierul a stat singur în celulă.",
+      "hardness": 3215.0
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 6,
+      "clue_col": 0,
+      "solution": "לא",
+      "definition": "n-a",
+      "exampleSentence": "El n-a venit încă acasă de la școală.",
+      "hardness": -8716.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 6,
+      "clue_col": 3,
+      "solution": "ראה",
+      "definition": "vedea",
+      "exampleSentence": "De la fereastră el vedea marea albastră.",
+      "hardness": -8696.0
+    }
+  ]
+}

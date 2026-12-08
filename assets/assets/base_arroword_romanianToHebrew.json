@@ -1,0 +1,124 @@
+{
+  "num_rows": 6,
+  "num_cols": 5,
+  "mask_id": "beginner_mask_0",
+  "starter_band": "beginner",
+  "roadmap_level": 1,
+  "avg_hardness": -8496.67,
+  "comments": [
+    "Generated beginner starter base arroword for romanianToHebrew",
+    "Total clues: 12",
+    "Mask: beginner_mask_0; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
+    "Avg hardness: -8496.67"
+  ],
+  "clues": [
+    {
+      "direction": "right-down",
+      "clue_row": 0,
+      "clue_col": 0,
+      "solution": "מי",
+      "definition": "cine",
+      "exampleSentence": "Cine a venit astăzi la școală devreme?",
+      "hardness": -9676.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 0,
+      "clue_col": 2,
+      "solution": "לחלופ",
+      "definition": "trece",
+      "exampleSentence": "Timpul poate trece foarte repede în vacanță.",
+      "hardness": -7359.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 0,
+      "clue_col": 4,
+      "solution": "מר",
+      "definition": "d-le",
+      "exampleSentence": "Vă mulțumesc foarte mult, d-le Popescu!",
+      "hardness": -8688.0
+    },
+    {
+      "direction": "left-down",
+      "clue_row": 0,
+      "clue_col": 4,
+      "solution": "מיד",
+      "definition": "imediat",
+      "exampleSentence": "Vin imediat acasă după ce termin munca.",
+      "hardness": -8840.0
+    },
+    {
+      "direction": "down-right",
+      "clue_row": 2,
+      "clue_col": 0,
+      "solution": "כלל",
+      "definition": "regulă",
+      "exampleSentence": "Aceasta este o regulă foarte importantă.",
+      "hardness": -9392.0
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 2,
+      "clue_col": 0,
+      "solution": "מילימ",
+      "definition": "cuvinte",
+      "exampleSentence": "Știu multe cuvinte noi în română.",
+      "hardness": -5823.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "לאנ",
+      "definition": "unde",
+      "exampleSentence": "Unde pleci așa devreme astăzi dimineață?",
+      "hardness": -9772.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 2,
+      "clue_col": 1,
+      "solution": "חדר",
+      "definition": "cameră",
+      "exampleSentence": "Această cameră are două ferestre mari.",
+      "hardness": -7307.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 3,
+      "solution": "כל",
+      "definition": "tot",
+      "exampleSentence": "Am citit tot capitolul din această carte.",
+      "hardness": -9732.0
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 4,
+      "solution": "לא",
+      "definition": "nu",
+      "exampleSentence": "Eu nu vreau să plec acum.",
+      "hardness": -9996.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 4,
+      "clue_col": 0,
+      "solution": "אוכל",
+      "definition": "mâncare",
+      "exampleSentence": "Această mâncare caldă are un gust bun.",
+      "hardness": -6931.0
+    },
+    {
+      "direction": "right",
+      "clue_row": 5,
+      "clue_col": 0,
+      "solution": "נפלא",
+      "definition": "minunat",
+      "exampleSentence": "Am petrecut un weekend minunat la munte.",
+      "hardness": -8444.0
+    }
+  ]
+}
