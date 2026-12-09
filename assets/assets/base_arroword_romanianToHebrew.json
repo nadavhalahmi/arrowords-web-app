@@ -25,7 +25,7 @@
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "לחלופ",
+      "solution": "לחלוף",
       "definition": "trece",
       "exampleSentence": "Timpul poate trece foarte repede în vacanță.",
       "hardness": -7359.0
@@ -61,7 +61,7 @@
       "direction": "up-right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "מילימ",
+      "solution": "מילים",
       "definition": "cuvinte",
       "exampleSentence": "Știu multe cuvinte noi în română.",
       "hardness": -5823.0
@@ -70,7 +70,7 @@
       "direction": "down",
       "clue_row": 2,
       "clue_col": 1,
-      "solution": "לאנ",
+      "solution": "לאן",
       "definition": "unde",
       "exampleSentence": "Unde pleci așa devreme astăzi dimineață?",
       "hardness": -9772.0

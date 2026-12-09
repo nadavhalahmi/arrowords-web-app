@@ -43,7 +43,7 @@
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "שומ",
+      "solution": "שום",
       "definition": "niciun",
       "exampleSentence": "Nu am niciun plan pentru acest sfârșit de săptămână.",
       "hardness": -7900.0
@@ -61,7 +61,7 @@
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "יכולימ",
+      "solution": "יכולים",
       "definition": "putem",
       "exampleSentence": "Putem merge împreună la concert sâmbătă seara.",
       "hardness": -9440.0

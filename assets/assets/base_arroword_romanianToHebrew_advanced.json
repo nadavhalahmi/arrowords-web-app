@@ -43,7 +43,7 @@
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "הימ",
+      "solution": "הים",
       "definition": "marea",
       "exampleSentence": "Vara mergem să înotăm în marea caldă.",
       "hardness": -4755.0
@@ -97,7 +97,7 @@
       "direction": "down",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "ככ",
+      "solution": "כך",
       "definition": "așa",
       "exampleSentence": "Nu trebuie să vorbești așa cu prietenii tăi.",
       "hardness": -7876.0
@@ -124,7 +124,7 @@
       "direction": "right",
       "clue_row": 3,
       "clue_col": 3,
-      "solution": "ישנ",
+      "solution": "ישן",
       "definition": "vechi",
       "exampleSentence": "Am găsit un ceas foarte vechi.",
       "hardness": -6963.0
