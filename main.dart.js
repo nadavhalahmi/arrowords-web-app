@@ -9918,8 +9918,8 @@ n0(a,b){var s=A.acD(),r=A.w(t.N,t.z)
 r.m(0,"action",a)
 r.m(0,"clientId",b)
 r.m(0,"version","1.7.0")
-r.m(0,"buildNumber","205")
-r.m(0,"gitHash","2b374cf")
+r.m(0,"buildNumber","206")
+r.m(0,"gitHash","fc65878")
 r.m(0,"buildTime","")
 r.m(0,"platform",A.aM().b+"_web")
 r.m(0,"timezoneOffsetMinutes",B.f.dj(new A.c3(Date.now(),0,!1).gaaO().a,6e7))
@@ -53867,7 +53867,7 @@ case 2:return A.n(o.at(-1),r)}})
 return A.p($async$m_,r)},
 aw(){var s,r,q,p=this,o=null
 p.aQ()
-A.a4("[BUILD] v1.7.0+205 (2b374cf) | Built: ")
+A.a4("[BUILD] v1.7.0+206 (fc65878) | Built: ")
 s=$.ap()
 p.f!==$&&A.aZ()
 p.f=new A.hv(B.h9,s)
@@ -64099,7 +64099,7 @@ o=A.b([new A.bK(0,B.a3,B.u.af(0.03),B.bQ,10)],p)
 n=A.T(16)
 m=A.a8(e,B.ZH,B.j,e,e,new A.a9(B.W.af(0.1),e,e,A.T(12),e,e,B.r),e,e,e,e,B.dk,e,e,e)
 i=A.x(j?"\u05d9\u05d5\u05de\u05e0\u05d9 \u05d0\u05d1\u05d7\u05d5\u05df":"Diagnostic Logs",e,e,e,e,e,e,e,B.dv,e,e,e,e)
-h=j?"\u05e6\u05e4\u05d9\u05d9\u05d4, \u05d4\u05e2\u05ea\u05e7\u05d4 \u05d0\u05d5 \u05e9\u05dc\u05d9\u05d7\u05ea \u05d9\u05d5\u05de\u05e0\u05d9 \u05d4\u05e4\u05e2\u05dc\u05d4 \u2022 v1.7.0+205 (2b374cf)":"View, copy, or send session logs \u2022 v1.7.0+205 (2b374cf)"
+h=j?"\u05e6\u05e4\u05d9\u05d9\u05d4, \u05d4\u05e2\u05ea\u05e7\u05d4 \u05d0\u05d5 \u05e9\u05dc\u05d9\u05d7\u05ea \u05d9\u05d5\u05de\u05e0\u05d9 \u05d4\u05e4\u05e2\u05dc\u05d4 \u2022 v1.7.0+206 (fc65878)":"View, copy, or send session logs \u2022 v1.7.0+206 (fc65878)"
 h=A.bc(A.al(A.b([i,B.bc,A.x(h,e,e,e,e,e,e,e,A.aD(e,e,B.a4,e,e,e,e,e,e,e,e,12,e,e,e,e,e,!0,e,e,e,e,e,e,e,e),e,e,e,e)],k),B.P,B.i,B.m,0,B.p),1)
 i=f.ch
 g=i?e:f.gazX()
@@ -64234,7 +64234,7 @@ if(r.r.length<10)k.push(A.cj(A.Fj(B.ZG,q,A.x(p?"\u05d4\u05d5\u05e1\u05e4\u05ea \
 return A.a8(q,A.al(k,B.P,B.i,B.m,0,B.p),B.j,q,q,new A.a9(B.h,q,n,o,m,q,B.r),q,q,q,q,B.bg,q,q,q)},
 Yc(a){var s,r=null
 A.a4("[SETTINGS] Tap: Copy logs to clipboard")
-A.wo(new A.oF(B.b.bg(a,"[BUILD]")?a:"[BUILD] v1.7.0+205 (2b374cf) | Built: \n"+a))
+A.wo(new A.oF(B.b.bg(a,"[BUILD]")?a:"[BUILD] v1.7.0+206 (fc65878) | Built: \n"+a))
 s=this.c
 s.toString
 s=A.YJ(s)
@@ -64371,8 +64371,8 @@ aAx(){var s,r,q,p,o=null
 A.a4("[SETTINGS] Tap: Open Diagnostic Logs dialog")
 s=this.gku()
 r=A.dC($.acp,!0,t.N)
-if(r.length===0)q="[BUILD] v1.7.0+205 (2b374cf) | Built: \nNo diagnostic logs recorded yet."
-else q=B.b.bg(B.c.ga0(r),"[BUILD]")?B.c.cd(r,"\n"):"[BUILD] v1.7.0+205 (2b374cf) | Built: \n"+B.c.cd(r,"\n")
+if(r.length===0)q="[BUILD] v1.7.0+206 (fc65878) | Built: \nNo diagnostic logs recorded yet."
+else q=B.b.bg(B.c.ga0(r),"[BUILD]")?B.c.cd(r,"\n"):"[BUILD] v1.7.0+206 (fc65878) | Built: \n"+B.c.cd(r,"\n")
 p=this.c
 p.toString
 A.fQ(o,o,!0,o,new A.aR1(this,s,q),p,o,!0,t.z)}}
