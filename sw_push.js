@@ -25,7 +25,8 @@ self.addEventListener('push', (event) => {
     icon: 'icons/Icon-192.png',
     badge: 'icons/Icon-192.png',
     data: {
-      url: data.url || '/'
+      url: data.url || '/',
+      type: data.type || null
     },
     tag: data.tag || 'arroword-notification',
     renotify: true
@@ -37,6 +38,7 @@ self.addEventListener('push', (event) => {
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
   const tag = event.notification.tag || 'web_push';
+  const targetType = event.notification.data?.type || null;
   let targetUrl = event.notification.data?.url || self.registration.scope;
   if (targetUrl === '/' || targetUrl === './') {
     targetUrl = self.registration.scope;
@@ -49,12 +51,18 @@ self.addEventListener('notificationclick', (event) => {
     const parsedUrl = new URL(targetUrl);
     parsedUrl.searchParams.set('from_notif', '1');
     parsedUrl.searchParams.set('notif_tag', tag);
+    if (targetType) {
+      parsedUrl.searchParams.set('notif_type', targetType);
+    }
     targetUrl = parsedUrl.href;
   } catch (e) {
     if (targetUrl.includes('?')) {
       targetUrl += `&from_notif=1&notif_tag=${encodeURIComponent(tag)}`;
     } else {
       targetUrl += `?from_notif=1&notif_tag=${encodeURIComponent(tag)}`;
+    }
+    if (targetType) {
+      targetUrl += `&notif_type=${encodeURIComponent(targetType)}`;
     }
   }
 
@@ -66,6 +74,7 @@ self.addEventListener('notificationclick', (event) => {
             client.postMessage({
               type: 'NOTIFICATION_CLICKED',
               tag: tag,
+              targetType: targetType,
               timestamp: new Date().toISOString()
             });
           } catch (e) {}
