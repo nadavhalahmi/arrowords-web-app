@@ -4,157 +4,157 @@
   "mask_id": "mask_7_7_5",
   "starter_band": "advanced",
   "roadmap_level": 3,
-  "avg_hardness": -4990.22,
+  "avg_hardness": -4999.28,
   "comments": [
     "Generated advanced starter base arroword for frenchToHebrew",
     "Total clues: 18",
     "Mask: mask_7_7_5; band=advanced; target_hardness=-5000. Hand-curate before shipping.",
-    "Avg hardness: -4990.22"
+    "Avg hardness: -4999.28"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "סמן",
-      "definition": "marqueur",
-      "exampleSentence": "Ce test médical utilise un marqueur très précis."
-    },
-    {
-      "direction": "down",
-      "clue_row": 0,
-      "clue_col": 2,
-      "solution": "נמהר",
-      "definition": "précipité",
-      "exampleSentence": "Son départ précipité a surpris tous ses amis."
-    },
-    {
-      "direction": "down",
-      "clue_row": 0,
-      "clue_col": 4,
-      "solution": "יציבות",
-      "definition": "stabilité",
-      "exampleSentence": "La stabilité de cette chaise est très douteuse."
-    },
-    {
-      "direction": "left-down",
-      "clue_row": 0,
-      "clue_col": 4,
-      "solution": "נגר",
-      "definition": "charpentier",
-      "exampleSentence": "Le charpentier travaille sur la structure du nouveau toit."
-    },
-    {
-      "direction": "left-down",
-      "clue_row": 0,
-      "clue_col": 6,
-      "solution": "זן",
-      "definition": "variété",
-      "exampleSentence": "Il existe une variété rare de cette fleur sauvage."
-    },
-    {
-      "direction": "right",
-      "clue_row": 1,
-      "clue_col": 0,
-      "solution": "מנגינה",
-      "definition": "mélodie",
-      "exampleSentence": "Cette belle mélodie me reste toujours dans la tête."
-    },
-    {
-      "direction": "right",
-      "clue_row": 2,
-      "clue_col": 0,
-      "solution": "נמרץ",
-      "definition": "énergique",
-      "exampleSentence": "Il montre un comportement très énergique au travail."
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 5,
-      "solution": "עצמו",
-      "definition": "soi",
-      "exampleSentence": "Il faut penser un peu à soi parfois."
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 6,
-      "solution": "דלעת",
-      "definition": "citrouille",
-      "exampleSentence": "Nous avons acheté une grosse citrouille orange."
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "צב",
-      "definition": "tortue",
-      "exampleSentence": "La petite tortue marche lentement sur le sentier vert."
-    },
-    {
-      "direction": "down-right",
-      "clue_row": 3,
-      "clue_col": 0,
-      "solution": "ציר",
-      "definition": "axe",
-      "exampleSentence": "La Terre tourne lentement sur son axe imaginaire."
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 1,
-      "solution": "יזם",
-      "definition": "entrepreneur",
-      "exampleSentence": "Cet entrepreneur travaille beaucoup pour développer son projet."
-    },
-    {
-      "direction": "right",
-      "clue_row": 3,
-      "clue_col": 3,
-      "solution": "יעד",
-      "definition": "destination",
-      "exampleSentence": "Paris est une destination très populaire en été."
-    },
-    {
-      "direction": "right",
-      "clue_row": 4,
-      "clue_col": 3,
       "solution": "בצל",
       "definition": "oignon",
       "exampleSentence": "Il faut couper un oignon pour la soupe."
     },
     {
+      "direction": "down",
+      "clue_row": 0,
+      "clue_col": 2,
+      "solution": "נבזי",
+      "definition": "infâme",
+      "exampleSentence": "Son comportement infâme a blessé tous ses amis."
+    },
+    {
+      "direction": "down",
+      "clue_row": 0,
+      "clue_col": 4,
+      "solution": "עריצות",
+      "definition": "tyrannie",
+      "exampleSentence": "Le peuple a lutté pour briser la tyrannie du roi."
+    },
+    {
+      "direction": "left-down",
+      "clue_row": 0,
+      "clue_col": 4,
+      "solution": "סיר",
+      "definition": "casserole",
+      "exampleSentence": "La casserole est sur le feu pour cuire les pâtes."
+    },
+    {
+      "direction": "left-down",
+      "clue_row": 0,
+      "clue_col": 6,
+      "solution": "צו",
+      "definition": "décret",
+      "exampleSentence": "Le président a signé un nouveau décret hier."
+    },
+    {
+      "direction": "right",
+      "clue_row": 1,
+      "clue_col": 0,
+      "solution": "צניעות",
+      "definition": "décence",
+      "exampleSentence": "Il faut avoir la décence de respecter les autres."
+    },
+    {
+      "direction": "right",
+      "clue_row": 2,
+      "clue_col": 0,
+      "solution": "לברר",
+      "definition": "clarifier",
+      "exampleSentence": "Le professeur va clarifier ce point difficile du cours."
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 5,
+      "solution": "רווק",
+      "definition": "célibataire",
+      "exampleSentence": "Mon frère est célibataire et il cherche un appartement."
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 6,
+      "solution": "קפדן",
+      "definition": "sévère",
+      "exampleSentence": "Le professeur est sévère mais juste avec les élèves."
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "רץ",
+      "definition": "coureur",
+      "exampleSentence": "Le coureur a gagné la course de marathon."
+    },
+    {
+      "direction": "down-right",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "ראי",
+      "definition": "miroir",
+      "exampleSentence": "Elle se regarde dans le miroir avant de sortir."
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 1,
+      "solution": "אגס",
+      "definition": "poire",
+      "exampleSentence": "J'aime manger une poire bien mûre au goûter."
+    },
+    {
+      "direction": "right",
+      "clue_row": 3,
+      "clue_col": 3,
+      "solution": "ירק",
+      "definition": "légume",
+      "exampleSentence": "La carotte est un légume très bon pour la santé."
+    },
+    {
+      "direction": "right",
+      "clue_row": 4,
+      "clue_col": 3,
+      "solution": "צוף",
+      "definition": "nectar",
+      "exampleSentence": "L'abeille récolte le doux nectar des fleurs sauvages."
+    },
+    {
       "direction": "right",
       "clue_row": 5,
       "clue_col": 2,
-      "solution": "שומע",
-      "definition": "auditeur",
-      "exampleSentence": "Chaque auditeur écoute attentivement le cours."
+      "solution": "נווד",
+      "definition": "vagabond",
+      "exampleSentence": "Le vagabond voyage de ville en ville sans maison."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "מר",
-      "definition": "amer",
-      "exampleSentence": "Ce chocolat noir est un peu trop amer à mon goût."
+      "solution": "סל",
+      "definition": "corbeille",
+      "exampleSentence": "J'ai jeté les vieux papiers dans la corbeille."
     },
     {
       "direction": "up-right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "בז",
-      "definition": "faucon",
-      "exampleSentence": "Le faucon vole très haut dans le ciel bleu."
+      "solution": "צג",
+      "definition": "moniteur",
+      "exampleSentence": "Je regarde les images sur mon moniteur d'ordinateur."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "תות",
-      "definition": "fraise",
-      "exampleSentence": "J'aime manger une fraise bien rouge et sucrée."
+      "solution": "תקן",
+      "definition": "norme",
+      "exampleSentence": "Cette machine respecte toutes les normes de sécurité."
     }
   ]
 }

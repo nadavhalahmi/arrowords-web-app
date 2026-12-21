@@ -1,124 +1,160 @@
 {
-  "num_rows": 6,
-  "num_cols": 5,
-  "mask_id": "beginner_mask_0",
+  "num_rows": 7,
+  "num_cols": 7,
+  "mask_id": "mask_7_7_5",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -9868.08,
+  "avg_hardness": -9685.61,
   "comments": [
     "Generated beginner starter base arroword for frenchToHebrew",
-    "Total clues: 12",
-    "Mask: beginner_mask_0; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -9868.08"
+    "Total clues: 18",
+    "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
+    "Avg hardness: -9685.61"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "פה",
-      "definition": "ici",
-      "exampleSentence": "J'habite ici depuis trois ans déjà.",
-      "hardness": -9974.0
+      "solution": "הנה",
+      "definition": "voilà",
+      "exampleSentence": "Voilà votre commande de livres pour la rentrée."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "שלושה",
-      "definition": "trois",
-      "exampleSentence": "Trois chats dorment sur le canapé du salon.",
-      "hardness": -9907.0
+      "solution": "ובכן",
+      "definition": "alors",
+      "exampleSentence": "Alors, tu as aimé le film d'hier ?"
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "בן",
-      "definition": "fils",
-      "exampleSentence": "Son fils unique étudie la médecine à l'université.",
-      "hardness": -9909.0
+      "solution": "מלוכלך",
+      "definition": "sale",
+      "exampleSentence": "Ses chaussures sont très sale après la pluie."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "איך",
-      "definition": "comment",
-      "exampleSentence": "Comment vas-tu ce matin ?",
-      "hardness": -9965.0
+      "solution": "ורד",
+      "definition": "rose",
+      "exampleSentence": "Le jardinier a planté un beau rosier avec une rose rouge."
     },
     {
-      "direction": "down-right",
-      "clue_row": 2,
+      "direction": "left-down",
+      "clue_row": 0,
+      "clue_col": 6,
+      "solution": "כל",
+      "definition": "tout",
+      "exampleSentence": "Il mange tout le gâteau au chocolat."
+    },
+    {
+      "direction": "right",
+      "clue_row": 1,
       "clue_col": 0,
-      "solution": "כמו",
-      "definition": "comme",
-      "exampleSentence": "Elle chante comme un petit oiseau.",
-      "hardness": -9975.0
-    },
-    {
-      "direction": "up-right",
-      "clue_row": 2,
-      "clue_col": 0,
-      "solution": "להשיב",
-      "definition": "répondre",
-      "exampleSentence": "Je dois répondre à ce message important.",
-      "hardness": -9544.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 1,
-      "solution": "מלא",
-      "definition": "plein",
-      "exampleSentence": "Le verre d'eau est bien plein.",
-      "hardness": -9810.0
+      "solution": "נורמלי",
+      "definition": "normal",
+      "exampleSentence": "Il est tout à fait normal d'avoir peur parfois."
     },
     {
       "direction": "right",
       "clue_row": 2,
-      "clue_col": 1,
-      "solution": "לכן",
-      "definition": "donc",
-      "exampleSentence": "Il est fatigué, donc il va se coucher.",
-      "hardness": -9947.0
+      "clue_col": 0,
+      "solution": "הבדל",
+      "definition": "différence",
+      "exampleSentence": "Il y a une grande différence entre ces deux couleurs."
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 5,
+      "solution": "לבוא",
+      "definition": "venir",
+      "exampleSentence": "Tu veux venir chez moi ce soir ?"
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 6,
+      "solution": "ארנב",
+      "definition": "lapin",
+      "exampleSentence": "Le petit lapin mange une carotte dans le jardin."
     },
     {
       "direction": "down",
       "clue_row": 3,
-      "clue_col": 3,
-      "solution": "לב",
-      "definition": "coeur",
-      "exampleSentence": "Elle a un grand coeur et aide tout le monde.",
-      "hardness": -9764.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 4,
+      "clue_col": 0,
       "solution": "מה",
       "definition": "quoi",
-      "exampleSentence": "De quoi parlez-vous avec autant d'intérêt ?",
-      "hardness": -9976.0
+      "exampleSentence": "De quoi parlez-vous avec autant d'intérêt ?"
+    },
+    {
+      "direction": "down-right",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "מין",
+      "definition": "sorte",
+      "exampleSentence": "Je n'aime pas cette sorte de comportement."
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 1,
+      "solution": "ירח",
+      "definition": "lune",
+      "exampleSentence": "La lune brille magnifiquement dans le ciel nocturne."
+    },
+    {
+      "direction": "right",
+      "clue_row": 3,
+      "clue_col": 3,
+      "solution": "ולא",
+      "definition": "ni",
+      "exampleSentence": "Il ne mange ni viande ni poisson le vendredi."
     },
     {
       "direction": "right",
       "clue_row": 4,
-      "clue_col": 0,
-      "solution": "לשלם",
-      "definition": "payer",
-      "exampleSentence": "Je dois payer le repas de ce soir.",
-      "hardness": -9765.0
+      "clue_col": 3,
+      "solution": "כבר",
+      "definition": "déjà",
+      "exampleSentence": "Le train est déjà parti quand nous sommes arrivés."
     },
     {
       "direction": "right",
       "clue_row": 5,
+      "clue_col": 2,
+      "solution": "מלון",
+      "definition": "hôtel",
+      "exampleSentence": "Nous passons la nuit dans un hôtel confortable."
+    },
+    {
+      "direction": "right",
+      "clue_row": 6,
       "clue_col": 0,
-      "solution": "אהבה",
-      "definition": "amour",
-      "exampleSentence": "L'amour est la chose la plus importante au monde.",
-      "hardness": -9881.0
+      "solution": "חם",
+      "definition": "chaud",
+      "exampleSentence": "Le café est très chaud ce matin."
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 6,
+      "clue_col": 0,
+      "solution": "הר",
+      "definition": "montagne",
+      "exampleSentence": "Il y a de la neige sur la montagne."
+    },
+    {
+      "direction": "right",
+      "clue_row": 6,
+      "clue_col": 3,
+      "solution": "כאב",
+      "definition": "mal",
+      "exampleSentence": "J'ai mal à la tête après cette longue journée."
     }
   ]
 }

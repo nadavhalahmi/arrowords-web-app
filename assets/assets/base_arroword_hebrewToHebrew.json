@@ -2,163 +2,157 @@
   "num_rows": 7,
   "num_cols": 7,
   "mask_id": "mask_7_7_5",
-  "starter_band": "advanced",
-  "roadmap_level": 3,
-  "avg_hardness": -2711.56,
+  "starter_band": "beginner",
+  "roadmap_level": 1,
   "comments": [
-    "Psychometric Hebrew verbal starter. Synonym, definition, secondary sense, or idiom. Not a vocabulary lesson.",
-    "Generated advanced starter base arroword for hebrewToHebrew",
+    "Generated clean beginner starter base arroword for hebrewToHebrew",
     "Total clues: 18",
-    "Mask: mask_7_7_5; band=advanced; target_hardness=-5000. Hand-curate before shipping.",
-    "Avg hardness: -2711.56"
+    "Mask: mask_7_7_5; curated for easiest beginner vocabulary."
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "ועד",
-      "definition": "קבוצת נבחרים",
-      "exampleSentence": "ועד העובדים הכריז על שביתה כללית במשק."
+      "solution": "נתן",
+      "definition": "העניק",
+      "exampleSentence": "המורה נתן לכל תלמיד ציון לשבח."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "לאות",
-      "definition": "עייפות",
-      "exampleSentence": "העבודה הקשה גרמה להם תחושת לאות רבה.",
-      "hardness": 0.0
+      "solution": "אייר",
+      "definition": "חודש עברי (אביב)",
+      "exampleSentence": "בחודש אייר מזג האוויר נעים ונוח לטיולים."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "מהדרין",
-      "definition": "מקפידים ביותר",
-      "exampleSentence": "המהדרין במצווה זו מקפידים על כל פרט קטן."
+      "solution": "לחם חוק",
+      "definition": "הרגל קבוע",
+      "exampleSentence": "קריאת העיתון בבוקר היא לחם חוק עבורו."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "אוב",
-      "definition": "כישוף",
-      "exampleSentence": "המכשפה הואשמה בעריכת טקסי אוב אסורים."
+      "solution": "ליד",
+      "definition": "סמוך",
+      "exampleSentence": "הוא גר בבית קטן ליד הים."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 6,
-      "solution": "עי",
-      "definition": "תל חרבות",
-      "exampleSentence": "העיר העתיקה הפכה לעי חרבות לאחר המלחמה."
+      "solution": "כן",
+      "definition": "מעמד",
+      "exampleSentence": "המיקרופון הוצב על כן גבוה במרכז הבמה."
     },
     {
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "עלומים",
-      "definition": "נעורים",
-      "exampleSentence": "ימי עלומים שבים אליו מדי פעם בזיכרונותיו המתוקים."
+      "solution": "תאילנד",
+      "definition": "מדינה באסיה",
+      "exampleSentence": "רבים מהישראלים בוחרים לטייל בחופשות בתאילנד."
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "דאבה",
-      "definition": "צער",
-      "exampleSentence": "דאבה רבה אופפה את הקהילה עם הישמע הבשורה המרה על האסון."
+      "solution": "נידח",
+      "definition": "מרוחק",
+      "exampleSentence": "הם יצאו לטיול ארוך בכפר נידח במרומי ההרים."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 5,
-      "solution": "יהרה",
-      "definition": "גאווה",
-      "exampleSentence": "הצלחתה סיחררה אותה והיא התמלאה יהרה."
+      "solution": "יופי",
+      "definition": "חן, נוי, הדר",
+      "exampleSentence": "היא התפעלה מהיופי המרהיב של השקיעה בים."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 6,
-      "solution": "שטנה",
-      "definition": "שנאה עזה",
-      "exampleSentence": "המלחמה הארוכה הותירה אחריה שטנה עמוקה בין העמים."
+      "solution": "מגרש",
+      "definition": "שטח אדמה",
+      "exampleSentence": "הילדים שיחקו כדורגל בתוך מגרש שכונתי."
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "עג",
-      "definition": "יצר מעגל",
-      "exampleSentence": "החברים עגו מעגל גדול סביב המדורה הבוערת בלילה."
+      "solution": "חם",
+      "definition": "בעל טמפרטורה גבוהה",
+      "exampleSentence": "האוויר היה חם מאוד ביום הקיץ."
     },
     {
       "direction": "down-right",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "עשת",
-      "definition": "גוש מתכת",
-      "exampleSentence": "הצורף המיס עשת ברזל כדי ליצור כלי עבודה."
+      "solution": "חדר",
+      "definition": "חלל בבית",
+      "exampleSentence": "הוא סידר את החדר שלו לפני בוא האורחים."
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 1,
-      "solution": "שלח",
-      "definition": "חרב קצרה",
-      "exampleSentence": "הלוחם העתיק שלף את השלח שלו מן התער.",
-      "hardness": -6000.0
+      "solution": "דהה",
+      "definition": "נחלש צבעו",
+      "exampleSentence": "הצבע של החולצה דהה לאחר כביסות רבות."
     },
     {
       "direction": "right",
       "clue_row": 3,
       "clue_col": 3,
-      "solution": "דיש",
-      "definition": "דריכת שיבולים",
-      "exampleSentence": "החקלאים השתמשו במקלות לצורך דיש התבואה בשדה."
+      "solution": "מים",
+      "definition": "נוזל החיים",
+      "exampleSentence": "חשוב לשתות הרבה מים ביום חם."
     },
     {
       "direction": "right",
       "clue_row": 4,
       "clue_col": 3,
-      "solution": "רהט",
-      "definition": "שוקת בהמות",
-      "exampleSentence": "הפרות מיהרו לשתות מים מתוך הרהט החדש ברפת."
+      "solution": "חוג",
+      "definition": "היקף",
+      "exampleSentence": "חוג הפעילות של החברה מתרחב משנה לשנה."
     },
     {
       "direction": "right",
       "clue_row": 5,
       "clue_col": 2,
-      "solution": "טירן",
-      "definition": "שליט אכזר",
-      "exampleSentence": "העם התקומם כנגד הטירן שדיכא אותם."
+      "solution": "עופר",
+      "definition": "אייל צעיר",
+      "exampleSentence": "עופר רך שכב בשקט בין השיחים ביער."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "חת",
-      "definition": "פחד",
-      "exampleSentence": "היא התמודדה עם האתגר ללא שום חת בליבה."
+      "solution": "הר",
+      "definition": "גבעה גבוהה מאוד",
+      "exampleSentence": "הטיפוס אל פסגת ההר ארך שעות רבות."
     },
     {
       "direction": "up-right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "גל",
-      "definition": "ערימה",
-      "exampleSentence": "הפועלים ערמו את האבנים לגל גדול בשולי הדרך.",
-      "hardness": -9623.0
+      "solution": "מה",
+      "definition": "מילת שאלה",
+      "exampleSentence": "שאלתי אותו מה הוא רוצה לאכול לארוחת ערב."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "נהה",
-      "definition": "נמשך אחרי",
-      "exampleSentence": "הציבור נהה אחרי המנהיג הכריזמטי."
+      "solution": "קיש",
+      "definition": "מאפה מלוח",
+      "exampleSentence": "הכנתי קיש פטריות טעים לארוחת הערב."
     }
   ]
 }

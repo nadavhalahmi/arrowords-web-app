@@ -1,124 +1,160 @@
 {
-  "num_rows": 6,
-  "num_cols": 5,
-  "mask_id": "beginner_mask_0",
+  "num_rows": 7,
+  "num_cols": 7,
+  "mask_id": "mask_7_7_5",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -8206.17,
+  "avg_hardness": -8792.61,
   "comments": [
     "Generated beginner starter base arroword for arabicToHebrew",
-    "Total clues: 12",
-    "Mask: beginner_mask_0; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -8206.17"
+    "Total clues: 18",
+    "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
+    "Avg hardness: -8792.61"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "יש",
-      "definition": "يُوجَدْ",
-      "exampleSentence": "يُوجَدُ الْكَثِيرُ مِنَ الْمَاءِ فِي الْكُوبْ",
-      "hardness": -9706.0
+      "solution": "זהב",
+      "definition": "ذَهَبْ",
+      "exampleSentence": "هَذَا الْخَاتَمُ مَصْنُوعٌ مِنَ الذَّهَبِ"
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "ואילו",
-      "definition": "أَمَّا",
-      "exampleSentence": "أَمَّا أَنَا فَأُفَضِّلُ الْقَهْوَةَ أَمَّا هُوَ فَيُفَضِّلُ الشَّايْ",
-      "hardness": -7690.0
+      "solution": "מתחת",
+      "definition": "تَحْتْ",
+      "exampleSentence": "الْقِطَّةُ تَجْلِسُ تَحْتَ الطَّاوِلَةِ الْخَشَبِيَّة"
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "עם",
-      "definition": "مَعْ",
-      "exampleSentence": "أَنَا أَذْهَبُ إِلَى السُّوقِ مَعَ أُمِّي",
-      "hardness": -9940.0
+      "solution": "הכלבים",
+      "definition": "الْكِلَابْ",
+      "exampleSentence": "تُحِبُّ الْكِلَابُ اللَّعِبَ فِي الْحَدِيقَةِ الْعَامَّة"
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "נגד",
-      "definition": "ضِدْ",
-      "exampleSentence": "نَحْنُ ضِدَّ الْعُنْفِ وَنُحِبُّ السَّلَامَ دَائِمًا",
-      "hardness": -8672.0
+      "solution": "לנו",
+      "definition": "لَنَا",
+      "exampleSentence": "هَذَا الْبَيْتُ الْكَبِيرُ مِلْكٌ لَنَا جَمِيعًا"
     },
     {
-      "direction": "down-right",
-      "clue_row": 2,
+      "direction": "left-down",
+      "clue_row": 0,
+      "clue_col": 6,
+      "solution": "די",
+      "definition": "كَفَى",
+      "exampleSentence": "كَفَى كَلَامًا، حَانَ وَقْتُ الْعَمَلِ الْآنْ"
+    },
+    {
+      "direction": "right",
+      "clue_row": 1,
       "clue_col": 0,
-      "solution": "בלי",
-      "definition": "بِدُونْ",
-      "exampleSentence": "لا أشرب القهوة بِدُون حليب",
-      "hardness": -9502.0
-    },
-    {
-      "direction": "up-right",
-      "clue_row": 2,
-      "clue_col": 0,
-      "solution": "משוגע",
-      "definition": "مَجْنُونْ",
-      "exampleSentence": "لَا تُصَدِّقْ هَذَا كَلَامٌ مَجْنُونْ.",
-      "hardness": -8604.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 1,
-      "solution": "לחץ",
-      "definition": "ضَغْطْ",
-      "exampleSentence": "يُمْكِنُكَ ضَغْطْ الزِّرِّ لِفَتْحِ الْبَاب",
-      "hardness": -5596.0
+      "solution": "המנהיג",
+      "definition": "الْقَائِدْ",
+      "exampleSentence": "الْقَائِدُ يَتَحَدَّثُ إِلَى شَعْبِهِ بِكُلِّ ثِقَةٍ وَشَجَاعَة"
     },
     {
       "direction": "right",
       "clue_row": 2,
-      "clue_col": 1,
-      "solution": "אדם",
-      "definition": "شخص",
-      "exampleSentence": "أنت شخص طيب جداً.",
-      "hardness": -9430.0
+      "clue_col": 0,
+      "solution": "בתוך",
+      "definition": "دَاخِلْ",
+      "exampleSentence": "وَضَعْتُ الطَّعَامَ دَاخِلَ الثَّلَّاجَةِ الْكَبِيرَهْ"
     },
     {
       "direction": "down",
+      "clue_row": 2,
+      "clue_col": 5,
+      "solution": "מילה",
+      "definition": "كَلِمَة",
+      "exampleSentence": "كَتَبْتُ كَلِمَةً وَاحِدَةً فِي دَفْتَرِ الْمُلَاحَظَاتْ"
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 6,
+      "solution": "הנהר",
+      "definition": "النَّهْرْ",
+      "exampleSentence": "يَجْرِي النَّهْرُ بِبُطْءٍ عَبْرَ وَسَطِ الْمَدِينَة"
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "מי",
+      "definition": "مَنْ",
+      "exampleSentence": "مَنْ هُوَ الشَّخْصُ الَّذِي يَتَحَدَّثُ هُنَاكْ"
+    },
+    {
+      "direction": "down-right",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "מאת",
+      "definition": "مِنْ",
+      "exampleSentence": "هَذِهِ الرِّسَالَةُ مِنْ صَدِيقِي الْقَدِيمْ"
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 1,
+      "solution": "אשר",
+      "definition": "الَّذِي",
+      "exampleSentence": "هَذَا هُوَ الرَّجُلُ الَّذِي سَاعَدَنِي أَمْسْ"
+    },
+    {
+      "direction": "right",
       "clue_row": 3,
       "clue_col": 3,
-      "solution": "קר",
-      "definition": "بَارِدْ",
-      "exampleSentence": "الْجَوُّ بَارِدٌ جِدًّا فِي فَصْلِ الشِّتَاءْ",
-      "hardness": -6040.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 4,
-      "solution": "מה",
-      "definition": "مَا",
-      "exampleSentence": "مَا اسْمُكَ يَا أَخِي الصَّغِيرْ",
-      "hardness": -9988.0
+      "solution": "למה",
+      "definition": "لِمَاذَا",
+      "exampleSentence": "لِمَاذَا تَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ الْيَوْمْ"
     },
     {
       "direction": "right",
       "clue_row": 4,
-      "clue_col": 0,
-      "solution": "חלקם",
-      "definition": "بَعْضُهُمْ",
-      "exampleSentence": "بَعْضُهُمْ ذَهَبَ إِلَى الْمَدْرَسَةِ وَالْآخَرُ لِلْمَنْزِلْ",
-      "hardness": -6760.0
+      "clue_col": 3,
+      "solution": "בין",
+      "definition": "بَيْنْ",
+      "exampleSentence": "يَجْلِسُ الطَّالِبُ بَيْنَ صَدِيقِهِ وَمُعَلِّمِهْ"
     },
     {
       "direction": "right",
       "clue_row": 5,
+      "clue_col": 2,
+      "solution": "לילה",
+      "definition": "لَيْلَة",
+      "exampleSentence": "قَضَيْنَا لَيْلَةَ جَمِيلَةً تَحْتَ ضَوْءِ الْقَمَرْ"
+    },
+    {
+      "direction": "right",
+      "clue_row": 6,
       "clue_col": 0,
-      "solution": "צורה",
-      "definition": "شَكْلْ",
-      "exampleSentence": "هَذَا الصُّنْدُوقُ لَهُ شَكْلٌ مُرَبَّعْ",
-      "hardness": -6546.0
+      "solution": "רק",
+      "definition": "فَقَطْ",
+      "exampleSentence": "لَدَيَّ قَلَمٌ وَاحِدٌ فَقَطْ فِي حَقِيبَتِي"
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 6,
+      "clue_col": 0,
+      "solution": "יש",
+      "definition": "يُوجَدْ",
+      "exampleSentence": "يُوجَدُ الْكَثِيرُ مِنَ الْمَاءِ فِي الْكُوبْ"
+    },
+    {
+      "direction": "right",
+      "clue_row": 6,
+      "clue_col": 3,
+      "solution": "מהר",
+      "definition": "بِسُرْعَة",
+      "exampleSentence": "يَجِبُ أَنْ نَذْهَبَ بِسُرْعَةٍ إِلَى المَدْرَسَة"
     }
   ]
 }

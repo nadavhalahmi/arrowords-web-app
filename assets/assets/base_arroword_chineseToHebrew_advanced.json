@@ -4,157 +4,157 @@
   "mask_id": "mask_7_7_5",
   "starter_band": "advanced",
   "roadmap_level": 3,
-  "avg_hardness": -5000.11,
+  "avg_hardness": -5000.0,
   "comments": [
     "Generated advanced starter base arroword for chineseToHebrew",
     "Total clues: 18",
     "Mask: mask_7_7_5; band=advanced; target_hardness=-5000. Hand-curate before shipping.",
-    "Avg hardness: -5000.11"
+    "Avg hardness: -5000.00"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "שלם",
-      "definition": "完整",
-      "exampleSentence": "这是完整的一本书。"
+      "solution": "אמא",
+      "definition": "母亲",
+      "exampleSentence": "母亲给了我很多爱。"
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "הורה",
-      "definition": "家长",
-      "exampleSentence": "老师明天要开全体家长会。"
+      "solution": "לריב",
+      "definition": "吵架",
+      "exampleSentence": "他们因为小事吵架。"
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "להפעיל",
-      "definition": "发动",
-      "exampleSentence": "他发动了机器来完成工作。"
+      "solution": "כישרון",
+      "definition": "人才",
+      "exampleSentence": "他是公司的人才。"
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "חצר",
-      "definition": "院",
-      "exampleSentence": "他家的院子非常大。"
+      "solution": "חוץ",
+      "definition": "外面",
+      "exampleSentence": "房子外面有花园。"
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 6,
-      "solution": "די",
-      "definition": "够",
-      "exampleSentence": "这些苹果我们三个人吃够了。"
+      "solution": "כל",
+      "definition": "各",
+      "exampleSentence": "各人有各人的想法。"
     },
     {
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "להצליח",
-      "definition": "成功",
-      "exampleSentence": "他终于成功了。"
+      "solution": "מלוכלך",
+      "definition": "脏",
+      "exampleSentence": "你的鞋子怎么这么脏？"
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "מורה",
-      "definition": "教师",
-      "exampleSentence": "这位教师在学校教中文。"
+      "solution": "ארצי",
+      "definition": "全国",
+      "exampleSentence": "全国各地都在庆祝节日。"
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 5,
-      "solution": "רבים",
-      "definition": "众多",
-      "exampleSentence": "这里有众多的名胜古迹。"
+      "solution": "לילה",
+      "definition": "夜",
+      "exampleSentence": "美丽的夜空有很多星星。"
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 6,
-      "solution": "הרבה",
-      "definition": "不少",
-      "exampleSentence": "公园里有不少美丽的花。"
+      "solution": "מחבר",
+      "definition": "作者",
+      "exampleSentence": "这本书的作者很有名。"
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "רק",
-      "definition": "仅",
-      "exampleSentence": "这里仅有三个人。"
+      "solution": "כד",
+      "definition": "瓶",
+      "exampleSentence": "桌子上放着一瓶矿泉水。"
     },
     {
       "direction": "down-right",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "רמה",
-      "definition": "水平",
-      "exampleSentence": "他的中文口语水平提高很快。"
+      "solution": "כאב",
+      "definition": "痛",
+      "exampleSentence": "我的头很痛。"
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 1,
-      "solution": "מלא",
-      "definition": "满",
-      "exampleSentence": "她高兴得脸上满是笑容。"
+      "solution": "אגף",
+      "definition": "部门",
+      "exampleSentence": "这是公司的部门。"
     },
     {
       "direction": "right",
       "clue_row": 3,
       "clue_col": 3,
-      "solution": "פרה",
-      "definition": "牛",
-      "exampleSentence": "田里有几头牛。"
+      "solution": "שלם",
+      "definition": "全",
+      "exampleSentence": "全家人一起快乐地吃晚饭。"
     },
     {
       "direction": "right",
       "clue_row": 4,
       "clue_col": 3,
-      "solution": "עבר",
-      "definition": "过去",
-      "exampleSentence": "我们要向前看，不要总想着过去。"
+      "solution": "ריח",
+      "definition": "味道",
+      "exampleSentence": "这个苹果的味道很甜。"
     },
     {
       "direction": "right",
       "clue_row": 5,
       "clue_col": 2,
-      "solution": "חייב",
-      "definition": "必须",
-      "exampleSentence": "我们过马路必须看红绿灯。"
+      "solution": "קולב",
+      "definition": "衣架",
+      "exampleSentence": "请把衣服挂在衣架上。"
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "או",
-      "definition": "或",
-      "exampleSentence": "你可以喝茶或喝咖啡。"
+      "solution": "פה",
+      "definition": "嘴",
+      "exampleSentence": "小妹妹笑得合不拢嘴。"
     },
     {
       "direction": "up-right",
       "clue_row": 6,
       "clue_col": 0,
-      "solution": "קל",
-      "definition": "轻",
-      "exampleSentence": "这个箱子很轻，我一个人拿。"
+      "solution": "דג",
+      "definition": "鱼",
+      "exampleSentence": "河里有很多游来游去的鱼。"
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "למה",
-      "definition": "干吗",
-      "exampleSentence": "你干吗这么着急出门？"
+      "solution": "נהר",
+      "definition": "河",
+      "exampleSentence": "夏天很多人在清澈的河里游泳。"
     }
   ]
 }

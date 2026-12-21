@@ -1,124 +1,160 @@
 {
-  "num_rows": 6,
-  "num_cols": 5,
-  "mask_id": "beginner_mask_0",
+  "num_rows": 7,
+  "num_cols": 7,
+  "mask_id": "mask_7_7_5",
   "starter_band": "beginner",
   "roadmap_level": 1,
-  "avg_hardness": -9324.08,
+  "avg_hardness": -8932.83,
   "comments": [
     "Generated beginner starter base arroword for spanishToHebrew",
-    "Total clues: 12",
-    "Mask: beginner_mask_0; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
-    "Avg hardness: -9324.08"
+    "Total clues: 18",
+    "Mask: mask_7_7_5; band=beginner; target_hardness=-10000. Hand-curate before shipping.",
+    "Avg hardness: -8932.83"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "כל",
-      "definition": "todo",
-      "exampleSentence": "Todo niño merece ir a la escuela.",
-      "hardness": -9928.0
+      "solution": "ללא",
+      "definition": "sin",
+      "exampleSentence": "Vivimos felices y sin ninguna preocupación."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "דברים",
-      "definition": "cosas",
-      "exampleSentence": "Compramos muchas cosas ricas en el mercado.",
-      "hardness": -9759.0
+      "solution": "היכן",
+      "definition": "dónde",
+      "exampleSentence": "¿Dónde viven tus abuelos este año?"
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "מי",
-      "definition": "quién",
-      "exampleSentence": "¿Quién ha venido a la puerta?",
-      "hardness": -9821.0
+      "solution": "מכתבים",
+      "definition": "cartas",
+      "exampleSentence": "Recibí cartas bonitas de mis amigos."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "גיל",
-      "definition": "edad",
-      "exampleSentence": "No quiero decir mi edad exacta hoy.",
-      "hardness": -8542.0
+      "solution": "זאת",
+      "definition": "esto",
+      "exampleSentence": "Esto es todo lo que tengo hoy."
     },
     {
-      "direction": "down-right",
-      "clue_row": 2,
+      "direction": "left-down",
+      "clue_row": 0,
+      "clue_col": 6,
+      "solution": "מי",
+      "definition": "quién",
+      "exampleSentence": "¿Quién ha venido a la puerta?"
+    },
+    {
+      "direction": "right",
+      "clue_row": 1,
       "clue_col": 0,
-      "solution": "עיר",
-      "definition": "ciudad",
-      "exampleSentence": "Madrid es una ciudad grande.",
-      "hardness": -9335.0
-    },
-    {
-      "direction": "up-right",
-      "clue_row": 2,
-      "clue_col": 0,
-      "solution": "ילדים",
-      "definition": "chicos",
-      "exampleSentence": "Los chicos juegan al fútbol en el parque.",
-      "hardness": -9486.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 2,
-      "clue_col": 1,
-      "solution": "יחד",
-      "definition": "juntos",
-      "exampleSentence": "Vivimos juntos en una casa muy bonita.",
-      "hardness": -9347.0
+      "solution": "להאמין",
+      "definition": "creer",
+      "exampleSentence": "Puedo creer en tus buenas intenciones."
     },
     {
       "direction": "right",
       "clue_row": 2,
-      "clue_col": 1,
-      "solution": "בלי",
-      "definition": "sin",
-      "exampleSentence": "Quiero tomar el café sin azúcar.",
-      "hardness": -9777.0
+      "clue_col": 0,
+      "solution": "איתך",
+      "definition": "contigo",
+      "exampleSentence": "Me gusta mucho pasar mi tiempo libre contigo."
     },
     {
       "direction": "down",
+      "clue_row": 2,
+      "clue_col": 5,
+      "solution": "שישי",
+      "definition": "viernes",
+      "exampleSentence": "El próximo viernes salimos de vacaciones con amigos."
+    },
+    {
+      "direction": "down",
+      "clue_row": 2,
+      "clue_col": 6,
+      "solution": "עתיד",
+      "definition": "futuro",
+      "exampleSentence": "El futuro pertenece a los jóvenes estudiantes."
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "לב",
+      "definition": "corazón",
+      "exampleSentence": "Siento un gran amor en mi corazón."
+    },
+    {
+      "direction": "down-right",
+      "clue_row": 3,
+      "clue_col": 0,
+      "solution": "לאן",
+      "definition": "adónde",
+      "exampleSentence": "¿Adónde vas con tanta prisa hoy?"
+    },
+    {
+      "direction": "down",
+      "clue_row": 3,
+      "clue_col": 1,
+      "solution": "אתם",
+      "definition": "ustedes",
+      "exampleSentence": "Ustedes hablan español muy bien."
+    },
+    {
+      "direction": "right",
       "clue_row": 3,
       "clue_col": 3,
-      "solution": "ים",
-      "definition": "mar",
-      "exampleSentence": "El agua del mar está muy fría hoy.",
-      "hardness": -7943.0
-    },
-    {
-      "direction": "down",
-      "clue_row": 3,
-      "clue_col": 4,
-      "solution": "מה",
-      "definition": "qué",
-      "exampleSentence": "¿Qué hora es en este momento?",
-      "hardness": -9980.0
+      "solution": "תשע",
+      "definition": "nueve",
+      "exampleSentence": "Tengo nueve años de edad."
     },
     {
       "direction": "right",
       "clue_row": 4,
-      "clue_col": 0,
-      "solution": "חיים",
-      "definition": "vida",
-      "exampleSentence": "La vida en el campo es muy tranquila.",
-      "hardness": -9763.0
+      "clue_col": 3,
+      "solution": "בית",
+      "definition": "casa",
+      "exampleSentence": "Mi casa es pequeña pero muy cómoda."
     },
     {
       "direction": "right",
       "clue_row": 5,
+      "clue_col": 2,
+      "solution": "אישי",
+      "definition": "personal",
+      "exampleSentence": "Esta es una carta con información muy personal."
+    },
+    {
+      "direction": "right",
+      "clue_row": 6,
       "clue_col": 0,
-      "solution": "דממה",
-      "definition": "silencio",
-      "exampleSentence": "Hubo un silencio total en el bosque oscuro.",
-      "hardness": -8208.0
+      "solution": "מה",
+      "definition": "qué",
+      "exampleSentence": "¿Qué hora es en este momento?"
+    },
+    {
+      "direction": "up-right",
+      "clue_row": 6,
+      "clue_col": 0,
+      "solution": "בת",
+      "definition": "hija",
+      "exampleSentence": "Su hija estudia español en la escuela."
+    },
+    {
+      "direction": "right",
+      "clue_row": 6,
+      "clue_col": 3,
+      "solution": "מיד",
+      "definition": "enseguida",
+      "exampleSentence": "Vuelvo enseguida, espérame un momento aquí."
     }
   ]
 }

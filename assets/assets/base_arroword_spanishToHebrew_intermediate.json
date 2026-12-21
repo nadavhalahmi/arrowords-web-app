@@ -4,45 +4,45 @@
   "mask_id": "mask_7_7_5",
   "starter_band": "intermediate",
   "roadmap_level": 2,
-  "avg_hardness": -7517.94,
+  "avg_hardness": -7460.39,
   "comments": [
     "Generated intermediate starter base arroword for spanishToHebrew",
     "Total clues: 18",
     "Mask: mask_7_7_5; band=intermediate; target_hardness=-7500. Hand-curate before shipping.",
-    "Avg hardness: -7517.94"
+    "Avg hardness: -7460.39"
   ],
   "clues": [
     {
       "direction": "right-down",
       "clue_row": 0,
       "clue_col": 0,
-      "solution": "ישן",
-      "definition": "dormido",
-      "exampleSentence": "El perro está dormido en la alfombra de la sala."
+      "solution": "שמח",
+      "definition": "feliz",
+      "exampleSentence": "Estoy muy feliz porque hoy es mi cumpleaños."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 2,
-      "solution": "להקה",
-      "definition": "banda",
-      "exampleSentence": "Escuchamos a nuestra banda favorita en el concierto."
+      "solution": "כוכב",
+      "definition": "estrella",
+      "exampleSentence": "Vemos una estrella brillante en el cielo."
     },
     {
       "direction": "down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "שרידים",
-      "definition": "restos",
-      "exampleSentence": "Encontramos antiguos restos romanos en la ciudad."
+      "solution": "ביטחון",
+      "definition": "confianza",
+      "exampleSentence": "Tengo mucha confianza en mis amigos."
     },
     {
       "direction": "left-down",
       "clue_row": 0,
       "clue_col": 4,
-      "solution": "מיד",
-      "definition": "inmediatamente",
-      "exampleSentence": "El doctor atendió al paciente inmediatamente."
+      "solution": "פתק",
+      "definition": "nota",
+      "exampleSentence": "Dejé una nota en la mesa de la cocina."
     },
     {
       "direction": "left-down",
@@ -56,33 +56,33 @@
       "direction": "right",
       "clue_row": 1,
       "clue_col": 0,
-      "solution": "שלישית",
-      "definition": "tercera",
-      "exampleSentence": "Vivo en la tercera planta de este edificio."
+      "solution": "מכתבים",
+      "definition": "cartas",
+      "exampleSentence": "Recibí cartas bonitas de mis amigos."
     },
     {
       "direction": "right",
       "clue_row": 2,
       "clue_col": 0,
-      "solution": "נהדר",
-      "definition": "fantástico",
-      "exampleSentence": "El viaje a la playa fue un día fantástico."
+      "solution": "חוקי",
+      "definition": "legal",
+      "exampleSentence": "Este documento no es un contrato legal válido."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 5,
-      "solution": "רופא",
-      "definition": "médico",
-      "exampleSentence": "El médico me dio una medicina buena."
+      "solution": "עמדה",
+      "definition": "posición",
+      "exampleSentence": "La posición de la mesa no es correcta."
     },
     {
       "direction": "down",
       "clue_row": 2,
       "clue_col": 6,
-      "solution": "חדשה",
-      "definition": "nueva",
-      "exampleSentence": "Compré una camisa nueva para la fiesta."
+      "solution": "משמר",
+      "definition": "guardia",
+      "exampleSentence": "El guardia cuida la entrada del museo."
     },
     {
       "direction": "down",
@@ -96,41 +96,41 @@
       "direction": "down-right",
       "clue_row": 3,
       "clue_col": 0,
-      "solution": "רמה",
-      "definition": "nivel",
-      "exampleSentence": "Este libro es para un nivel básico."
+      "solution": "רכב",
+      "definition": "carro",
+      "exampleSentence": "Mi padre compró un carro nuevo este año."
     },
     {
       "direction": "down",
       "clue_row": 3,
       "clue_col": 1,
-      "solution": "מלא",
-      "definition": "lleno",
-      "exampleSentence": "El vaso está lleno de agua fresca."
+      "solution": "כלא",
+      "definition": "prisión",
+      "exampleSentence": "La prisión está lejos de la ciudad."
     },
     {
       "direction": "right",
       "clue_row": 3,
       "clue_col": 3,
-      "solution": "ירח",
-      "definition": "luna",
-      "exampleSentence": "La luna brilla mucho en el cielo nocturno."
+      "solution": "טעם",
+      "definition": "gusto",
+      "exampleSentence": "El helado tiene un gusto muy dulce."
     },
     {
       "direction": "right",
       "clue_row": 4,
       "clue_col": 3,
-      "solution": "דוד",
-      "definition": "tío",
-      "exampleSentence": "Mi tío vive en una casa muy bonita."
+      "solution": "חמש",
+      "definition": "cinco",
+      "exampleSentence": "Tengo cinco libros nuevos en mi estantería."
     },
     {
       "direction": "right",
       "clue_row": 5,
       "clue_col": 2,
-      "solution": "טיפש",
-      "definition": "tonto",
-      "exampleSentence": "El niño tonto perdió su juguete favorito."
+      "solution": "קודם",
+      "definition": "anterior",
+      "exampleSentence": "En el capítulo anterior vimos esta lección."
     },
     {
       "direction": "right",
@@ -145,16 +145,16 @@
       "clue_row": 6,
       "clue_col": 0,
       "solution": "קל",
-      "definition": "fácil",
-      "exampleSentence": "Este ejercicio de gramática es muy fácil de hacer."
+      "definition": "simple",
+      "exampleSentence": "La solución a este problema es bastante simple."
     },
     {
       "direction": "right",
       "clue_row": 6,
       "clue_col": 3,
-      "solution": "מאה",
-      "definition": "cien",
-      "exampleSentence": "Tengo cien pesos en mi cartera."
+      "solution": "נהר",
+      "definition": "río",
+      "exampleSentence": "El río cruza toda la ciudad."
     }
   ]
 }
