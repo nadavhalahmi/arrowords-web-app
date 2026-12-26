@@ -21,7 +21,7 @@ self.addEventListener('push', (event) => {
 
   const title = data.title || '🔥 Arrowords';
   const options = {
-    body: data.body || 'Your daily Arroword puzzle is ready!',
+    body: data.body || 'Your daily Arroword is ready!',
     icon: 'icons/Icon-192.png',
     badge: 'icons/Icon-192.png',
     data: {
