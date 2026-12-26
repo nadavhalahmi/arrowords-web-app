@@ -10332,8 +10332,8 @@ pG(a,b){var s=A.aeh(),r=A.u(t.N,t.z)
 r.m(0,"action",a)
 r.m(0,"clientId",b)
 r.m(0,"version","1.11.0")
-r.m(0,"buildNumber","254")
-r.m(0,"gitHash","e8900d8")
+r.m(0,"buildNumber","255")
+r.m(0,"gitHash","75612ba")
 r.m(0,"buildTime","")
 r.m(0,"platform",A.aD().b+"_web")
 r.m(0,"timezoneOffsetMinutes",B.e.dj(new A.bY(Date.now(),0,!1).gacw().a,6e7))
@@ -54412,7 +54412,7 @@ e=A.b([new A.bV(0,B.a4,B.t.a4(0.03),B.co,10)],e)
 q=A.S(16)
 p=A.a7(k,B.a_I,B.j,k,k,new A.a9(B.W.a4(0.1),k,k,A.S(12),k,k,B.r),k,k,k,k,B.cJ,k,k,k)
 o=A.x(s?"\u05d9\u05d5\u05de\u05e0\u05d9 \u05d0\u05d1\u05d7\u05d5\u05df":"Diagnostic Logs",k,k,k,k,k,k,k,B.d2,k,k,k,k)
-n=s?"\u05e6\u05e4\u05d9\u05d9\u05d4, \u05d4\u05e2\u05ea\u05e7\u05d4 \u05d0\u05d5 \u05e9\u05dc\u05d9\u05d7\u05ea \u05d9\u05d5\u05de\u05e0\u05d9 \u05d4\u05e4\u05e2\u05dc\u05d4 \u2022 v1.11.0+254 (e8900d8)":"View, copy, or send session logs \u2022 v1.11.0+254 (e8900d8)"
+n=s?"\u05e6\u05e4\u05d9\u05d9\u05d4, \u05d4\u05e2\u05ea\u05e7\u05d4 \u05d0\u05d5 \u05e9\u05dc\u05d9\u05d7\u05ea \u05d9\u05d5\u05de\u05e0\u05d9 \u05d4\u05e4\u05e2\u05dc\u05d4 \u2022 v1.11.0+255 (75612ba)":"View, copy, or send session logs \u2022 v1.11.0+255 (75612ba)"
 n=A.b0(A.al(A.b([o,B.cf,A.x(n,k,k,k,k,k,k,k,A.aM(k,k,B.ai,k,k,k,k,k,k,k,k,12,k,k,k,k,k,!0,k,k,k,k,k,k,k,k),k,k,k,k)],g),B.X,B.h,B.m,0,B.p),1)
 o=l.d
 m=o?k:l.gaC6()
@@ -54429,7 +54429,7 @@ amg(){var s=this.gna(),r=s?"\u05e8\u05d9\u05e9\u05d9\u05d5\u05e0\u05d5\u05ea \u0
 return this.Yy(B.bn,B.Zs,new A.aD_(this),q,r)},
 ZF(a){var s,r=null
 A.a3("[SETTINGS] Tap: Copy logs to clipboard")
-A.xe(new A.pe(B.b.bi(a,"[BUILD]")?a:"[BUILD] v1.11.0+254 (e8900d8) | Built: \n"+a))
+A.xe(new A.pe(B.b.bi(a,"[BUILD]")?a:"[BUILD] v1.11.0+255 (75612ba) | Built: \n"+a))
 s=this.c
 s.toString
 s=A.a_3(s)
@@ -54503,8 +54503,8 @@ aCE(){var s,r,q,p,o=null
 A.a3("[SETTINGS] Tap: Open Diagnostic Logs dialog")
 s=this.gna()
 r=A.dP($.ae5,!0,t.N)
-if(r.length===0)q="[BUILD] v1.11.0+254 (e8900d8) | Built: \nNo diagnostic logs recorded yet."
-else q=B.b.bi(B.c.ga_(r),"[BUILD]")?B.c.c5(r,"\n"):"[BUILD] v1.11.0+254 (e8900d8) | Built: \n"+B.c.c5(r,"\n")
+if(r.length===0)q="[BUILD] v1.11.0+255 (75612ba) | Built: \nNo diagnostic logs recorded yet."
+else q=B.b.bi(B.c.ga_(r),"[BUILD]")?B.c.c5(r,"\n"):"[BUILD] v1.11.0+255 (75612ba) | Built: \n"+B.c.c5(r,"\n")
 p=this.c
 p.toString
 A.hq(o,o,!0,o,new A.aDb(this,s,q),p,o,!0,t.z)}}
@@ -55705,7 +55705,7 @@ case 2:return A.n(o.at(-1),r)}})
 return A.p($async$mn,r)},
 ar(){var s,r,q,p=this,o=null
 p.aP()
-A.a3("[BUILD] v1.11.0+254 (e8900d8) | Built: ")
+A.a3("[BUILD] v1.11.0+255 (75612ba) | Built: ")
 s=$.an()
 p.f!==$&&A.b2()
 p.f=new A.jx(B.hl,s)
