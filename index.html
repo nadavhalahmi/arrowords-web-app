@@ -42,13 +42,24 @@
     });
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', function () {
-        navigator.serviceWorker.register('sw_push.js', { scope: './' })
-          .then(function (reg) {
-            console.log('Push Service Worker registered with scope:', reg.scope);
-          })
-          .catch(function (err) {
-            console.warn('Push Service Worker registration failed:', err);
+        navigator.serviceWorker.getRegistrations().then(function (regs) {
+          regs.forEach(function (reg) {
+            var sw = reg.active || reg.installing || reg.waiting;
+            if (sw && sw.scriptURL && sw.scriptURL.indexOf('flutter_service_worker.js') !== -1) {
+              reg.unregister().catch(function () {});
+            }
           });
+        }).catch(function () {});
+
+        if ('Notification' in window && Notification.permission === 'granted') {
+          navigator.serviceWorker.register('sw_push.js', { scope: './' })
+            .then(function (reg) {
+              console.log('Push Service Worker registered with scope:', reg.scope);
+            })
+            .catch(function (err) {
+              console.warn('Push Service Worker registration failed:', err);
+            });
+        }
       });
     }
   </script>
